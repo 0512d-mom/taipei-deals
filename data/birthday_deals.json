@@ -1,39 +1,38 @@
 {
-  "updated_at": "2026-12-07T17:29:11+08:00",
-  "updated_at_display": "2026/12/07 17:29",
+  "updated_at": "2026-12-07T17:44:27+08:00",
+  "updated_at_display": "2026/12/07 17:44",
   "timezone": "Asia/Taipei",
   "mode": "birthday",
   "data_source": "birthday_patrol",
   "stats": {
-    "total_active": 45,
-    "ongoing": 45,
+    "total_active": 50,
+    "ongoing": 50,
     "expiring_soon": 0,
     "upcoming": 0,
     "raw_articles_scanned": 67
   },
   "deals": [
     {
-      "id": "f617641db1",
+      "id": "1b497a7c89",
       "row_number": 999,
       "data_source": "birthday_patrol",
-      "brand_key": "聚日式鍋物",
+      "brand_key": "老乾杯",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
       ],
       "raw_category": "壽星優惠",
       "birthday_scopes": [
-        "當日壽星",
-        "當月壽星"
+        "當日壽星"
       ],
-      "title": "聚日式鍋物（當日／當月壽星）",
+      "title": "老乾杯（當日壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當天：內用消費單人或雙人套餐並完成打卡，免費招待「富士肉肉山」乙份（限雪花豬肉）。\n• 當月壽星：憑券內用消費享單客單人套餐 88 折優惠。\n【事前準備】須事先下載並註冊「王品瘋美食 APP」領取壽星生日優惠券，結帳時須出示本人有效身分證件。\n【使用門檻】單筆消費每人每次限兌換乙份；原價 10% 服務費及湯頭加價費用另計；不包含自助吧低消。",
-      "offer_content": "• 生日當天：內用消費單人或雙人套餐並完成打卡，免費招待「富士肉肉山」乙份（限雪花豬肉）。\n• 當月壽星：憑券內用消費享單客單人套餐 88 折優惠。",
-      "prep_requirements": "須事先下載並註冊「王品瘋美食 APP」領取壽星生日優惠券，結帳時須出示本人有效身分證件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙份；原價 10% 服務費及湯頭加價費用另計；不包含自助吧低消。",
+      "highlight": "【優惠內容】生日當天至店用餐，會員享 KANPAI POINTS 點數 3 倍送，最高可領取 1,000 點。\n【事前準備】需事先加入品牌會員。\n【使用門檻】每人生日當天限使用乙次。",
+      "offer_content": "生日當天至店用餐，會員享 KANPAI POINTS 點數 3 倍送，最高可領取 1,000 點。",
+      "prep_requirements": "需事先加入品牌會員。",
+      "usage_threshold": "每人生日當天限使用乙次。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -44,31 +43,32 @@
       "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
     },
     {
-      "id": "0fea217ac8",
+      "id": "0dffb85bca",
       "row_number": 998,
       "data_source": "birthday_patrol",
-      "brand_key": "王品牛排",
+      "brand_key": "燒肉Aniki",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
       ],
       "raw_category": "壽星優惠",
       "birthday_scopes": [
-        "當月壽星"
+        "當月壽星",
+        "當日壽星"
       ],
-      "title": "王品牛排（當月壽星）",
+      "title": "燒肉Aniki（當月／當日壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星憑券消費內用套餐，享一位單人套餐價格 9 折優惠（或 88 折禮遇）。\n【事前準備】須下載「王品瘋美食 APP」註冊會員領取生日優惠券，用餐時須出示壽星本人身分證件。\n【使用門檻】單筆消費每人每次限兌換乙客優惠，內用原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星憑券消費內用套餐，享一位單人套餐價格 9 折優惠（或 88 折禮遇）。",
-      "prep_requirements": "須下載「王品瘋美食 APP」註冊會員領取生日優惠券，用餐時須出示壽星本人身分證件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙客優惠，內用原價 10% 服務費另計。",
+      "highlight": "【優惠內容】當月壽星打卡免費贈安格斯牛肋條或西班牙松阪豚（擇一），選899吃到飽套餐可改選虎蝦；當日壽星兩位成人同行加贈虎老大頸枕一個。\n【事前準備】需於 Instagram 或 Facebook 拍照打卡並出示證件。\n【使用門檻】需到店內用消費，當日壽星贈禮需滿兩位成人同行，優惠擇一使用。",
+      "offer_content": "當月壽星打卡免費贈安格斯牛肋條或西班牙松阪豚（擇一），選899吃到飽套餐可改選虎蝦；當日壽星兩位成人同行加贈虎老大頸枕一個。",
+      "prep_requirements": "需於 Instagram 或 Facebook 拍照打卡並出示證件。",
+      "usage_threshold": "需到店內用消費，當日壽星贈禮需滿兩位成人同行，優惠擇一使用。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -84,10 +84,10 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "de0b793863",
+      "id": "9f774689b3",
       "row_number": 997,
       "data_source": "birthday_patrol",
-      "brand_key": "西堤牛排",
+      "brand_key": "本格和牛燒肉放題",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -96,49 +96,14 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "西堤牛排（當月壽星）",
+      "title": "本格和牛燒肉放題（當月壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星內用消費獨享單客經典套餐 9 折（或 88 折）優惠，主餐升級加價亦適用折抵。\n【事前準備】須下載「王品瘋美食 APP」成為會員並領取專屬生日券，用餐結帳時須出示身分證件。\n【使用門檻】單筆消費每人每次限兌換乙份，內用原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星內用消費獨享單客經典套餐 9 折（或 88 折）優惠，主餐升級加價亦適用折抵。",
-      "prep_requirements": "須下載「王品瘋美食 APP」成為會員並領取專屬生日券，用餐結帳時須出示身分證件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙份，內用原價 10% 服務費另計。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "a51570cdfd",
-      "row_number": 996,
-      "data_source": "birthday_patrol",
-      "brand_key": "夏慕尼",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "夏慕尼（當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星憑券內用消費獨享單客套餐 88 折優惠。\n【事前準備】須下載並註冊「王品瘋美食 APP」領取壽星優惠券，用餐時須出示有效身分證明文件。\n【使用門檻】單筆消費每人每次限兌換乙份，內用原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星憑券內用消費獨享單客套餐 88 折優惠。",
-      "prep_requirements": "須下載並註冊「王品瘋美食 APP」領取壽星優惠券，用餐時須出示有效身分證明文件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙份，內用原價 10% 服務費另計。",
+      "highlight": "【優惠內容】當月壽星可領取品牌專屬生日好禮組，內含10大品牌共14張壽星優惠券（總價值逾6,000元）。\n【事前準備】需註冊品牌會員並領取生日電子券。\n【使用門檻】實際券面內容與使用門檻依官方 APP 說明為準。",
+      "offer_content": "當月壽星可領取品牌專屬生日好禮組，內含10大品牌共14張壽星優惠券（總價值逾6,000元）。",
+      "prep_requirements": "需註冊品牌會員並領取生日電子券。",
+      "usage_threshold": "實際券面內容與使用門檻依官方 APP 說明為準。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -154,10 +119,10 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "5dfe017f61",
-      "row_number": 995,
+      "id": "fb23e91770",
+      "row_number": 996,
       "data_source": "birthday_patrol",
-      "brand_key": "陶板屋",
+      "brand_key": "發肉燒肉餐酒",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -166,14 +131,49 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "陶板屋（當月壽星）",
+      "title": "發肉燒肉餐酒（當月壽星）",
+      "location": "雙北各門市",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星點購第一杯生啤酒免費升級為1公升大杯裝，並享有神秘慶生儀式與免費贈送肉肉生日花。\n【事前準備】結帳時需向店員出示身分證件。\n【使用門檻】生啤升級僅限單點兌換，第一杯享有，生日月內每次到店皆可使用。",
+      "offer_content": "當月壽星點購第一杯生啤酒免費升級為1公升大杯裝，並享有神秘慶生儀式與免費贈送肉肉生日花。",
+      "prep_requirements": "結帳時需向店員出示身分證件。",
+      "usage_threshold": "生啤升級僅限單點兌換，第一杯享有，生日月內每次到店皆可使用。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "685d0b1c72",
+      "row_number": 995,
+      "data_source": "birthday_patrol",
+      "brand_key": "大股熟成燒肉專門",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "大股熟成燒肉專門（當月壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星憑券內用消費獨享單客和風洋食套餐 9 折（或 88 折）優惠，主餐升級加價亦適用。\n【事前準備】須加入「王品瘋美食 APP」會員領取生日券，現場須出示壽星本人身分證件。\n【使用門檻】單筆消費每人每次限兌換乙份，內用原價 10% 服務費及升級費用另計。",
-      "offer_content": "• 當月壽星憑券內用消費獨享單客和風洋食套餐 9 折（或 88 折）優惠，主餐升級加價亦適用。",
-      "prep_requirements": "須加入「王品瘋美食 APP」會員領取生日券，現場須出示壽星本人身分證件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙份，內用原價 10% 服務費及升級費用另計。",
+      "highlight": "【優惠內容】當月壽星完成指定任務，可免費兌換夢幻霧祝牛排（或安格斯牛排）、伊比利豬或清酒代幣3枚（三選一）。\n【事前準備】需於 FB 或 IG 完成打卡與留下 Google 評論。\n【使用門檻】需到店消費內用，不吃牛肉者可替換為伊比利豬或代幣。",
+      "offer_content": "當月壽星完成指定任務，可免費兌換夢幻霧祝牛排（或安格斯牛排）、伊比利豬或清酒代幣3枚（三選一）。",
+      "prep_requirements": "需於 FB 或 IG 完成打卡與留下 Google 評論。",
+      "usage_threshold": "需到店消費內用，不吃牛肉者可替換為伊比利豬或代幣。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -206,10 +206,10 @@
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當天：持券內用購買雙人或三人多人套餐享 85 折優惠。\n• 非生日當天（當月）：憑券內用消費乙客多人套餐，免費招待「松阪豬玫瑰花」乙份。\n【事前準備】須事前於「王品瘋美食 APP」領取生日優惠券，現場須出示身分證明文件。\n【使用門檻】每人每次限兌換乙份，內用原價 10% 服務費另計。",
-      "offer_content": "• 生日當天：持券內用購買雙人或三人多人套餐享 85 折優惠。\n• 非生日當天（當月）：憑券內用消費乙客多人套餐，免費招待「松阪豬玫瑰花」乙份。",
-      "prep_requirements": "須事前於「王品瘋美食 APP」領取生日優惠券，現場須出示身分證明文件。",
-      "usage_threshold": "每人每次限兌換乙份，內用原價 10% 服務費另計。",
+      "highlight": "【優惠內容】生日當天憑券消費雙人或三人套餐享85折；當月非生日當天憑券消費一客多人套餐免費招待松阪豬玫瑰花一份。\n【事前準備】需下載王品瘋美食 APP 領取生日券，用餐時出示身分證件。\n【使用門檻】每人每次限兌換乙份，原價10%服務費及套餐升級加價另計。",
+      "offer_content": "生日當天憑券消費雙人或三人套餐享85折；當月非生日當天憑券消費一客多人套餐免費招待松阪豬玫瑰花一份。",
+      "prep_requirements": "需下載王品瘋美食 APP 領取生日券，用餐時出示身分證件。",
+      "usage_threshold": "每人每次限兌換乙份，原價10%服務費及套餐升級加價另計。",
       "date_raw": "2026/11/25–2027/01/07",
       "status": "ongoing",
       "start_date": "2026-11-25",
@@ -225,10 +225,10 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "aa92fefac5",
+      "id": "61733229ba",
       "row_number": 993,
       "data_source": "birthday_patrol",
-      "brand_key": "和牛涮",
+      "brand_key": "燒肉眾精緻炭火燒肉",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -237,991 +237,14 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "和牛涮（當月壽星）",
+      "title": "燒肉眾精緻炭火燒肉（當月壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星憑券內用消費「極上和牛」、「頂級和牛」或「究極和牛」套餐，享單客 9 折優惠。\n【事前準備】須下載並註冊「王品瘋美食 APP」領取生日券，結帳時出示身分證件。\n【使用門檻】單筆消費每人每次限兌換乙份，原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星憑券內用消費「極上和牛」、「頂級和牛」或「究極和牛」套餐，享單客 9 折優惠。",
-      "prep_requirements": "須下載並註冊「王品瘋美食 APP」領取生日券，結帳時出示身分證件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙份，原價 10% 服務費另計。",
-      "date_raw": "2026/11/25–2027/01/07",
-      "status": "ongoing",
-      "start_date": "2026-11-25",
-      "end_date": "2027-01-07",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 31,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "20449b0c3a",
-      "row_number": 992,
-      "data_source": "birthday_patrol",
-      "brand_key": "肉次方",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "肉次方（當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星內用消費指定燒肉吃到飽套餐，享單客 9 折優惠。\n【事前準備】須下載並註冊「王品瘋美食 APP」領取生日券，現場須出示身分證件。\n【使用門檻】單筆消費每人每次限兌換乙份，原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星內用消費指定燒肉吃到飽套餐，享單客 9 折優惠。",
-      "prep_requirements": "須下載並註冊「王品瘋美食 APP」領取生日券，現場須出示身分證件。",
-      "usage_threshold": "單筆消費每人每次限兌換乙份，原價 10% 服務費另計。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "cb83710f1e",
-      "row_number": 991,
-      "data_source": "birthday_patrol",
-      "brand_key": "饗食天堂",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "饗食天堂（當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星憑券至門市以原價內用消費，享單筆單桌餐費 96 折優惠，並享愛吃點數 2 倍送。\n【事前準備】須下載並註冊成為「iEAT 饗愛吃 APP」會員，結帳時須出示會員條碼及生日優惠券。\n【使用門檻】每張優惠券限 8 人（含）以下同行享折扣，第 9 人起須以原價支付，原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星憑券至門市以原價內用消費，享單筆單桌餐費 96 折優惠，並享愛吃點數 2 倍送。",
-      "prep_requirements": "須下載並註冊成為「iEAT 饗愛吃 APP」會員，結帳時須出示會員條碼及生日優惠券。",
-      "usage_threshold": "每張優惠券限 8 人（含）以下同行享折扣，第 9 人起須以原價支付，原價 10% 服務費另計。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "9d74667300",
-      "row_number": 990,
-      "data_source": "birthday_patrol",
-      "brand_key": "饗饗",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "饗饗（當月壽星）",
-      "location": "台北市信義區／新北市新莊區門市",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星到店內用消費，憑票券可免費兌換「壽星專屬生日禮」乙份（包含專屬生日甜品或精緻禮品）。\n【事前準備】須事先下載「iEAT 饗愛吃 APP」註冊會員領券，入場時請先告知服務人員並出示優惠券。\n【使用門檻】僅限壽星會員本人內用使用，每人每次憑券限兌換乙份。",
-      "offer_content": "• 當月壽星到店內用消費，憑票券可免費兌換「壽星專屬生日禮」乙份（包含專屬生日甜品或精緻禮品）。",
-      "prep_requirements": "須事先下載「iEAT 饗愛吃 APP」註冊會員領券，入場時請先告知服務人員並出示優惠券。",
-      "usage_threshold": "僅限壽星會員本人內用使用，每人每次憑券限兌換乙份。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "f3d1a629ce",
-      "row_number": 989,
-      "data_source": "birthday_patrol",
-      "brand_key": "旭集",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "旭集（當月壽星）",
-      "location": "台北市信義區／天母／新莊門市",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 壽星於生日當天前後 3 日內前往門市內用消費，憑券可免費兌換「壽星專屬生日獻禮」乙份。\n【事前準備】須下載「iEAT 饗愛吃 APP」註冊會員並領券，入場前須先告知服務人員並出示票券。\n【使用門檻】僅限生日當天前後 3 日內使用，每張票券限兌換乙次。",
-      "offer_content": "• 壽星於生日當天前後 3 日內前往門市內用消費，憑券可免費兌換「壽星專屬生日獻禮」乙份。",
-      "prep_requirements": "須下載「iEAT 饗愛吃 APP」註冊會員並領券，入場前須先告知服務人員並出示票券。",
-      "usage_threshold": "僅限生日當天前後 3 日內使用，每張票券限兌換乙次。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "78c72f0533",
-      "row_number": 988,
-      "data_source": "birthday_patrol",
-      "brand_key": "漢來海港餐廳",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星"
-      ],
-      "title": "漢來海港餐廳（當日壽星）",
-      "location": "台北市大安區／士林區門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當天用餐享餐費優惠：平日（週一至週五）8 折、假日（週六日及國定假日）85 折；另加贈「濾掛咖啡」或「環保吸管3件組」好禮 2 選 1。\n【事前準備】現場須主動出示身分證或健保卡等載有生日之有效正本證件。\n【使用門檻】僅限壽星本人享有折扣，折扣後須另加原價 10% 服務費；同行者不適用壽星折扣。",
-      "offer_content": "• 生日當天用餐享餐費優惠：平日（週一至週五）8 折、假日（週六日及國定假日）85 折；另加贈「濾掛咖啡」或「環保吸管3件組」好禮 2 選 1。",
-      "prep_requirements": "現場須主動出示身分證或健保卡等載有生日之有效正本證件。",
-      "usage_threshold": "僅限壽星本人享有折扣，折扣後須另加原價 10% 服務費；同行者不適用壽星折扣。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "9181eb7ad9",
-      "row_number": 987,
-      "data_source": "birthday_patrol",
-      "brand_key": "島語自助餐廳",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "島語自助餐廳（當月壽星）",
-      "location": "台北市南港區（捷運南港展覽館站）",
-      "mrt_stations": [
-        "南港展覽館站"
-      ],
-      "mrt_details": [
-        {
-          "name": "南港展覽館站",
-          "lines": [
-            "BL",
-            "BR"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星到店用餐，憑電子兌換券可免費獲得「嚴選禮盒」2 選 1（瑪德蓮禮盒或華剛茶禮）。\n【事前準備】須加入「漢來美食」LINE 官方帳號並完成會員註冊綁定，領取島語生日禮電子票券。\n【使用門檻】限當月壽星內用消費憑券兌換，每人每次限兌換乙份。",
-      "offer_content": "• 當月壽星到店用餐，憑電子兌換券可免費獲得「嚴選禮盒」2 選 1（瑪德蓮禮盒或華剛茶禮）。",
-      "prep_requirements": "須加入「漢來美食」LINE 官方帳號並完成會員註冊綁定，領取島語生日禮電子票券。",
-      "usage_threshold": "限當月壽星內用消費憑券兌換，每人每次限兌換乙份。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "0ede1edbb9",
-      "row_number": 986,
-      "data_source": "birthday_patrol",
-      "brand_key": "豐FOOD海陸百匯",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "豐FOOD海陸百匯（當月壽星）",
-      "location": "台北市中山區（捷運劍南路站／典華大直店）",
-      "mrt_stations": [
-        "劍南路站",
-        "大直站"
-      ],
-      "mrt_details": [
-        {
-          "name": "劍南路站",
-          "lines": [
-            "BR"
-          ]
-        },
-        {
-          "name": "大直站",
-          "lines": [
-            "BR"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星招集滿 4 人同行（含壽星）：平日用餐享 1 人免費用餐；假日用餐享 1 人半價優惠（折扣以同桌價位較低者折抵）。\n【事前準備】用餐前須先預訂座位，並加入「典華會員系統」領取壽星專屬生日優惠券。\n【使用門檻】須包含壽星本人共 4 人同行，原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星招集滿 4 人同行（含壽星）：平日用餐享 1 人免費用餐；假日用餐享 1 人半價優惠（折扣以同桌價位較低者折抵）。",
-      "prep_requirements": "用餐前須先預訂座位，並加入「典華會員系統」領取壽星專屬生日優惠券。",
-      "usage_threshold": "須包含壽星本人共 4 人同行，原價 10% 服務費另計。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "e7b4f2334d",
-      "row_number": 985,
-      "data_source": "birthday_patrol",
-      "brand_key": "台北君悅酒店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "台北君悅酒店（當月壽星）",
-      "location": "台北市信義區（捷運台北101/世貿站）",
-      "mrt_stations": [
-        "台北101/世貿站"
-      ],
-      "mrt_details": [
-        {
-          "name": "台北101/世貿站",
-          "lines": [
-            "R"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星於凱菲屋或彩日本料理午／晚餐或下午茶時段用餐，享「4 人同行壽星本人免費」優惠，並獲贈精緻小甜點乙份。\n【事前準備】須提前 3 天完成預訂並備註壽星優惠，用餐現場須出示壽星本人身分證件。\n【使用門檻】每桌須至少 4 位成人同行；壽星本人仍須收取原價 10% 服務費；不得與其他優惠併用。",
-      "offer_content": "• 當月壽星於凱菲屋或彩日本料理午／晚餐或下午茶時段用餐，享「4 人同行壽星本人免費」優惠，並獲贈精緻小甜點乙份。",
-      "prep_requirements": "須提前 3 天完成預訂並備註壽星優惠，用餐現場須出示壽星本人身分證件。",
-      "usage_threshold": "每桌須至少 4 位成人同行；壽星本人仍須收取原價 10% 服務費；不得與其他優惠併用。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "6e6c23f909",
-      "row_number": 984,
-      "data_source": "birthday_patrol",
-      "brand_key": "台北美福大飯店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "台北美福大飯店（當月壽星）",
-      "location": "台北市中山區（捷運劍南路站）",
-      "mrt_stations": [
-        "劍南路站"
-      ],
-      "mrt_details": [
-        {
-          "name": "劍南路站",
-          "lines": [
-            "BR"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星於彩匯自助餐廳用餐享優惠：週五下午茶時段「4 人同行 1 位壽星免費」；週一至週五午／晚餐時段「4 人同行 1 位壽星半價」。\n【事前準備】用餐現場須出示載有生日及照片之正本身分證件。\n【使用門檻】同桌 4 人皆須符合成人價標準（身高 131 公分以上）；壽星本人須另收原價 10% 服務費。",
-      "offer_content": "• 當月壽星於彩匯自助餐廳用餐享優惠：週五下午茶時段「4 人同行 1 位壽星免費」；週一至週五午／晚餐時段「4 人同行 1 位壽星半價」。",
-      "prep_requirements": "用餐現場須出示載有生日及照片之正本身分證件。",
-      "usage_threshold": "同桌 4 人皆須符合成人價標準（身高 131 公分以上）；壽星本人須另收原價 10% 服務費。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "3c7cc1d79a",
-      "row_number": 983,
-      "data_source": "birthday_patrol",
-      "brand_key": "JR東日本大飯店台北",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "JR東日本大飯店台北（當月壽星）",
-      "location": "台北市中山區（捷運南京復興站）",
-      "mrt_stations": [
-        "南京復興站"
-      ],
-      "mrt_details": [
-        {
-          "name": "南京復興站",
-          "lines": [
-            "G",
-            "BR"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星於鉑麗安全日餐廳午餐或晚餐時段用餐，享「4 人（含）同行，當月 1 位壽星免費」優惠。\n【事前準備】建議提前完成線上或電話訂位，用餐時須出示有效壽星身分證件。\n【使用門檻】壽星本人免費但服務費以原價 10% 計費；不適用於特定特殊節日（如 12/24、12/25）。",
-      "offer_content": "• 當月壽星於鉑麗安全日餐廳午餐或晚餐時段用餐，享「4 人（含）同行，當月 1 位壽星免費」優惠。",
-      "prep_requirements": "建議提前完成線上或電話訂位，用餐時須出示有效壽星身分證件。",
-      "usage_threshold": "壽星本人免費但服務費以原價 10% 計費；不適用於特定特殊節日（如 12/24、12/25）。",
-      "date_raw": "2026/12/01–2026/12/30",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-30",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 23,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "831b1f9b1e",
-      "row_number": 982,
-      "data_source": "birthday_patrol",
-      "brand_key": "台北新板希爾頓酒店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "台北新板希爾頓酒店（當月壽星）",
-      "location": "新北市板橋區（捷運板橋站）",
-      "mrt_stations": [
-        "板橋站"
-      ],
-      "mrt_details": [
-        {
-          "name": "板橋站",
-          "lines": [
-            "BL",
-            "Y"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星於「悅·市集全日餐廳」用餐，享「4 人同行 1 人免費」優惠（8 人同行須 2 位壽星享 2 人免費，以此類推）。\n【事前準備】須提前至少 1 日訂位，並於訂位時告知使用壽星方案，現場須出示有效身分證件。\n【使用門檻】僅限 12 歲（含）以上賓客計入同行人數；壽星免費但服務費恕不折扣。",
-      "offer_content": "• 當月壽星於「悅·市集全日餐廳」用餐，享「4 人同行 1 人免費」優惠（8 人同行須 2 位壽星享 2 人免費，以此類推）。",
-      "prep_requirements": "須提前至少 1 日訂位，並於訂位時告知使用壽星方案，現場須出示有效身分證件。",
-      "usage_threshold": "僅限 12 歲（含）以上賓客計入同行人數；壽星免費但服務費恕不折扣。",
-      "date_raw": "2026/12/01–2026/12/30",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-30",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 23,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "4b42a65417",
-      "row_number": 981,
-      "data_source": "birthday_patrol",
-      "brand_key": "台北凱撒大飯店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "台北凱撒大飯店（當月壽星）",
-      "location": "台北市中正區（捷運台北車站）",
-      "mrt_stations": [
-        "台北車站",
-        "台北車站"
-      ],
-      "mrt_details": [
-        {
-          "name": "台北車站",
-          "lines": []
-        },
-        {
-          "name": "台北車站",
-          "lines": [
-            "BL",
-            "R",
-            "A"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星於 Checkers 自助餐廳用餐，週一至週日午餐及晚餐時段，享「4 人同行 1 人免費」優惠。\n【事前準備】現場須攜帶壽星本人有效身分證明文件查驗。\n【使用門檻】每桌限 1 位壽星使用優惠，最多適用至 7 人同行，免費用餐者仍須另收原價 10% 服務費。",
-      "offer_content": "• 當月壽星於 Checkers 自助餐廳用餐，週一至週日午餐及晚餐時段，享「4 人同行 1 人免費」優惠。",
-      "prep_requirements": "現場須攜帶壽星本人有效身分證明文件查驗。",
-      "usage_threshold": "每桌限 1 位壽星使用優惠，最多適用至 7 人同行，免費用餐者仍須另收原價 10% 服務費。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "a8fd8609b2",
-      "row_number": 980,
-      "data_source": "birthday_patrol",
-      "brand_key": "台北花園大酒店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星",
-        "當月壽星"
-      ],
-      "title": "台北花園大酒店（當日／當月壽星）",
-      "location": "台北市中正區（捷運小南門站／西門站）",
-      "mrt_stations": [
-        "小南門站",
-        "西門站"
-      ],
-      "mrt_details": [
-        {
-          "name": "小南門站",
-          "lines": [
-            "G"
-          ]
-        },
-        {
-          "name": "西門站",
-          "lines": [
-            "BL",
-            "G"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 生日當天：4 位成人同行至「饗聚廚房」，當日壽星本人享「免費嗑自助餐」，再送主廚精選生日蛋糕乙份。\n• 當月壽星：當月壽星本人至「饗聚廚房」用餐享餐費 7 折優惠。\n【事前準備】須提前訂位並告知慶生需求，用餐當日須出示壽星本人有效證件。\n【使用門檻】當日免費與當月 7 折優惠擇一使用；服務費按原價 10% 計算。",
-      "offer_content": "• 生日當天：4 位成人同行至「饗聚廚房」，當日壽星本人享「免費嗑自助餐」，再送主廚精選生日蛋糕乙份。\n• 當月壽星：當月壽星本人至「饗聚廚房」用餐享餐費 7 折優惠。",
-      "prep_requirements": "須提前訂位並告知慶生需求，用餐當日須出示壽星本人有效證件。",
-      "usage_threshold": "當日免費與當月 7 折優惠擇一使用；服務費按原價 10% 計算。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "51d6a80377",
-      "row_number": 979,
-      "data_source": "birthday_patrol",
-      "brand_key": "香格里拉台北遠東國際大飯店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星",
-        "當月壽星"
-      ],
-      "title": "香格里拉台北遠東國際大飯店（當日／當月壽星）",
-      "location": "台北市大安區（捷運六張犁站）",
-      "mrt_stations": [
-        "六張犁站"
-      ],
-      "mrt_details": [
-        {
-          "name": "六張犁站",
-          "lines": [
-            "BR"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 壽星於飯店內任一餐廳用餐（午餐、下午茶、晚餐），生日當天享 8 折、當月享 85 折優惠，10 人以內同桌親友全數同享折扣；提前預訂另提供驚喜蛋糕或點心。\n【事前準備】須至少於 3 天前預訂並備註使用壽星優惠，用餐當天須出示壽星有效個人證件。\n【使用門檻】至少須 2 人以上用餐方可適用，同桌上限至多 10 人。",
-      "offer_content": "• 壽星於飯店內任一餐廳用餐（午餐、下午茶、晚餐），生日當天享 8 折、當月享 85 折優惠，10 人以內同桌親友全數同享折扣；提前預訂另提供驚喜蛋糕或點心。",
-      "prep_requirements": "須至少於 3 天前預訂並備註使用壽星優惠，用餐當天須出示壽星有效個人證件。",
-      "usage_threshold": "至少須 2 人以上用餐方可適用，同桌上限至多 10 人。",
-      "date_raw": "2026/12/01–2026/12/30",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-30",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 23,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://tw.news.yahoo.com/5%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A050%E5%AE%B6%E9%A4%90%E5%BB%B3%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E4%B8%AD%E3%80%81%E5%8F%B0%E5%8C%97%E3%80%81%E9%AB%98%E9%9B%84%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B%E5%90%83%E5%88%B0%E9%A3%BD%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E5%84%AA%E6%83%A0%E4%B8%80%E6%AC%A1%E7%9C%8B%EF%BC%81-000000130.html",
-      "source_label": "Yahoo奇摩新聞",
-      "source_raw": "Yahoo奇摩新聞"
-    },
-    {
-      "id": "07c12ae853",
-      "row_number": 978,
-      "data_source": "birthday_patrol",
-      "brand_key": "凱達大飯店",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星",
-        "當月壽星"
-      ],
-      "title": "凱達大飯店（當日／當月壽星）",
-      "location": "台北市萬華區（捷運龍山寺站／萬華火車站）",
-      "mrt_stations": [
-        "龍山寺站"
-      ],
-      "mrt_details": [
-        {
-          "name": "龍山寺站",
-          "lines": [
-            "BL"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星：至百宴自助餐廳用餐，2 人同行享壽星半價、4 人同行享壽星免費，並贈送小蛋糕乙份。\n• 生日當天：除人數優惠外，加碼再贈焗烤龍蝦乙份與小蛋糕。\n【事前準備】須持壽星本人有效身分證明文件至門市用餐慶生。\n【使用門檻】午晚餐皆適用，免費用餐與半價優惠均須另收原價 10% 服務費。",
-      "offer_content": "• 當月壽星：至百宴自助餐廳用餐，2 人同行享壽星半價、4 人同行享壽星免費，並贈送小蛋糕乙份。\n• 生日當天：除人數優惠外，加碼再贈焗烤龍蝦乙份與小蛋糕。",
-      "prep_requirements": "須持壽星本人有效身分證明文件至門市用餐慶生。",
-      "usage_threshold": "午晚餐皆適用，免費用餐與半價優惠均須另收原價 10% 服務費。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
-      "source_label": "TVBS食尚玩家",
-      "source_raw": "TVBS食尚玩家"
-    },
-    {
-      "id": "f24e2d2f45",
-      "row_number": 977,
-      "data_source": "birthday_patrol",
-      "brand_key": "茹曦酒店 Sunny Buffet",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "茹曦酒店 Sunny Buffet（當月壽星）",
-      "location": "台北市松山區（捷運台北小巨蛋站／南京復興站）",
-      "mrt_stations": [
-        "台北小巨蛋站",
-        "南京復興站"
-      ],
-      "mrt_details": [
-        {
-          "name": "台北小巨蛋站",
-          "lines": [
-            "G"
-          ]
-        },
-        {
-          "name": "南京復興站",
-          "lines": [
-            "G",
-            "BR"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星平日用餐享優惠：2 人同行享 1 位壽星半價；4 人同行享 1 位壽星免費。\n【事前準備】建議事先電話或線上預訂，用餐當天須出示有效壽星證件。\n【使用門檻】僅限平日用餐時段適用，原價 10% 服務費另計。",
-      "offer_content": "• 當月壽星平日用餐享優惠：2 人同行享 1 位壽星半價；4 人同行享 1 位壽星免費。",
-      "prep_requirements": "建議事先電話或線上預訂，用餐當天須出示有效壽星證件。",
-      "usage_threshold": "僅限平日用餐時段適用，原價 10% 服務費另計。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "f9e51d4f2f",
-      "row_number": 976,
-      "data_source": "birthday_patrol",
-      "brand_key": "肉多多火鍋",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "肉多多火鍋（當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星至門市內用，免費招待「生日肉蛋糕」乙顆（重量 200g）。\n【事前準備】須事先下載並加入「樂多多 APP」會員，結帳前出示會員畫面與身分證件。\n【使用門檻】僅限內用消費使用，每位壽星當月限領取乙次。",
-      "offer_content": "• 當月壽星至門市內用，免費招待「生日肉蛋糕」乙顆（重量 200g）。",
-      "prep_requirements": "須事先下載並加入「樂多多 APP」會員，結帳前出示會員畫面與身分證件。",
-      "usage_threshold": "僅限內用消費使用，每位壽星當月限領取乙次。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "cda08c9ae3",
-      "row_number": 975,
-      "data_source": "birthday_patrol",
-      "brand_key": "小蒙牛頂級麻辣養生鍋",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星",
-        "當月壽星"
-      ],
-      "title": "小蒙牛頂級麻辣養生鍋（當日／當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 4 位大人同行消費指定奢華和牛海陸套餐，壽星享「本人半價」或「贈 30cm 絨毛牛牛公仔」好禮 2 擇 1。\n【事前準備】用餐現場須出示壽星本人實體身分證件（以國曆生日為準）。\n【使用門檻】若選擇高於指定基準價位（$799以上）之餐點，須現場補足差額。",
-      "offer_content": "• 4 位大人同行消費指定奢華和牛海陸套餐，壽星享「本人半價」或「贈 30cm 絨毛牛牛公仔」好禮 2 擇 1。",
-      "prep_requirements": "用餐現場須出示壽星本人實體身分證件（以國曆生日為準）。",
-      "usage_threshold": "若選擇高於指定基準價位（$799以上）之餐點，須現場補足差額。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "23501baf8f",
-      "row_number": 974,
-      "data_source": "birthday_patrol",
-      "brand_key": "泰滾",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "泰滾（當月壽星）",
-      "location": "台北市中山區／大安區門市",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星內用單點消費，免費招待「同等歲數數量的蝦子」（幾歲生日就送幾隻蝦）。\n【事前準備】訂位時須特別備註「慶生」，用餐現場須攜帶本人實體身分證件查驗。\n【使用門檻】單桌單點消費金額須滿 2000 元（不含鍋底費），每桌限 1 位壽星使用。",
-      "offer_content": "• 當月壽星內用單點消費，免費招待「同等歲數數量的蝦子」（幾歲生日就送幾隻蝦）。",
-      "prep_requirements": "訂位時須特別備註「慶生」，用餐現場須攜帶本人實體身分證件查驗。",
-      "usage_threshold": "單桌單點消費金額須滿 2000 元（不含鍋底費），每桌限 1 位壽星使用。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "7232107051",
-      "row_number": 973,
-      "data_source": "birthday_patrol",
-      "brand_key": "萬客什鍋",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "萬客什鍋（當月壽星）",
-      "location": "台北市松山區／大同區門市",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星內用消費即可享壽星好禮 6 選 1（極上板腱牛、雪紋梅花豬、特選五花羊、手工花枝漿、鮮脆水蓮菜、高麗菜）。\n【事前準備】現場須向門市人員出示本人身分證件；會員按 APP 生日券說明使用。\n【使用門檻】限當月內用消費兌換，每桌／每位壽星每次限兌換乙份。",
-      "offer_content": "• 當月壽星內用消費即可享壽星好禮 6 選 1（極上板腱牛、雪紋梅花豬、特選五花羊、手工花枝漿、鮮脆水蓮菜、高麗菜）。",
-      "prep_requirements": "現場須向門市人員出示本人身分證件；會員按 APP 生日券說明使用。",
-      "usage_threshold": "限當月內用消費兌換，每桌／每位壽星每次限兌換乙份。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "4c8c41e39f",
-      "row_number": 972,
-      "data_source": "birthday_patrol",
-      "brand_key": "野人Shabu",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "野人Shabu（當月壽星）",
-      "location": "台北市松山區／大安區門市",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星到店用餐出示證件，可免費兌換肉盤乙份（牛胸腹肉、嫩肩豚肉、大腹豚肉 3 選 1），結帳再享 9 折優惠。\n【事前準備】結帳前須主動出示壽星本人實體身分證件。\n【使用門檻】限當月壽星內用消費使用，每桌限兌換乙次。",
-      "offer_content": "• 當月壽星到店用餐出示證件，可免費兌換肉盤乙份（牛胸腹肉、嫩肩豚肉、大腹豚肉 3 選 1），結帳再享 9 折優惠。",
-      "prep_requirements": "結帳前須主動出示壽星本人實體身分證件。",
-      "usage_threshold": "限當月壽星內用消費使用，每桌限兌換乙次。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
-      "source_label": "TVBS食尚玩家",
-      "source_raw": "TVBS食尚玩家"
-    },
-    {
-      "id": "c9ac837b82",
-      "row_number": 971,
-      "data_source": "birthday_patrol",
-      "brand_key": "22:02 火鍋。樂活",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星"
-      ],
-      "title": "22:02 火鍋。樂活（當日壽星）",
-      "location": "雙北各門市（八德店／美麗華店／中和環球店等）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當天至門市用餐並完成 Google 商家評論，免費招待「同歲數份數之梅花豬肉片」（素食者可換菇菇組合）。\n【事前準備】用餐前須出示本人有效身分證件，並現場完成 Google 商家五星評論。\n【使用門檻】每桌限兌換乙份，僅限當日壽星本人使用（須年滿國小一年級以上）。",
-      "offer_content": "• 生日當天至門市用餐並完成 Google 商家評論，免費招待「同歲數份數之梅花豬肉片」（素食者可換菇菇組合）。",
-      "prep_requirements": "用餐前須出示本人有效身分證件，並現場完成 Google 商家五星評論。",
-      "usage_threshold": "每桌限兌換乙份，僅限當日壽星本人使用（須年滿國小一年級以上）。",
-      "date_raw": "2026/10/01–2027/03/30",
-      "status": "ongoing",
-      "start_date": "2026-10-01",
-      "end_date": "2027-03-30",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 113,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "1b497a7c89",
-      "row_number": 970,
-      "data_source": "birthday_patrol",
-      "brand_key": "老乾杯",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星"
-      ],
-      "title": "老乾杯（當日壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當天會員至門市內用消費，享 KANPAI POINTS 點數 3 倍送（最高可額外獲贈 1,000 點）。\n【事前準備】須加入乾杯集團會員，結帳時出示會員條碼與身分證件。\n【使用門檻】當日最多使用一次，點數使用規範依品牌官方公告為準。",
-      "offer_content": "• 生日當天會員至門市內用消費，享 KANPAI POINTS 點數 3 倍送（最高可額外獲贈 1,000 點）。",
-      "prep_requirements": "須加入乾杯集團會員，結帳時出示會員條碼與身分證件。",
-      "usage_threshold": "當日最多使用一次，點數使用規範依品牌官方公告為準。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.storm.mg/lifestyle/11186838",
-      "source_label": "風傳媒",
-      "source_raw": "風傳媒"
-    },
-    {
-      "id": "885049a6f2",
-      "row_number": 969,
-      "data_source": "birthday_patrol",
-      "brand_key": "燒肉同話",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當日壽星",
-        "當月壽星"
-      ],
-      "title": "燒肉同話（當日／當月壽星）",
-      "location": "新北市新店區門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星：免費招待「壽星肉蛋糕」乙份。\n• 生日當天：加碼再享當次消費整桌 9 折優惠。\n【事前準備】須下載「這一鍋餐飲集團 APP」並註冊會員，於每月 15 日領取下月壽星專屬優惠券。\n【使用門檻】用餐時須出示 APP 優惠券及壽星本人身分證件。",
-      "offer_content": "• 當月壽星：免費招待「壽星肉蛋糕」乙份。\n• 生日當天：加碼再享當次消費整桌 9 折優惠。",
-      "prep_requirements": "須下載「這一鍋餐飲集團 APP」並註冊會員，於每月 15 日領取下月壽星專屬優惠券。",
-      "usage_threshold": "用餐時須出示 APP 優惠券及壽星本人身分證件。",
+      "highlight": "【優惠內容】當月壽星選擇指定599元、799元或999元等吃到飽方案，享壽星本人8折優惠。\n【事前準備】用餐時需出示身分證件。\n【使用門檻】需兩位成人以上同行，兩人同行可有一位壽星享折價，四人同行可有兩位，以此類推。",
+      "offer_content": "當月壽星選擇指定599元、799元或999元等吃到飽方案，享壽星本人8折優惠。",
+      "prep_requirements": "用餐時需出示身分證件。",
+      "usage_threshold": "需兩位成人以上同行，兩人同行可有一位壽星享折價，四人同行可有兩位，以此類推。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1238,7 +261,7 @@
     },
     {
       "id": "f00d01ccb6",
-      "row_number": 968,
+      "row_number": 992,
       "data_source": "birthday_patrol",
       "brand_key": "牛角日本燒肉專門店",
       "category": "壽星優惠",
@@ -1253,10 +276,10 @@
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星會員享專屬生日禮：銅牛會員獲 200 元抵用券；金牛會員享 4 成人同行 85 折；白金牛會員享 4 成人同行 8 折優惠。\n【事前準備】須提前加入牛角燒肉 APP 會員，系統於生日當月自動發送專屬生日券。\n【使用門檻】依會員等級折抵，同行折扣方案限 4 位成人同行內用。",
-      "offer_content": "• 當月壽星會員享專屬生日禮：銅牛會員獲 200 元抵用券；金牛會員享 4 成人同行 85 折；白金牛會員享 4 成人同行 8 折優惠。",
-      "prep_requirements": "須提前加入牛角燒肉 APP 會員，系統於生日當月自動發送專屬生日券。",
-      "usage_threshold": "依會員等級折抵，同行折扣方案限 4 位成人同行內用。",
+      "highlight": "【優惠內容】依會員等級贈生日禮，銅牛會員獲200元抵用券，金牛會員享4人同行85折，白金牛會員享4人同行8折。\n【事前準備】需事先加入牛角會員，系統於生日當月自動發送生日券。\n【使用門檻】需4位成人同行方可使用折扣券，使用規範依會員帳戶票券記載為準。",
+      "offer_content": "依會員等級贈生日禮，銅牛會員獲200元抵用券，金牛會員享4人同行85折，白金牛會員享4人同行8折。",
+      "prep_requirements": "需事先加入牛角會員，系統於生日當月自動發送生日券。",
+      "usage_threshold": "需4位成人同行方可使用折扣券，使用規範依會員帳戶票券記載為準。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1272,26 +295,27 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "61733229ba",
-      "row_number": 967,
+      "id": "0cc5e5c5d2",
+      "row_number": 991,
       "data_source": "birthday_patrol",
-      "brand_key": "燒肉眾精緻炭火燒肉",
+      "brand_key": "燒肉同話",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
       ],
       "raw_category": "壽星優惠",
       "birthday_scopes": [
-        "當月壽星"
+        "當月壽星",
+        "當日壽星"
       ],
-      "title": "燒肉眾精緻炭火燒肉（當月壽星）",
+      "title": "燒肉同話（當月／當日壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 凡 2 位成人同行選擇指定吃到飽方案（599元以上），當月壽星本人即可享 8 折優惠（4 人同行可 2 位壽星享 8 折，以此類推）。\n【事前準備】現場須出示壽星本人有效身分證件。\n【使用門檻】須兩人以上同行並消費指定方案，每滿 2 位成人可有 1 位壽星享折抵。",
-      "offer_content": "• 凡 2 位成人同行選擇指定吃到飽方案（599元以上），當月壽星本人即可享 8 折優惠（4 人同行可 2 位壽星享 8 折，以此類推）。",
-      "prep_requirements": "現場須出示壽星本人有效身分證件。",
-      "usage_threshold": "須兩人以上同行並消費指定方案，每滿 2 位成人可有 1 位壽星享折抵。",
+      "highlight": "【優惠內容】當月壽星免費獲贈「壽星肉蛋糕」一份；生日當天到店消費可再加碼享有全桌9折優惠。\n【事前準備】需下載「這一鍋餐飲集團會員 APP」並完成註冊，於前月15日領取生日券。\n【使用門檻】需內用消費，結帳前出示 APP 會員生日券。",
+      "offer_content": "當月壽星免費獲贈「壽星肉蛋糕」一份；生日當天到店消費可再加碼享有全桌9折優惠。",
+      "prep_requirements": "需下載「這一鍋餐飲集團會員 APP」並完成註冊，於前月15日領取生日券。",
+      "usage_threshold": "需內用消費，結帳前出示 APP 會員生日券。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1307,10 +331,10 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "fb23e91770",
-      "row_number": 966,
+      "id": "ff0a777289",
+      "row_number": 990,
       "data_source": "birthday_patrol",
-      "brand_key": "發肉燒肉餐酒",
+      "brand_key": "燒肉LIKE",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1319,14 +343,85 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "發肉燒肉餐酒（當月壽星）",
-      "location": "台北市松山區／大安區門市",
+      "title": "燒肉LIKE（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星內用單點生啤酒，第一杯免費升級為 1 公升大杯裝，並安排慶生儀式與贈送「肉肉生日花」。\n【事前準備】結帳前向店員出示壽星本人實體身分證件。\n【使用門檻】升級優惠僅限生啤酒第一杯單點兌換，生日月內每次到店皆可使用。",
-      "offer_content": "• 當月壽星內用單點生啤酒，第一杯免費升級為 1 公升大杯裝，並安排慶生儀式與贈送「肉肉生日花」。",
-      "prep_requirements": "結帳前向店員出示壽星本人實體身分證件。",
-      "usage_threshold": "升級優惠僅限生啤酒第一杯單點兌換，生日月內每次到店皆可使用。",
+      "highlight": "【優惠內容】生日當月來店消費，即可免費兌換100g肉盤乙份（牛五花、豬五花、雞腿肉三選一）。\n【事前準備】需加入品牌會員，系統於生日當月自動派發生日兌換券。\n【使用門檻】需內用點餐消費，每張券限兌換一次。",
+      "offer_content": "生日當月來店消費，即可免費兌換100g肉盤乙份（牛五花、豬五花、雞腿肉三選一）。",
+      "prep_requirements": "需加入品牌會員，系統於生日當月自動派發生日兌換券。",
+      "usage_threshold": "需內用點餐消費，每張券限兌換一次。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
+      "source_label": "食尚玩家",
+      "source_raw": "食尚玩家"
+    },
+    {
+      "id": "ab6bd79d2f",
+      "row_number": 989,
+      "data_source": "birthday_patrol",
+      "brand_key": "森森燒肉",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星",
+        "當日壽星"
+      ],
+      "title": "森森燒肉（當月／當日壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星招待「永森花肉品」一份；生日當天消費再享88折優惠，同行親友與壽星皆可獲外帶飲料杯與體驗拍貼。\n【事前準備】需攜帶身分證件供現場確認。\n【使用門檻】需到店內用點購套餐，折抵與贈品規則依門市公告為準。",
+      "offer_content": "當月壽星招待「永森花肉品」一份；生日當天消費再享88折優惠，同行親友與壽星皆可獲外帶飲料杯與體驗拍貼。",
+      "prep_requirements": "需攜帶身分證件供現場確認。",
+      "usage_threshold": "需到店內用點購套餐，折抵與贈品規則依門市公告為準。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
+      "source_label": "食尚玩家",
+      "source_raw": "食尚玩家"
+    },
+    {
+      "id": "adbabaf316",
+      "row_number": 988,
+      "data_source": "birthday_patrol",
+      "brand_key": "天鍋麻辣鴛鴦鍋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星"
+      ],
+      "title": "天鍋麻辣鴛鴦鍋（當日壽星）",
+      "location": "雙北各門市",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當天用餐出示證件，即可獲專屬慶生照、生日禮物、精緻小菜、飲品及生日蛋糕各一份。\n【事前準備】點餐時需主動出示實體身分證明文件。\n【使用門檻】限生日當天內用，生日蛋糕數量有限贈完為止。",
+      "offer_content": "生日當天用餐出示證件，即可獲專屬慶生照、生日禮物、精緻小菜、飲品及生日蛋糕各一份。",
+      "prep_requirements": "點餐時需主動出示實體身分證明文件。",
+      "usage_threshold": "限生日當天內用，生日蛋糕數量有限贈完為止。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1342,10 +437,45 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "685d0b1c72",
-      "row_number": 965,
+      "id": "c54531a4e3",
+      "row_number": 987,
       "data_source": "birthday_patrol",
-      "brand_key": "大股熟成燒肉專門",
+      "brand_key": "小蒙牛頂級麻辣養生鍋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星"
+      ],
+      "title": "小蒙牛頂級麻辣養生鍋（當日壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】四位成人同行消費指定奢華和牛海陸套餐，壽星可享半價優惠，或選擇贈送30公分絨毛牛牛公仔一隻（二擇一）。\n【事前準備】現場需出示有效證件，生日以國曆日期為準。\n【使用門檻】需四位成人同行，若選擇高於指定基準價位之套餐需補足差額。",
+      "offer_content": "四位成人同行消費指定奢華和牛海陸套餐，壽星可享半價優惠，或選擇贈送30公分絨毛牛牛公仔一隻（二擇一）。",
+      "prep_requirements": "現場需出示有效證件，生日以國曆日期為準。",
+      "usage_threshold": "需四位成人同行，若選擇高於指定基準價位之套餐需補足差額。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "d47c1ba15b",
+      "row_number": 986,
+      "data_source": "birthday_patrol",
+      "brand_key": "和牛涮日式鍋物放題",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1354,23 +484,831 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "大股熟成燒肉專門（當月壽星）",
-      "location": "台北市大安區（捷運忠孝敦化站）",
+      "title": "和牛涮日式鍋物放題（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】憑生日優惠券內用，極上和牛（768元）、頂級和牛（858元）及究極和牛（1,880元）套餐均享單客9折。\n【事前準備】需下載王品瘋美食 APP 並領取專屬生日優惠券。\n【使用門檻】單筆消費每人每次限兌換一份，原價10%服務費另計。",
+      "offer_content": "憑生日優惠券內用，極上和牛（768元）、頂級和牛（858元）及究極和牛（1,880元）套餐均享單客9折。",
+      "prep_requirements": "需下載王品瘋美食 APP 並領取專屬生日優惠券。",
+      "usage_threshold": "單筆消費每人每次限兌換一份，原價10%服務費另計。",
+      "date_raw": "2026/11/25–2027/01/07",
+      "status": "ongoing",
+      "start_date": "2026-11-25",
+      "end_date": "2027-01-07",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 31,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "9b6290f22d",
+      "row_number": 985,
+      "data_source": "birthday_patrol",
+      "brand_key": "22:02火鍋。樂活",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星"
+      ],
+      "title": "22:02火鍋。樂活（當日壽星）",
+      "location": "雙北各門市",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當天內用並完成Google評論，免費贈送與實際年齡相同數量（份數）的梅花豬肉片，素食者可更換為菇菇菇。\n【事前準備】壽星需出示本人身分證件並完成 Google 評論。\n【使用門檻】每桌限兌換一份，壽星年齡需年滿國小一年級以上。",
+      "offer_content": "生日當天內用並完成Google評論，免費贈送與實際年齡相同數量（份數）的梅花豬肉片，素食者可更換為菇菇菇。",
+      "prep_requirements": "壽星需出示本人身分證件並完成 Google 評論。",
+      "usage_threshold": "每桌限兌換一份，壽星年齡需年滿國小一年級以上。",
+      "date_raw": "2026/10/01–2027/03/30",
+      "status": "ongoing",
+      "start_date": "2026-10-01",
+      "end_date": "2027-03-30",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 113,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "f9e51d4f2f",
+      "row_number": 984,
+      "data_source": "birthday_patrol",
+      "brand_key": "肉多多火鍋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "肉多多火鍋（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星到店內用，即可免費獲得重量達200公克的「生日肉蛋糕」一份。\n【事前準備】需事先下載並加入樂多多 APP 會員。\n【使用門檻】需符合門市內用最低消費限制。",
+      "offer_content": "當月壽星到店內用，即可免費獲得重量達200公克的「生日肉蛋糕」一份。",
+      "prep_requirements": "需事先下載並加入樂多多 APP 會員。",
+      "usage_threshold": "需符合門市內用最低消費限制。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "4c8c41e39f",
+      "row_number": 983,
+      "data_source": "birthday_patrol",
+      "brand_key": "野人Shabu",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "野人Shabu（當月壽星）",
+      "location": "雙北各門市",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星到店用餐出示證件，免費兌換肉盤一份（牛胸腹肉、嫩肩豚肉、大腹豚肉三選一），結帳再享9折優惠。\n【事前準備】點餐與結帳時需出示身分證件。\n【使用門檻】需店內用餐消費使用。",
+      "offer_content": "當月壽星到店用餐出示證件，免費兌換肉盤一份（牛胸腹肉、嫩肩豚肉、大腹豚肉三選一），結帳再享9折優惠。",
+      "prep_requirements": "點餐與結帳時需出示身分證件。",
+      "usage_threshold": "需店內用餐消費使用。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "7232107051",
+      "row_number": 982,
+      "data_source": "birthday_patrol",
+      "brand_key": "萬客什鍋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "萬客什鍋（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星到店用餐出示證件，享好禮6選1（極上板腱牛、雪紋梅花豬、特選五花羊、手工花枝漿、鮮脆水蓮菜、高麗菜）。\n【事前準備】需出示有效證件，Ocard會員依生日券標示日期使用。\n【使用門檻】需符合門市內用點餐門檻。",
+      "offer_content": "當月壽星到店用餐出示證件，享好禮6選1（極上板腱牛、雪紋梅花豬、特選五花羊、手工花枝漿、鮮脆水蓮菜、高麗菜）。",
+      "prep_requirements": "需出示有效證件，Ocard會員依生日券標示日期使用。",
+      "usage_threshold": "需符合門市內用點餐門檻。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "23501baf8f",
+      "row_number": 981,
+      "data_source": "birthday_patrol",
+      "brand_key": "泰滾",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "泰滾（當月壽星）",
+      "location": "雙北各門市",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星內用單點滿2,000元，即可獲得與壽星年齡相同數量的蝦子（幾歲送幾隻蝦）。\n【事前準備】事先訂位需備註「慶生」，用餐時需攜帶身分證件供查驗。\n【使用門檻】單桌內用單點消費需滿2,000元，每桌限一位壽星使用。",
+      "offer_content": "當月壽星內用單點滿2,000元，即可獲得與壽星年齡相同數量的蝦子（幾歲送幾隻蝦）。",
+      "prep_requirements": "事先訂位需備註「慶生」，用餐時需攜帶身分證件供查驗。",
+      "usage_threshold": "單桌內用單點消費需滿2,000元，每桌限一位壽星使用。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "79b52d866e",
+      "row_number": 980,
+      "data_source": "birthday_patrol",
+      "brand_key": "哈肉鍋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星",
+        "當月壽星"
+      ],
+      "title": "哈肉鍋（當日／當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當天前後7天內開2鍋以上送蝦（開2鍋送12隻、3鍋20隻，最多送50隻）；當月壽星亦可選免費招待火山肉盤一份（二擇一）。\n【事前準備】需提前至少2天預訂，並於用餐時出示身分證件。\n【使用門檻】每次用餐需至少2人且開2鍋以上。",
+      "offer_content": "生日當天前後7天內開2鍋以上送蝦（開2鍋送12隻、3鍋20隻，最多送50隻）；當月壽星亦可選免費招待火山肉盤一份（二擇一）。",
+      "prep_requirements": "需提前至少2天預訂，並於用餐時出示身分證件。",
+      "usage_threshold": "每次用餐需至少2人且開2鍋以上。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "94e04a75dc",
+      "row_number": 979,
+      "data_source": "birthday_patrol",
+      "brand_key": "丼兵衛壽喜燒",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當週壽星"
+      ],
+      "title": "丼兵衛壽喜燒（當週壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日前後7天內用餐，單桌消費滿1,300元即可獲贈與年齡相同數量的蝦子。\n【事前準備】需預先電話訂位並告知有壽星，用餐當天攜帶證件驗證。\n【使用門檻】單桌消費需滿1,300元（鍋底費另計不納入消費門檻），一桌最多坐4至5人。",
+      "offer_content": "生日前後7天內用餐，單桌消費滿1,300元即可獲贈與年齡相同數量的蝦子。",
+      "prep_requirements": "需預先電話訂位並告知有壽星，用餐當天攜帶證件驗證。",
+      "usage_threshold": "單桌消費需滿1,300元（鍋底費另計不納入消費門檻），一桌最多坐4至5人。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "9d74667300",
+      "row_number": 978,
+      "data_source": "birthday_patrol",
+      "brand_key": "饗饗",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "饗饗（當月壽星）",
+      "location": "台北市信義區／新北市新莊區",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星內用消費，可憑優惠券兌換專屬生日甜點或壽星生日獻禮一份。\n【事前準備】需下載並註冊 iEAT 饗愛吃會員領取電子生日券。\n【使用門檻】入場時需告知服務人員並出示會員券面。",
+      "offer_content": "當月壽星內用消費，可憑優惠券兌換專屬生日甜點或壽星生日獻禮一份。",
+      "prep_requirements": "需下載並註冊 iEAT 饗愛吃會員領取電子生日券。",
+      "usage_threshold": "入場時需告知服務人員並出示會員券面。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "cb83710f1e",
+      "row_number": 977,
+      "data_source": "birthday_patrol",
+      "brand_key": "饗食天堂",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "饗食天堂（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星憑會員生日券內用，單筆餐費享原價96折優惠。\n【事前準備】需加入 iEAT 饗愛吃會員並領取生日優惠券。\n【使用門檻】每張券限8人（含）以下同行享折扣，第9人起恢復原價，原價10%服務費另計。",
+      "offer_content": "當月壽星憑會員生日券內用，單筆餐費享原價96折優惠。",
+      "prep_requirements": "需加入 iEAT 饗愛吃會員並領取生日優惠券。",
+      "usage_threshold": "每張券限8人（含）以下同行享折扣，第9人起恢復原價，原價10%服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "f3d1a629ce",
+      "row_number": 976,
+      "data_source": "birthday_patrol",
+      "brand_key": "旭集",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "旭集（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】適用生日當天前後3日，內用消費可兌換壽星專屬生日獻禮一份。\n【事前準備】需下載並註冊 iEAT 饗愛吃會員，入場時出示優惠券與證件。\n【使用門檻】限生日當天前後3日內用餐適用。",
+      "offer_content": "適用生日當天前後3日，內用消費可兌換壽星專屬生日獻禮一份。",
+      "prep_requirements": "需下載並註冊 iEAT 饗愛吃會員，入場時出示優惠券與證件。",
+      "usage_threshold": "限生日當天前後3日內用餐適用。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "78c72f0533",
+      "row_number": 975,
+      "data_source": "birthday_patrol",
+      "brand_key": "漢來海港餐廳",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星"
+      ],
+      "title": "漢來海港餐廳（當日壽星）",
+      "location": "台北市大安區／士林區（雙北門市）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當天用餐，週一至週五享餐費8折，週六日及國定假日享85折；會員憑券可再選濾掛咖啡或環保吸管三件組一份。\n【事前準備】壽星需出示身分證或健保卡等有效證件，會員需領取電子兌換券。\n【使用門檻】折扣僅限壽星本人，同桌同行者不適用，折後另加原價10%服務費。",
+      "offer_content": "生日當天用餐，週一至週五享餐費8折，週六日及國定假日享85折；會員憑券可再選濾掛咖啡或環保吸管三件組一份。",
+      "prep_requirements": "壽星需出示身分證或健保卡等有效證件，會員需領取電子兌換券。",
+      "usage_threshold": "折扣僅限壽星本人，同桌同行者不適用，折後另加原價10%服務費。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "9181eb7ad9",
+      "row_number": 974,
+      "data_source": "birthday_patrol",
+      "brand_key": "島語自助餐廳",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "島語自助餐廳（當月壽星）",
+      "location": "台北市南港區（台北漢來大飯店2樓）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星到店消費憑券，可免費兌換瑪德蓮禮盒或華剛茶禮盒一款（二選一）。\n【事前準備】需加入漢來美食 LINE 官方帳號並完成會員註冊綁定領取生日券。\n【使用門檻】需於門市內用餐期消費憑券兌換。",
+      "offer_content": "當月壽星到店消費憑券，可免費兌換瑪德蓮禮盒或華剛茶禮盒一款（二選一）。",
+      "prep_requirements": "需加入漢來美食 LINE 官方帳號並完成會員註冊綁定領取生日券。",
+      "usage_threshold": "需於門市內用餐期消費憑券兌換。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "0ede1edbb9",
+      "row_number": 973,
+      "data_source": "birthday_patrol",
+      "brand_key": "豐FOOD海陸百匯",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "豐FOOD海陸百匯（當月壽星）",
+      "location": "台北市中山區（大直典華1樓）",
       "mrt_stations": [
-        "忠孝敦化站"
+        "大直站"
       ],
       "mrt_details": [
         {
-          "name": "忠孝敦化站",
+          "name": "大直站",
           "lines": [
-            "BL"
+            "BR"
           ]
         }
       ],
-      "highlight": "【優惠內容】• 當月壽星到店用餐並完成打卡與 Google 評論，免費兌換夢幻霧祝牛排、伊比利豬或清酒代幣 3 枚（3 選 1）。\n【事前準備】須現場完成打卡及評論，出示有效身分證件。\n【使用門檻】每桌／每位壽星每次消費限兌換乙次。",
-      "offer_content": "• 當月壽星到店用餐並完成打卡與 Google 評論，免費兌換夢幻霧祝牛排、伊比利豬或清酒代幣 3 枚（3 選 1）。",
-      "prep_requirements": "須現場完成打卡及評論，出示有效身分證件。",
-      "usage_threshold": "每桌／每位壽星每次消費限兌換乙次。",
+      "highlight": "【優惠內容】四人同行用餐，當月壽星平日可享一人免費、假日可享一人半價（折扣以價低者計算）。\n【事前準備】事先完成訂位，並加入典華會員系統領取生日優惠券。\n【使用門檻】需包含壽星本人滿四人同行，服務費另計。",
+      "offer_content": "四人同行用餐，當月壽星平日可享一人免費、假日可享一人半價（折扣以價低者計算）。",
+      "prep_requirements": "事先完成訂位，並加入典華會員系統領取生日優惠券。",
+      "usage_threshold": "需包含壽星本人滿四人同行，服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "风傳媒",
+      "source_raw": "风傳媒"
+    },
+    {
+      "id": "c7c59c3055",
+      "row_number": 972,
+      "data_source": "birthday_patrol",
+      "brand_key": "彩匯自助餐廳",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "美福彩匯自助餐廳（當月壽星）",
+      "location": "台北市中山區（台北美福大飯店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】午餐及晚餐時段，四位成人同行且包含當月壽星本人，即可享有一位壽星免費用餐優惠。\n【事前準備】當日用餐需出示身分證明文件。\n【使用門檻】需四位成人同行，另需加收原價10%服務費。",
+      "offer_content": "午餐及晚餐時段，四位成人同行且包含當月壽星本人，即可享有一位壽星免費用餐優惠。",
+      "prep_requirements": "當日用餐需出示身分證明文件。",
+      "usage_threshold": "需四位成人同行，另需加收原價10%服務費。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "c79809f4f3",
+      "row_number": 971,
+      "data_source": "birthday_patrol",
+      "brand_key": "Sunny Buffet",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "茹曦酒店Sunny Buffet（當月壽星）",
+      "location": "台北市松山區（茹曦酒店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】平日用餐時段，兩人同行享一位壽星半價，四人同行享一位壽星免費；2至4人內用再加贈9吋手工披薩乙片。\n【事前準備】事先訂位並於現場出示身分證明。\n【使用門檻】限平日用餐時段適用，原價10%服務費另計。",
+      "offer_content": "平日用餐時段，兩人同行享一位壽星半價，四人同行享一位壽星免費；2至4人內用再加贈9吋手工披薩乙片。",
+      "prep_requirements": "事先訂位並於現場出示身分證明。",
+      "usage_threshold": "限平日用餐時段適用，原價10%服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "1d3d3fc872",
+      "row_number": 970,
+      "data_source": "birthday_patrol",
+      "brand_key": "Checkers自助餐廳",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "台北凱撒Checkers（當月壽星）",
+      "location": "台北市中正區（台北凱撒大飯店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】週一至週日午餐及晚餐時段，四人同行即可享有一位壽星免費吃自助餐。\n【事前準備】現場需出示壽星身分證明文件。\n【使用門檻】每桌限一位壽星使用，最多適用至七人同行，原價10%服務費另計。",
+      "offer_content": "週一至週日午餐及晚餐時段，四人同行即可享有一位壽星免費吃自助餐。",
+      "prep_requirements": "現場需出示壽星身分證明文件。",
+      "usage_threshold": "每桌限一位壽星使用，最多適用至七人同行，原價10%服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "5d318f972a",
+      "row_number": 969,
+      "data_source": "birthday_patrol",
+      "brand_key": "饗聚廚房",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星",
+        "當月壽星"
+      ],
+      "title": "台北花園饗聚廚房（當日／當月壽星）",
+      "location": "台北市中正區（台北花園大酒店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】四位成人同行當日壽星免費用餐，或當月壽星本人享7折優惠（二擇一），並獲贈主廚精選生日蛋糕一份。\n【事前準備】用餐時需出示身分證件。\n【使用門檻】需四位成人同行，服務費依原價另計。",
+      "offer_content": "四位成人同行當日壽星免費用餐，或當月壽星本人享7折優惠（二擇一），並獲贈主廚精選生日蛋糕一份。",
+      "prep_requirements": "用餐時需出示身分證件。",
+      "usage_threshold": "需四位成人同行，服務費依原價另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "ed43326028",
+      "row_number": 968,
+      "data_source": "birthday_patrol",
+      "brand_key": "凱菲屋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "台北君悅凱菲屋／彩日本料理（當月壽星）",
+      "location": "台北市信義區（台北君悅酒店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當月於指定午餐、晚餐及下午茶時段，四人同行即可享有一位壽星免費。\n【事前準備】需提前完成訂位，入場時出示身分證明文件。\n【使用門檻】需包含壽星本人共四人同行，服務費另計。",
+      "offer_content": "生日當月於指定午餐、晚餐及下午茶時段，四人同行即可享有一位壽星免費。",
+      "prep_requirements": "需提前完成訂位，入場時出示身分證明文件。",
+      "usage_threshold": "需包含壽星本人共四人同行，服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "0f41a42120",
+      "row_number": 967,
+      "data_source": "birthday_patrol",
+      "brand_key": "聚 日式鍋物",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星",
+        "當月壽星"
+      ],
+      "title": "聚 日式鍋物（當日／當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當天憑券內用點套餐並完成打卡，免費獲贈「富士肉肉山」（雪花豬肉）一份；非生日當天憑券享單客單人套餐88折。\n【事前準備】需下載王品瘋美食 APP 領券，生日當天需完成打卡。\n【使用門檻】不含自助吧低消，服務費及湯頭加價費用另計。",
+      "offer_content": "生日當天憑券內用點套餐並完成打卡，免費獲贈「富士肉肉山」（雪花豬肉）一份；非生日當天憑券享單客單人套餐88折。",
+      "prep_requirements": "需下載王品瘋美食 APP 領券，生日當天需完成打卡。",
+      "usage_threshold": "不含自助吧低消，服務費及湯頭加價費用另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "5dfe017f61",
+      "row_number": 966,
+      "data_source": "birthday_patrol",
+      "brand_key": "陶板屋",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "陶板屋（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】憑生日優惠券到店內用，享單客和風洋食套餐9折優惠，主餐升級加價亦適用。\n【事前準備】需下載王品瘋美食 APP 並領取專屬生日券。\n【使用門檻】單筆消費每人每次限兌換一份，原價10%服務費另計。",
+      "offer_content": "憑生日優惠券到店內用，享單客和風洋食套餐9折優惠，主餐升級加價亦適用。",
+      "prep_requirements": "需下載王品瘋美食 APP 並領取專屬生日券。",
+      "usage_threshold": "單筆消費每人每次限兌換一份，原價10%服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "0fea217ac8",
+      "row_number": 965,
+      "data_source": "birthday_patrol",
+      "brand_key": "王品牛排",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "王品牛排（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】憑生日優惠券到店內用套餐，可享一位單人價格9折優惠。\n【事前準備】需下載王品瘋美食 APP 領取生日優惠券。\n【使用門檻】限內用消費，每筆消費每人每次限兌換一客，原價10%服務費另計。",
+      "offer_content": "憑生日優惠券到店內用套餐，可享一位單人價格9折優惠。",
+      "prep_requirements": "需下載王品瘋美食 APP 領取生日優惠券。",
+      "usage_threshold": "限內用消費，每筆消費每人每次限兌換一客，原價10%服務費另計。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "de0b793863",
+      "row_number": 964,
+      "data_source": "birthday_patrol",
+      "brand_key": "西堤牛排",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "西堤牛排（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】憑生日優惠券內用，獨享單客經典套餐9折，主餐升級加價亦適用優惠。\n【事前準備】需下載王品瘋美食 APP 領取專屬生日券。\n【使用門檻】每筆消費每人每次限兌換一份，另需加收原價10%服務費。",
+      "offer_content": "憑生日優惠券內用，獨享單客經典套餐9折，主餐升級加價亦適用優惠。",
+      "prep_requirements": "需下載王品瘋美食 APP 領取專屬生日券。",
+      "usage_threshold": "每筆消費每人每次限兌換一份，另需加收原價10%服務費。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
+    },
+    {
+      "id": "a51570cdfd",
+      "row_number": 963,
+      "data_source": "birthday_patrol",
+      "brand_key": "夏慕尼",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "夏慕尼（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星憑生日優惠券到店內用，享單客套餐88折優惠。\n【事前準備】透過王品瘋美食 APP 領取專屬生日優惠券。\n【使用門檻】單筆消費每人每次限兌換一份，原價10%服務費另計。",
+      "offer_content": "當月壽星憑生日優惠券到店內用，享單客套餐88折優惠。",
+      "prep_requirements": "透過王品瘋美食 APP 領取專屬生日優惠券。",
+      "usage_threshold": "單筆消費每人每次限兌換一份，原價10%服務費另計。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1387,7 +1325,7 @@
     },
     {
       "id": "8291fc412f",
-      "row_number": 964,
+      "row_number": 962,
       "data_source": "birthday_patrol",
       "brand_key": "金色三麥",
       "category": "壽星優惠",
@@ -1403,10 +1341,10 @@
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當天：內用消費滿 1000 元，免費招待「金色三麥 6 吋生日蛋糕」乙顆。\n• 當月壽星：來店內用消費即贈「精緻甜點」乙份。\n【事前準備】須加入金色三麥會員，並提前透過線上訂位系統完成預約。\n【使用門檻】當日蛋糕優惠須消費滿 1,000 元（含服務費），每桌限兌換乙次。",
-      "offer_content": "• 生日當天：內用消費滿 1000 元，免費招待「金色三麥 6 吋生日蛋糕」乙顆。\n• 當月壽星：來店內用消費即贈「精緻甜點」乙份。",
-      "prep_requirements": "須加入金色三麥會員，並提前透過線上訂位系統完成預約。",
-      "usage_threshold": "當日蛋糕優惠須消費滿 1,000 元（含服務費），每桌限兌換乙次。",
+      "highlight": "【優惠內容】生日當天內用消費滿1,000元，免費獲贈經典6吋蛋糕一顆；當月壽星會員內用消費則贈指定甜點一份。\n【事前準備】需加入官方會員，現場出示相關證件。\n【使用門檻】生日當天需內用單筆消費滿1,000元。",
+      "offer_content": "生日當天內用消費滿1,000元，免費獲贈經典6吋蛋糕一顆；當月壽星會員內用消費則贈指定甜點一份。",
+      "prep_requirements": "需加入官方會員，現場出示相關證件。",
+      "usage_threshold": "生日當天需內用單筆消費滿1,000元。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1417,15 +1355,15 @@
       "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6771393",
-      "source_label": "今日新聞",
-      "source_raw": "今日新聞"
+      "source_url": "https://www.storm.mg/lifestyle/11186838",
+      "source_label": "風傳媒",
+      "source_raw": "風傳媒"
     },
     {
-      "id": "bfdfc2dfa9",
-      "row_number": 963,
+      "id": "2bd8003361",
+      "row_number": 961,
       "data_source": "birthday_patrol",
-      "brand_key": "薄多義 Bite 2 Eat",
+      "brand_key": "瓦城",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1434,49 +1372,14 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "薄多義 Bite 2 Eat（當月壽星）",
-      "location": "台北市信義區／新北市板橋區門市",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星前往用餐，免費招待「同等歲數數量的炸雞翅」（幾歲生日就送幾隻雞翅）。\n【事前準備】須至少於用餐前 3 天完成電話或門市預約，訂位須 4 人（含）以上，並告知壽星歲數與生日。\n【使用門檻】全桌消費須滿足低消 500 元（含服務費），每桌限兌換乙次，每日名額有限。",
-      "offer_content": "• 當月壽星前往用餐，免費招待「同等歲數數量的炸雞翅」（幾歲生日就送幾隻雞翅）。",
-      "prep_requirements": "須至少於用餐前 3 天完成電話或門市預約，訂位須 4 人（含）以上，並告知壽星歲數與生日。",
-      "usage_threshold": "全桌消費須滿足低消 500 元（含服務費），每桌限兌換乙次，每日名額有限。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.ptt.cc/bbs/Lifeismoney/M.1767628628.A.B85.html",
-      "source_label": "PTT 省錢板",
-      "source_raw": "PTT 省錢板"
-    },
-    {
-      "id": "47b30d0945",
-      "row_number": 962,
-      "data_source": "birthday_patrol",
-      "brand_key": "瓦城泰式料理",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "瓦城泰式料理（當月壽星）",
+      "title": "瓦城（當月壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 生日當月至瓦城內用用餐，免費招待人氣甜點「摩摩喳喳」乙份。\n【事前準備】現場須主動出示壽星本人實體身分證件給門市人員查驗。\n【使用門檻】限當月壽星內用消費使用，每桌限兌換乙份。",
-      "offer_content": "• 生日當月至瓦城內用用餐，免費招待人氣甜點「摩摩喳喳」乙份。",
-      "prep_requirements": "現場須主動出示壽星本人實體身分證件給門市人員查驗。",
-      "usage_threshold": "限當月壽星內用消費使用，每桌限兌換乙份。",
+      "highlight": "【優惠內容】生日當月到瓦城內用餐點，即可免費獲贈摩摩喳喳甜點一份。\n【事前準備】出示會員卡或相關生日身分證件。\n【使用門檻】需店內用餐消費兌換。",
+      "offer_content": "生日當月到瓦城內用餐點，即可免費獲贈摩摩喳喳甜點一份。",
+      "prep_requirements": "出示會員卡或相關生日身分證件。",
+      "usage_threshold": "需店內用餐消費兌換。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1493,7 +1396,7 @@
     },
     {
       "id": "f7542bb2fe",
-      "row_number": 961,
+      "row_number": 960,
       "data_source": "birthday_patrol",
       "brand_key": "涓豆腐",
       "category": "壽星優惠",
@@ -1508,10 +1411,10 @@
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 會員生日當月至門市內用消費，免費招待「韓式炸雞」乙份。\n【事前準備】須事先下載「豆府鐵粉卡 APP」並註冊會員，憑 APP 內生日券至門市兌換。\n【使用門檻】限內用消費符合門檻時使用，票券細節依 APP 券面說明為準。",
-      "offer_content": "• 會員生日當月至門市內用消費，免費招待「韓式炸雞」乙份。",
-      "prep_requirements": "須事先下載「豆府鐵粉卡 APP」並註冊會員，憑 APP 內生日券至門市兌換。",
-      "usage_threshold": "限內用消費符合門檻時使用，票券細節依 APP 券面說明為準。",
+      "highlight": "【優惠內容】會員於生日當月到店用餐，即可免費獲贈韓式炸雞一份。\n【事前準備】下載豆府鐵粉卡 APP 註冊成為會員領取生日禮。\n【使用門檻】需內用符合門市消費規定。",
+      "offer_content": "會員於生日當月到店用餐，即可免費獲贈韓式炸雞一份。",
+      "prep_requirements": "下載豆府鐵粉卡 APP 註冊成為會員領取生日禮。",
+      "usage_threshold": "需內用符合門市消費規定。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1527,45 +1430,10 @@
       "source_raw": "風傳媒"
     },
     {
-      "id": "24590e1574",
-      "row_number": 960,
-      "data_source": "birthday_patrol",
-      "brand_key": "星巴克",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "星巴克（當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 星禮程會員生日當月享三重好禮：APP 行動預點專屬「買一送一好友分享券」乙張、點購中杯以上飲料送「切片蛋糕」乙片、指定商品 85 折優惠乙次。\n【事前準備】須加入星巴克「星禮程」綠星或金星級會員，生日禮由系統於當月自動發送至 APP 帳號。\n【使用門檻】買一送一限 APP 行動預點點購，蛋糕與 85 折券依門市及官網公告規範使用。",
-      "offer_content": "• 星禮程會員生日當月享三重好禮：APP 行動預點專屬「買一送一好友分享券」乙張、點購中杯以上飲料送「切片蛋糕」乙片、指定商品 85 折優惠乙次。",
-      "prep_requirements": "須加入星巴克「星禮程」綠星或金星級會員，生日禮由系統於當月自動發送至 APP 帳號。",
-      "usage_threshold": "買一送一限 APP 行動預點點購，蛋糕與 85 折券依門市及官網公告規範使用。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
-    },
-    {
-      "id": "515ea0f0f6",
+      "id": "7adc14c3ce",
       "row_number": 959,
       "data_source": "birthday_patrol",
-      "brand_key": "再睡5分鐘",
+      "brand_key": "築間幸福鍋物",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1574,14 +1442,14 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "再睡5分鐘（當月壽星）",
+      "title": "築間幸福鍋物（當月壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星免費獲贈「飲品買一送一券」乙張。\n【事前準備】須於生日前 10 天以上加入「Ocard 品牌會員」，生日禮將於生日前 10 天自動派發至會員專區。\n【使用門檻】憑券至門市消費指定飲品享買一送一，使用期限以券面標示為準。",
-      "offer_content": "• 當月壽星免費獲贈「飲品買一送一券」乙張。",
-      "prep_requirements": "須於生日前 10 天以上加入「Ocard 品牌會員」，生日禮將於生日前 10 天自動派發至會員專區。",
-      "usage_threshold": "憑券至門市消費指定飲品享買一送一，使用期限以券面標示為準。",
+      "highlight": "【優惠內容】當月壽星會員發放專屬壽星禮物券，可依券面免費兌換指定肉品或海鮮。\n【事前準備】需加入築間品牌會員系統。\n【使用門檻】依會員系統券面規定與門市低消限制使用。",
+      "offer_content": "當月壽星會員發放專屬壽星禮物券，可依券面免費兌換指定肉品或海鮮。",
+      "prep_requirements": "需加入築間品牌會員系統。",
+      "usage_threshold": "依會員系統券面規定與門市低消限制使用。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1592,15 +1460,50 @@
       "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6759757",
-      "source_label": "NOWNEWS今日新聞",
-      "source_raw": "NOWNEWS今日新聞"
+      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
+      "source_label": "食尚玩家",
+      "source_raw": "食尚玩家"
     },
     {
-      "id": "aa2da75447",
+      "id": "626053aa7e",
       "row_number": 958,
       "data_source": "birthday_patrol",
-      "brand_key": "爭鮮迴轉壽司",
+      "brand_key": "薔薇廳",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "兄弟大飯店薔薇廳（當月壽星）",
+      "location": "台北市松山區（兄弟大飯店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】週一至週四晚餐時段，4人以上同行享1人免費；2人同行享1人半價。\n【事前準備】需攜帶身分證明文件。\n【使用門檻】限定薔薇廳自助餐週一至週四晚餐時段使用。",
+      "offer_content": "週一至週四晚餐時段，4人以上同行享1人免費；2人同行享1人半價。",
+      "prep_requirements": "需攜帶身分證明文件。",
+      "usage_threshold": "限定薔薇廳自助餐週一至週四晚餐時段使用。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
+      "source_label": "食尚玩家",
+      "source_raw": "食尚玩家"
+    },
+    {
+      "id": "e1f3cb94d9",
+      "row_number": 957,
+      "data_source": "birthday_patrol",
+      "brand_key": "百宴自助餐廳",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1610,14 +1513,14 @@
         "當日壽星",
         "當月壽星"
       ],
-      "title": "爭鮮迴轉壽司（當日／當月壽星）",
-      "location": "雙北各門市（全台連鎖）",
+      "title": "台北凱達百宴自助餐廳（當日／當月壽星）",
+      "location": "台北市萬華區（台北凱達大飯店）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星：到店消費贈送「鮮魚味噌湯 2 碗」及「鮭魚生魚片 1 份」（滿額品牌禮包）。\n• 生日當天：到店消費獨享會員點數雙倍送。\n【事前準備】須下載「爭鮮 APP」並註冊成為會員，於生日當月領取品牌優惠券。\n【使用門檻】門市消費不限金額即可憑券兌換，優惠細節依爭鮮 APP 券面標示為準。",
-      "offer_content": "• 當月壽星：到店消費贈送「鮮魚味噌湯 2 碗」及「鮭魚生魚片 1 份」（滿額品牌禮包）。\n• 生日當天：到店消費獨享會員點數雙倍送。",
-      "prep_requirements": "須下載「爭鮮 APP」並註冊成為會員，於生日當月領取品牌優惠券。",
-      "usage_threshold": "門市消費不限金額即可憑券兌換，優惠細節依爭鮮 APP 券面標示為準。",
+      "highlight": "【優惠內容】當月壽星午晚餐2人同行享半價、4人同行壽星免費並送小蛋糕；生日當天用餐再加碼送焗烤龍蝦一份。\n【事前準備】需持身分證明文件至門市用餐。\n【使用門檻】均需另加收餐費原價10%服務費。",
+      "offer_content": "當月壽星午晚餐2人同行享半價、4人同行壽星免費並送小蛋糕；生日當天用餐再加碼送焗烤龍蝦一份。",
+      "prep_requirements": "需持身分證明文件至門市用餐。",
+      "usage_threshold": "均需另加收餐費原價10%服務費。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1628,50 +1531,15 @@
       "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
-      "source_url": "https://www.nownews.com/news/6771393",
-      "source_label": "今日新聞",
-      "source_raw": "今日新聞"
+      "source_url": "https://supertaste.tvbs.com.tw/pack/361436",
+      "source_label": "食尚玩家",
+      "source_raw": "食尚玩家"
     },
     {
-      "id": "598d907a89",
-      "row_number": 957,
-      "data_source": "birthday_patrol",
-      "brand_key": "花比麵包坊",
-      "category": "壽星優惠",
-      "categories": [
-        "壽星優惠"
-      ],
-      "raw_category": "壽星優惠",
-      "birthday_scopes": [
-        "當月壽星"
-      ],
-      "title": "花比麵包坊（當月壽星）",
-      "location": "台北市天成店／花園店／新北市碧潭店",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "【優惠內容】• 會員生日當月可獲得專屬蛋糕券，可免費兌換 120 元精緻切片蛋糕乙個。\n【事前準備】須下載天成飯店 APP「Cosmos club」並完整填寫會員資料，生日當月自動發放蛋糕券，兌換時須出示證件。\n【使用門檻】僅限於台北天成店、台北花園店、新店碧潭店現場自取兌換。",
-      "offer_content": "• 會員生日當月可獲得專屬蛋糕券，可免費兌換 120 元精緻切片蛋糕乙個。",
-      "prep_requirements": "須下載天成飯店 APP「Cosmos club」並完整填寫會員資料，生日當月自動發放蛋糕券，兌換時須出示證件。",
-      "usage_threshold": "僅限於台北天成店、台北花園店、新店碧潭店現場自取兌換。",
-      "date_raw": "2026/12/01–2026/12/31",
-      "status": "ongoing",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 24,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://www.ptt.cc/bbs/Lifeismoney/M.1764936618.A.05F.html",
-      "source_label": "PTT 省錢板",
-      "source_raw": "PTT 省錢板"
-    },
-    {
-      "id": "6d6d0ad6bc",
+      "id": "aedb7b59b8",
       "row_number": 956,
       "data_source": "birthday_patrol",
-      "brand_key": "貳樓 Second Floor",
+      "brand_key": "十二廚",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1680,14 +1548,190 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "貳樓 Second Floor（當月壽星）",
+      "title": "台北喜來登十二廚（當月壽星）",
+      "location": "台北市中正區（台北喜來登大飯店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星出示附照片之有效證件，本人即享午餐、下午茶或晚餐餐費85折優惠。\n【事前準備】需出示附照片之有效身分證件。\n【使用門檻】不適用於國定假日與特殊連續假期，同行賓客需付原價，不得與其他優惠併用。",
+      "offer_content": "當月壽星出示附照片之有效證件，本人即享午餐、下午茶或晚餐餐費85折優惠。",
+      "prep_requirements": "需出示附照片之有效身分證件。",
+      "usage_threshold": "不適用於國定假日與特殊連續假期，同行賓客需付原價，不得與其他優惠併用。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://tw.news.yahoo.com/10%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A050%E5%AE%B6%E9%A4%90%E5%BB%B3%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E4%B8%AD%E3%80%81%E5%8F%B0%E5%8C%97%E3%80%81%E9%AB%98%E9%9B%84%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B%E5%90%83%E5%88%B0%E9%A3%BD%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E5%84%AA%E6%83%A0%E4%B8%80%E6%AC%A1%E7%9C%8B%EF%BC%81-000000736.html",
+      "source_label": "Yahoo奇摩新聞",
+      "source_raw": "Yahoo奇摩新聞"
+    },
+    {
+      "id": "1de2f75754",
+      "row_number": 955,
+      "data_source": "birthday_patrol",
+      "brand_key": "香格里拉台北遠東",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當日壽星",
+        "當月壽星"
+      ],
+      "title": "香格里拉台北遠東（當日／當月壽星）",
+      "location": "台北市大安區（香格里拉台北遠東飯店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】生日當天餐費享8折、當月享85折，10人以內同桌親友同享折扣；提前3天預訂再送驚喜生日蛋糕。\n【事前準備】需至少3天前預訂並備註慶生，用餐時出示證件。\n【使用門檻】至少需兩人用餐，僅限午餐、下午茶及晚餐時段。",
+      "offer_content": "生日當天餐費享8折、當月享85折，10人以內同桌親友同享折扣；提前3天預訂再送驚喜生日蛋糕。",
+      "prep_requirements": "需至少3天前預訂並備註慶生，用餐時出示證件。",
+      "usage_threshold": "至少需兩人用餐，僅限午餐、下午茶及晚餐時段。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://tw.news.yahoo.com/10%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A050%E5%AE%B6%E9%A4%90%E5%BB%B3%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E4%B8%AD%E3%80%81%E5%8F%B0%E5%8C%97%E3%80%81%E9%AB%98%E9%9B%84%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B%E5%90%83%E5%88%B0%E9%A3%BD%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E5%84%AA%E6%83%A0%E4%B8%80%E6%AC%A1%E7%9C%8B%EF%BC%81-000000736.html",
+      "source_label": "Yahoo奇摩新聞",
+      "source_raw": "Yahoo奇摩新聞"
+    },
+    {
+      "id": "e70cc1ebe9",
+      "row_number": 954,
+      "data_source": "birthday_patrol",
+      "brand_key": "敘日全日餐廳",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "六福萬怡敘日全日餐廳（當月壽星）",
+      "location": "台北市南港區（六福萬怡酒店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】午晚餐4人同行享壽星免費，6人同行享壽星免費且全桌免服務費；下午茶時段雙人同行享壽星半價。\n【事前準備】需提前3天預約告知並出示身分證件。\n【使用門檻】需酌收原價服務費（6人同行專案除外）。",
+      "offer_content": "午晚餐4人同行享壽星免費，6人同行享壽星免費且全桌免服務費；下午茶時段雙人同行享壽星半價。",
+      "prep_requirements": "需提前3天預約告知並出示身分證件。",
+      "usage_threshold": "需酌收原價服務費（6人同行專案除外）。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://tw.news.yahoo.com/10%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A050%E5%AE%B6%E9%A4%90%E5%BB%B3%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E4%B8%AD%E3%80%81%E5%8F%B0%E5%8C%97%E3%80%81%E9%AB%98%E9%9B%84%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B%E5%90%83%E5%88%B0%E9%A3%BD%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E5%84%AA%E6%83%A0%E4%B8%80%E6%AC%A1%E7%9C%8B%EF%BC%81-000000736.html",
+      "source_label": "Yahoo奇摩新聞",
+      "source_raw": "Yahoo奇摩新聞"
+    },
+    {
+      "id": "d8ffdf288f",
+      "row_number": 953,
+      "data_source": "birthday_patrol",
+      "brand_key": "士林萬麗酒店",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "台北士林萬麗酒店（當月壽星）",
+      "location": "台北市士林區（台北士林萬麗酒店）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】四人同行並按讚飯店 FB 粉絲專頁，享平日四人同行一人免費、假日四人同行一人半價。\n【事前準備】需預先訂位並按讚飯店 Facebook 官方粉絲專頁。\n【使用門檻】需四人同行，服務費依原價計算。",
+      "offer_content": "四人同行並按讚飯店 FB 粉絲專頁，享平日四人同行一人免費、假日四人同行一人半價。",
+      "prep_requirements": "需預先訂位並按讚飯店 Facebook 官方粉絲專頁。",
+      "usage_threshold": "需四人同行，服務費依原價計算。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://tw.news.yahoo.com/10%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A050%E5%AE%B6%E9%A4%90%E5%BB%B3%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E4%B8%AD%E3%80%81%E5%8F%B0%E5%8C%97%E3%80%81%E9%AB%98%E9%9B%84%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B%E5%90%83%E5%88%B0%E9%A3%BD%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E5%84%AA%E6%83%A0%E4%B8%80%E6%AC%A1%E7%9C%8B%EF%BC%81-000000736.html",
+      "source_label": "Yahoo奇摩新聞",
+      "source_raw": "Yahoo奇摩新聞"
+    },
+    {
+      "id": "cf8bfd4bf5",
+      "row_number": 952,
+      "data_source": "birthday_patrol",
+      "brand_key": "鉑麗安",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "JR東日本鉑麗安全日餐廳（當月壽星）",
+      "location": "台北市中山區（JR東日本大飯店台北）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】午餐與晚餐時段四人（含）以上同行，享一位當月壽星免費用餐。\n【事前準備】攜帶壽星有效證件備查。\n【使用門檻】需四人同行，服務費以原價計費。",
+      "offer_content": "午餐與晚餐時段四人（含）以上同行，享一位當月壽星免費用餐。",
+      "prep_requirements": "攜帶壽星有效證件備查。",
+      "usage_threshold": "需四人同行，服務費以原價計費。",
+      "date_raw": "2026/12/01–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://tw.news.yahoo.com/10%E6%9C%88%E7%94%9F%E6%97%A5%E5%84%AA%E6%83%A050%E5%AE%B6%E9%A4%90%E5%BB%B3%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E4%B8%AD%E3%80%81%E5%8F%B0%E5%8C%97%E3%80%81%E9%AB%98%E9%9B%84%E7%87%92%E8%82%89%E7%81%AB%E9%8D%8B%E5%90%83%E5%88%B0%E9%A3%BD%E7%95%B6%E6%9C%88%E5%A3%BD%E6%98%9F%E5%84%AA%E6%83%A0%E4%B8%80%E6%AC%A1%E7%9C%8B%EF%BC%81-000000736.html",
+      "source_label": "Yahoo奇摩新聞",
+      "source_raw": "Yahoo奇摩新聞"
+    },
+    {
+      "id": "f42e1da365",
+      "row_number": 951,
+      "data_source": "birthday_patrol",
+      "brand_key": "問鼎",
+      "category": "壽星優惠",
+      "categories": [
+        "壽星優惠"
+      ],
+      "raw_category": "壽星優惠",
+      "birthday_scopes": [
+        "當月壽星"
+      ],
+      "title": "問鼎・皇上吉祥（當月壽星）",
       "location": "雙北各門市（全台連鎖）",
       "mrt_stations": [],
       "mrt_details": [],
-      "highlight": "【優惠內容】• 當月壽星內用消費，免費招待「4 吋生日蛋糕」乙份。\n【事前準備】須事先加入貳樓會員，用餐結帳時向服務人員出示會員生日券及身分證件。\n【使用門檻】限內用消費符合最低消費門檻時兌換使用。",
-      "offer_content": "• 當月壽星內用消費，免費招待「4 吋生日蛋糕」乙份。",
-      "prep_requirements": "須事先加入貳樓會員，用餐結帳時向服務人員出示會員生日券及身分證件。",
-      "usage_threshold": "限內用消費符合最低消費門檻時兌換使用。",
+      "highlight": "【優惠內容】含壽星三位成人同行且每人均消滿1,000元以上，每桌免費獲贈「福如東海肉蛋糕」一份（市價768元）。\n【事前準備】提前至少一天預訂並告知參加壽星活動，用餐當日出示有效證件。\n【使用門檻】需三位成人同行且人均消費滿1,000元以上。",
+      "offer_content": "含壽星三位成人同行且每人均消滿1,000元以上，每桌免費獲贈「福如東海肉蛋糕」一份（市價768元）。",
+      "prep_requirements": "提前至少一天預訂並告知參加壽星活動，用餐當日出示有效證件。",
+      "usage_threshold": "需三位成人同行且人均消費滿1,000元以上。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1698,15 +1742,15 @@
       "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
-      "source_url": "https://www.ptt.cc/bbs/Lifeismoney/M.1774491682.A.024.html",
-      "source_label": "PTT 省錢板",
-      "source_raw": "PTT 省錢板"
+      "source_url": "https://n.yam.com/Article/20260601451956",
+      "source_label": "yam",
+      "source_raw": "yam"
     },
     {
-      "id": "d69e5c6b88",
-      "row_number": 955,
+      "id": "e7ba88ab1e",
+      "row_number": 950,
       "data_source": "birthday_patrol",
-      "brand_key": "點點心",
+      "brand_key": "31冰淇淋",
       "category": "壽星優惠",
       "categories": [
         "壽星優惠"
@@ -1715,25 +1759,14 @@
       "birthday_scopes": [
         "當月壽星"
       ],
-      "title": "點點心（當月壽星）",
-      "location": "雙北各門市（台北微風台北車站/信義微風/新莊宏匯等）",
-      "mrt_stations": [
-        "台北車站"
-      ],
-      "mrt_details": [
-        {
-          "name": "台北車站",
-          "lines": [
-            "BL",
-            "R",
-            "A"
-          ]
-        }
-      ],
-      "highlight": "【優惠內容】• 當月壽星內用單筆消費滿 900 元，現折 300 元。\n【事前準備】須事先加入點點心會員領取壽星滿額折抵券。\n【使用門檻】單筆消費須滿 900 元方可折抵 300 元，不可與其他優惠券或點數兌換優惠併用。",
-      "offer_content": "• 當月壽星內用單筆消費滿 900 元，現折 300 元。",
-      "prep_requirements": "須事先加入點點心會員領取壽星滿額折抵券。",
-      "usage_threshold": "單筆消費須滿 900 元方可折抵 300 元，不可與其他優惠券或點數兌換優惠併用。",
+      "title": "31冰淇淋（當月壽星）",
+      "location": "雙北各門市（全台連鎖）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "【優惠內容】當月壽星會員免費兌換冰淇淋一球。\n【事前準備】下載官方 APP 加入會員並出示證件與票券。\n【使用門檻】門市內用或外帶兌換使用。",
+      "offer_content": "當月壽星會員免費兌換冰淇淋一球。",
+      "prep_requirements": "下載官方 APP 加入會員並出示證件與票券。",
+      "usage_threshold": "門市內用或外帶兌換使用。",
       "date_raw": "2026/12/01–2026/12/31",
       "status": "ongoing",
       "start_date": "2026-12-01",
@@ -1744,7 +1777,7 @@
       "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
-      "source_url": "https://www.ptt.cc/bbs/Lifeismoney/M.1784786240.A.F21.html",
+      "source_url": "https://www.ptt.cc/bbs/Lifeismoney/M.1790828972.A.774.html",
       "source_label": "PTT 省錢板",
       "source_raw": "PTT 省錢板"
     }
