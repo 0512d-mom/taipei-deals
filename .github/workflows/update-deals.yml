@@ -1,0 +1,50 @@
+name: 每日自動更新雙北優惠資料
+
+on:
+  schedule:
+    # 每天台灣時間 10:15（UTC 02:15）自動執行
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-deals-data
+  cancel-in-progress: false
+
+jobs:
+  update-deals:
+    name: 抓取 Google 試算表並更新 deals.json
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main 分支
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: 設定 Python 3.12 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 執行 fetch_deals.py 更新優惠資料
+        env:
+          TZ: Asia/Taipei
+        run: python scripts/fetch_deals.py
+
+      - name: 檢查 data/deals.json 是否有變動並自動 Commit & Push
+        run: |
+          if [[ -n "$(git status --porcelain data/deals.json)" ]]; then
+            echo "偵測到 data/deals.json 有更新，準備提交並推送至 main..."
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/deals.json
+            git commit -m "chore(data): 自動更新雙北新店與優惠資料 ($(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M'))"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "data/deals.json 無變動，略過提交。"
+          fi
