@@ -1,0 +1,88 @@
+name: 每月自動更新雙北壽星優惠
+
+on:
+  schedule:
+    # 每月 1 號與 25 號台灣時間 06:15（UTC '15 22 1,25 * *'）自動執行
+    - cron: '15 22 1,25 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-deals-pipeline
+  cancel-in-progress: false
+
+jobs:
+  update-birthday:
+    name: 全網壽星懶人包海巡與 Gemini 清洗
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit_push.outputs.changed }}
+
+    steps:
+      - name: Checkout main 分支
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: 設定 Python 3.12 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: 安裝 Python 相依套件
+        run: pip install -r requirements.txt
+
+      - name: 執行 patrol_scraper.py (--mode birthday)
+        env:
+          TZ: Asia/Taipei
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/patrol_scraper.py --mode birthday
+
+      - name: 檢查 data/birthday_deals.json 是否有變動並自動 Commit & Push
+        id: commit_push
+        run: |
+          if [[ -n "$(git status --porcelain data/birthday_deals.json)" ]]; then
+            echo "偵測到 data/birthday_deals.json 有更新，準備提交並推送至 main..."
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/birthday_deals.json
+            git commit -m "chore(birthday): 自動更新雙北壽星優惠懶人包 ($(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M'))"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "data/birthday_deals.json 無變動，略過提交。"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy-pages:
+    name: 部署最新壽星專區至 GitHub Pages
+    needs: update-birthday
+    if: needs.update-birthday.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main 最新內容
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 設定 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 打包靜態網站檔案
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: 發佈至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

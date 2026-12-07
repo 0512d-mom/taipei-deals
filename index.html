@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#ffffff" />
-  <title>雙北新店與優惠情報站｜台北・新北捷運美食快閃與限時折扣</title>
-  <meta name="description" content="每日自動更新台北、新北最新開幕新店、期間限定快閃店與限時優惠情報，支援捷運站與關鍵字即時搜尋。" />
+  <title>雙北新店與優惠情報站｜台北・新北捷運美食快閃、壽星優惠與省錢海巡</title>
+  <meta name="description" content="每日自動彙整台北、新北最新開幕新店、快閃店、當月壽星餐廳優惠與 PTT 省錢板熱門情報，支援捷運站與關鍵字即時搜尋。" />
 
   <!-- Google Fonts: Plus Jakarta Sans + Noto Sans TC -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,7 +24,7 @@
           boxShadow: {
             'card': '0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px -6px rgba(15, 23, 42, 0.06)',
             'card-hover': '0 4px 12px rgba(15, 23, 42, 0.06), 0 20px 36px -10px rgba(15, 23, 42, 0.12)',
-            'pill': '0 2px 10px -2px rgba(15, 23, 42, 0.12)',
+            'pill': '0 2px 10px -2px rgba(15, 23, 42, 0.14)',
           }
         }
       }
@@ -41,7 +41,6 @@
       color: #0F172A;
       font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     }
-    /* 隱藏手機橫向滑動捲軸但保留流暢慣性滾動 */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -49,16 +48,15 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
-    /* 頂部柔和都會光暈背景 */
     .hero-mesh {
       background-image:
-        radial-gradient(at 12% 0%, rgba(16, 185, 129, 0.10) 0px, transparent 52%),
-        radial-gradient(at 88% 8%, rgba(99, 102, 241, 0.10) 0px, transparent 50%),
-        radial-gradient(at 52% 100%, rgba(245, 158, 11, 0.07) 0px, transparent 50%);
+        radial-gradient(at 10% 0%, rgba(16, 185, 129, 0.10) 0px, transparent 50%),
+        radial-gradient(at 88% 8%, rgba(99, 102, 241, 0.11) 0px, transparent 50%),
+        radial-gradient(at 52% 100%, rgba(244, 63, 94, 0.07) 0px, transparent 50%);
     }
     @keyframes subtlePulse {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.78; transform: scale(0.97); }
+      50% { opacity: 0.80; transform: scale(0.97); }
     }
     .urgent-pulse {
       animation: subtlePulse 2.2s ease-in-out infinite;
@@ -74,13 +72,13 @@
         <div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-semibold tracking-wide mb-3 shadow-sm">
             <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
-            <span>TAIPEI &amp; NEW TAIPEI PICKS</span>
+            <span>TAIPEI &amp; NEW TAIPEI PICKS · AI PATROL</span>
           </div>
           <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight">
             雙北新店與優惠情報站
           </h1>
           <p class="mt-1.5 text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
-            嚴選台北・新北最新開幕、期間限定快閃與限時折扣，點擊卡片即可直達官方或新聞原始報導。
+            串聯精選策展、全網壽星優惠懶人包與 PTT 省錢板熱門海巡，點擊卡片直達官方或新聞原始出處。
           </p>
         </div>
 
@@ -94,7 +92,7 @@
             <time id="lastUpdatedText" class="font-semibold text-slate-800">載入中...</time>
           </div>
           <div id="headerStatsBadge" class="hidden sm:inline-flex items-center gap-2 text-xs text-slate-500">
-            <span>收錄 <strong id="totalActiveCount" class="text-slate-800 font-bold">0</strong> 檔進行中活動</span>
+            <span>共彙整 <strong id="totalActiveCount" class="text-slate-800 font-bold">0</strong> 檔最新情報</span>
           </div>
         </div>
       </div>
@@ -102,12 +100,12 @@
   </header>
 
   <!-- 黏性搜尋列與分類篩選膠囊（手機單手好滑設計） -->
-  <section aria-label="搜尋與分類篩選" class="sticky top-0 z-30 backdrop-blur-xl bg-white/88 border-b border-slate-200/80 shadow-sm">
+  <section aria-label="搜尋與分類篩選" class="sticky top-0 z-30 backdrop-blur-xl bg-white/90 border-b border-slate-200/80 shadow-sm">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 sm:py-3.5 space-y-2.5">
       <!-- 搜尋框 + 排序切換 -->
       <div class="flex items-center gap-2.5">
         <div class="relative flex-1">
-          <label for="searchInput" class="sr-only">搜尋店名、捷運站、地點或優惠內容</label>
+          <label for="searchInput" class="sr-only">搜尋店名、捷運站、壽星優惠或關鍵字</label>
           <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400">
             <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
@@ -117,8 +115,8 @@
             id="searchInput"
             type="search"
             autocomplete="off"
-            placeholder="搜尋店名、捷運站（如：中山站）、商圈或買一送一..."
-            class="w-full pl-10 pr-10 py-2.5 sm:py-2.5 rounded-2xl bg-slate-100/90 hover:bg-slate-100 focus:bg-white text-sm sm:text-base text-slate-900 placeholder:text-slate-400 border border-transparent focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/12 outline-none transition-all"
+            placeholder="搜尋店名、捷運站（如：中山站）、當日壽星、買一送一..."
+            class="w-full pl-10 pr-10 py-2.5 rounded-2xl bg-slate-100/90 hover:bg-slate-100 focus:bg-white text-sm sm:text-base text-slate-900 placeholder:text-slate-400 border border-transparent focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/12 outline-none transition-all"
           />
           <button
             id="clearSearchBtn"
@@ -135,7 +133,7 @@
           id="sortToggleBtn"
           type="button"
           title="切換排序方式"
-          class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-2xl border border-slate-200 bg-white hover:bg-slate-50 active:scale-[0.98] text-xs sm:text-sm font-semibold text-slate-700 transition-all shadow-2xs"
+          class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-2xl border border-slate-200 bg-white hover:bg-slate-50 active:scale-[0.98] text-xs sm:text-sm font-semibold text-slate-700 transition-all shadow-2xs cursor-pointer"
         >
           <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12" />
@@ -144,17 +142,28 @@
         </button>
       </div>
 
-      <!-- 分類篩選膠囊列：全部／新開幕／快閃店／限時優惠／即將到期 -->
+      <!-- 主分類篩選膠囊列 -->
       <div
         id="categoryPills"
         role="tablist"
         aria-label="活動分類篩選"
         class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5 -mx-4 px-4 sm:mx-0 sm:px-0"
+      ></div>
+
+      <!-- 🎂 壽星優惠專屬次分類篩選列（點擊「🎂 壽星優惠」時自動展開：全部／當月壽星／當日壽星／當週壽星） -->
+      <div
+        id="birthdaySubBar"
+        aria-label="壽星資格次分類篩選"
+        class="hidden items-center gap-2 overflow-x-auto no-scrollbar py-1.5 px-3 rounded-2xl bg-gradient-to-r from-pink-50/90 via-rose-50/80 to-amber-50/70 border border-pink-200/80"
       >
-        <!-- 由 JS 動態渲染並帶入即時數量 -->
+        <span class="shrink-0 text-xs font-bold text-pink-700 flex items-center gap-1">
+          <span>🎂</span>
+          <span>壽星資格：</span>
+        </span>
+        <div id="birthdaySubPills" class="flex items-center gap-1.5"></div>
       </div>
 
-      <!-- 熱門捷運站快篩列（當資料含有捷運站標籤時自動浮現） -->
+      <!-- 熱門捷運站快篩列 -->
       <div id="mrtQuickBarWrapper" class="hidden items-center gap-1.5 overflow-x-auto no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 pt-0.5">
         <span class="shrink-0 text-[11px] font-semibold text-slate-400 mr-0.5 flex items-center gap-1">
           <svg class="w-3.5 h-3.5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -175,7 +184,7 @@
       <button
         id="resetAllFiltersBtn"
         type="button"
-        class="hidden text-indigo-600 hover:text-indigo-700 font-semibold underline underline-offset-4"
+        class="hidden text-indigo-600 hover:text-indigo-700 font-semibold underline underline-offset-4 cursor-pointer"
       >
         重設篩選
       </button>
@@ -236,7 +245,7 @@
       <button
         id="emptyResetBtn"
         type="button"
-        class="mt-5 inline-flex items-center justify-center px-5 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-all shadow-sm"
+        class="mt-5 inline-flex items-center justify-center px-5 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-all shadow-sm cursor-pointer"
       >
         查看全部活動
       </button>
@@ -247,37 +256,53 @@
       <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center font-bold text-xl">
         !
       </div>
-      <h2 class="text-lg font-bold text-slate-900">尚未載入優惠資料檔</h2>
+      <h2 class="text-lg font-bold text-slate-900">尚未載入任何優惠資料檔</h2>
       <p id="errorStateDesc" class="mt-2 text-sm text-slate-600 leading-relaxed">
-        無法讀取 <code class="px-1.5 py-0.5 rounded bg-white border border-rose-200 text-xs">./data/deals.json</code>。請先確認已執行 <code class="px-1.5 py-0.5 rounded bg-white border border-rose-200 text-xs">python scripts/fetch_deals.py</code> 產出最新資料。
+        無法讀取 <code class="px-1.5 py-0.5 rounded bg-white border border-rose-200 text-xs">./data/*.json</code>。請先執行資料抓取腳本產出最新 JSON。
       </p>
       <button
         id="retryFetchBtn"
         type="button"
-        class="mt-5 inline-flex items-center gap-1.5 px-5 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-all"
+        class="mt-5 inline-flex items-center gap-1.5 px-5 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-all cursor-pointer"
       >
         重新載入資料
       </button>
     </div>
   </main>
 
-  <!-- 頁尾資訊 -->
-  <footer class="border-t border-slate-200/80 bg-white/80 mt-auto">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
-      <p>雙北新店與優惠情報站 · 每日台灣時間 10:15 自動同步更新（已自動過濾過期活動）</p>
-      <p>實際活動內容與營業時間請以各品牌官方最新公告為準</p>
+  <!-- 頁尾資訊與 AI 免責聲明 -->
+  <footer class="border-t border-slate-200/80 bg-white/85 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-2 text-xs text-slate-500">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <p class="font-medium text-slate-600">雙北新店與優惠情報站 · 每日台灣時間 06:45 自動同步更新（每月 1、25 號更新壽星專區）</p>
+        <p class="text-slate-400">已自動過濾明確過期之活動</p>
+      </div>
+      <p class="text-slate-500 leading-relaxed">
+        本頁資訊由 AI 自動彙整自公開媒體、社群與官方公告，實際兌換條件與發券規則以門市及官方最新公告為準。
+      </p>
     </div>
   </footer>
 
   <script>
     (() => {
-      // 固定五大篩選膠囊（符合規格：全部／新開幕／快閃店／限時優惠／即將到期）
+      // 主分類篩選膠囊（含 🚀 搶先預告、🎂 壽星優惠、🔥 省錢海巡、新開幕、快閃店、限時優惠、即將到期）
       const FILTER_TABS = [
         { id: '全部', label: '全部', icon: '✨' },
+        { id: '搶先預告', label: '搶先預告', icon: '🚀' },
+        { id: '壽星優惠', label: '壽星優惠', icon: '🎂' },
+        { id: '省錢海巡', label: '省錢海巡', icon: '🔥' },
         { id: '新開幕', label: '新開幕', icon: '🎉' },
         { id: '快閃店', label: '快閃店', icon: '⚡' },
         { id: '限時優惠', label: '限時優惠', icon: '🏷️' },
-        { id: '即將到期', label: '即將到期', icon: '🔥' },
+        { id: '即將到期', label: '即將到期', icon: '⏰' },
+      ];
+
+      // 🎂 壽星優惠次分類膠囊
+      const BIRTHDAY_SUB_TABS = [
+        { id: '全部', label: '全部' },
+        { id: '當月壽星', label: '當月壽星' },
+        { id: '當日壽星', label: '當日壽星' },
+        { id: '當週壽星', label: '當週壽星' },
       ];
 
       // 台北／新北／機捷官方路線代表色
@@ -294,6 +319,12 @@
 
       // 分類視覺主題色系
       const CATEGORY_STYLES = {
+        '壽星優惠': {
+          badge: 'bg-pink-50 text-pink-700 ring-1 ring-inset ring-pink-600/20',
+          dot: 'bg-pink-500',
+          accentBar: 'from-pink-500 via-rose-400 to-amber-400',
+          highlightBg: 'bg-pink-50/45 border-pink-100/90',
+        },
         '新開幕': {
           badge: 'bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20',
           dot: 'bg-emerald-500',
@@ -310,7 +341,7 @@
           badge: 'bg-amber-50 text-amber-800 ring-1 ring-inset ring-amber-600/25',
           dot: 'bg-amber-500',
           accentBar: 'from-amber-500 to-orange-400',
-          highlightBg: 'bg-amber-50/55 border-amber-100/90',
+          highlightBg: 'bg-amber-50/50 border-amber-100/90',
         },
         'default': {
           badge: 'bg-sky-50 text-sky-700 ring-1 ring-inset ring-sky-600/20',
@@ -323,12 +354,12 @@
       const state = {
         deals: [],
         activeTab: '全部',
+        birthdaySubTab: '全部',
         searchQuery: '',
         selectedMrt: '',
         sortByExpiry: false,
       };
 
-      // DOM 參照
       const els = {
         lastUpdatedText: document.getElementById('lastUpdatedText'),
         totalActiveCount: document.getElementById('totalActiveCount'),
@@ -338,6 +369,8 @@
         sortToggleBtn: document.getElementById('sortToggleBtn'),
         sortLabel: document.getElementById('sortLabel'),
         categoryPills: document.getElementById('categoryPills'),
+        birthdaySubBar: document.getElementById('birthdaySubBar'),
+        birthdaySubPills: document.getElementById('birthdaySubPills'),
         mrtQuickBarWrapper: document.getElementById('mrtQuickBarWrapper'),
         mrtQuickPills: document.getElementById('mrtQuickPills'),
         resultSummaryBar: document.getElementById('resultSummaryBar'),
@@ -363,29 +396,80 @@
           .replace(/'/g, '&#39;');
       }
 
-      function formatUpdatedTime(payload) {
-        if (payload.updated_at_display) {
-          return payload.updated_at_display;
-        }
-        if (payload.updated_at) {
-          const dt = new Date(payload.updated_at);
-          if (!Number.isNaN(dt.getTime())) {
-            return dt.toLocaleString('zh-TW', {
-              timeZone: 'Asia/Taipei',
-              year: 'numeric',
-              month: '2-digit',
-              day: '2-digit',
-              hour: '2-digit',
-              minute: '2-digit',
-              hour12: false,
-            });
+      // 將【事前準備】內的關鍵動作字眼自動加粗凸顯（先 escapeHtml 再標記，安全防範 XSS）
+      function highlightPrepKeywords(rawPrepText) {
+        const safe = escapeHtml(rawPrepText);
+        const kwRegex = /(LINE(?:\s*好友|\s*官方帳號|\s*會員)?|APP|App|前一個月|生日前\s*\d+\s*[天日週個]?月?|前\s*\d+\s*[天日]|提前[^\s，、；。()（）]{0,5}訂位|預先訂位|電話訂位|線上訂位|預約訂位|提前預約|完成註冊|註冊會員|加入會員|下載註冊|會員領券|領取優惠券|領券|身分證(?:件)?|有效證件)/g;
+        return safe.replace(
+          kwRegex,
+          '<strong class="font-extrabold text-amber-950 bg-amber-200/70 px-1 py-0.2 rounded">$1</strong>'
+        );
+      }
+
+      // 解析卡片內文，拆離【優惠內容】、【事前準備】與【使用門檻】
+      function parseHighlightSections(deal) {
+        const raw = String(deal.highlight || '').trim();
+        let mainOffer = '';
+        let prepText = String(deal.prep_requirements || '').trim();
+        let thresholdText = String(deal.usage_threshold || '').trim();
+
+        if (raw.includes('【事前準備】') || raw.includes('【優惠內容】') || raw.includes('【使用門檻】')) {
+          const offerMatch = raw.match(/【優惠內容】([\s\S]*?)(?=【事前準備】|【使用門檻】|$)/);
+          const prepMatch = raw.match(/【事前準備】([\s\S]*?)(?=【優惠內容】|【使用門檻】|$)/);
+          const threshMatch = raw.match(/【使用門檻】([\s\S]*?)(?=【優惠內容】|【事前準備】|$)/);
+
+          if (offerMatch) {
+            mainOffer = offerMatch[1].trim();
+          } else {
+            // 若無【優惠內容】標籤但有【事前準備】，取【事前準備】之前的段落作為主優惠內容
+            mainOffer = raw.split(/【事前準備】|【使用門檻】/)[0].trim();
           }
+          if (prepMatch && prepMatch[1].trim()) {
+            prepText = prepMatch[1].trim();
+          }
+          if (threshMatch && threshMatch[1].trim()) {
+            thresholdText = threshMatch[1].trim();
+          }
+        } else {
+          mainOffer = String(deal.offer_content || raw).trim();
         }
-        return '尚未同步';
+
+        return { mainOffer, prepText, thresholdText };
+      }
+
+      function isBirthdayDeal(deal) {
+        if (deal.data_source === 'birthday_patrol') return true;
+        if (deal.category === '壽星優惠' || deal.raw_category === '壽星優惠') return true;
+        if (Array.isArray(deal.categories) && deal.categories.includes('壽星優惠')) return true;
+        if (Array.isArray(deal.birthday_scopes) && deal.birthday_scopes.length > 0) return true;
+        return /(?:當月|當日|當週)壽星/.test(`${deal.title || ''} ${deal.raw_category || ''}`);
+      }
+
+      function isPatrolDeal(deal) {
+        return (
+          deal.data_source === 'ptt_patrol' ||
+          deal.data_source === 'daily_patrol' ||
+          deal.data_source === 'news_patrol'
+        );
+      }
+
+      function matchesBirthdaySubTab(deal, subTabId) {
+        if (subTabId === '全部') return true;
+        if (Array.isArray(deal.birthday_scopes) && deal.birthday_scopes.includes(subTabId)) {
+          return true;
+        }
+        const text = `${deal.title || ''} ${deal.highlight || ''}`;
+        if (subTabId === '當月壽星' && /當月(?:／當日|\/當日)?壽星|當月/.test(text)) return true;
+        if (subTabId === '當日壽星' && /當日壽星|當月[／/]當日壽星|生日當天|生日當日/.test(text)) return true;
+        if (subTabId === '當週壽星' && /當週壽星|生日當週/.test(text)) return true;
+        return false;
       }
 
       function matchesTab(deal, tabId) {
         if (tabId === '全部') return true;
+        if (tabId === '搶先預告') return Boolean(deal.is_upcoming || deal.status === 'upcoming');
+        if (tabId === '壽星優惠') return isBirthdayDeal(deal);
+        if (tabId === '省錢海巡') return isPatrolDeal(deal);
         if (tabId === '即將到期') return Boolean(deal.is_expiring_soon);
         if (Array.isArray(deal.categories) && deal.categories.includes(tabId)) return true;
         return deal.category === tabId || deal.raw_category === tabId;
@@ -396,14 +480,19 @@
         const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
         const haystack = [
           deal.title,
+          deal.brand_key || '',
           deal.category,
           deal.raw_category,
+          ...(Array.isArray(deal.birthday_scopes) ? deal.birthday_scopes : []),
           deal.location,
           ...(Array.isArray(deal.mrt_stations) ? deal.mrt_stations : []),
           deal.highlight,
+          deal.prep_requirements || '',
+          deal.usage_threshold || '',
           deal.date_raw,
           deal.source_label,
           deal.expiry_badge || '',
+          deal.upcoming_badge || '',
         ]
           .join(' ')
           .toLowerCase();
@@ -417,26 +506,41 @@
       }
 
       function getFilteredDeals() {
-        const filtered = state.deals.filter(
-          (deal) =>
-            matchesTab(deal, state.activeTab) &&
-            matchesMrt(deal, state.selectedMrt) &&
-            matchesSearch(deal, state.searchQuery)
-        );
+        const filtered = state.deals.filter((deal) => {
+          if (!matchesTab(deal, state.activeTab)) return false;
+          if (state.activeTab === '壽星優惠' && !matchesBirthdaySubTab(deal, state.birthdaySubTab)) {
+            return false;
+          }
+          if (!matchesMrt(deal, state.selectedMrt)) return false;
+          if (!matchesSearch(deal, state.searchQuery)) return false;
+          return true;
+        });
+
+        if (state.activeTab === '搶先預告') {
+          return [...filtered].sort((a, b) => {
+            const ua = typeof a.days_until_start === 'number' ? a.days_until_start : 99999;
+            const ub = typeof b.days_until_start === 'number' ? b.days_until_start : 99999;
+            if (ua !== ub) return ua - ub;
+            return (b.row_number || 0) - (a.row_number || 0);
+          });
+        }
 
         if (state.sortByExpiry || state.activeTab === '即將到期') {
           return [...filtered].sort((a, b) => {
+            const aUpcoming = Boolean(a.is_upcoming);
+            const bUpcoming = Boolean(b.is_upcoming);
+            if (aUpcoming !== bUpcoming) return aUpcoming ? 1 : -1;
             const da = typeof a.days_remaining === 'number' ? a.days_remaining : 99999;
             const db = typeof b.days_remaining === 'number' ? b.days_remaining : 99999;
             if (da !== db) return da - db;
-            return (a.row_number || 0) - (b.row_number || 0);
+            return (b.row_number || 0) - (a.row_number || 0);
           });
         }
+
         return filtered;
       }
 
       function computeTabCounts() {
-        // 計算各膠囊在目前搜尋詞與捷運篩選下的筆數（讓使用者一目了然各分類命中數）
         const baseDeals = state.deals.filter(
           (d) => matchesMrt(d, state.selectedMrt) && matchesSearch(d, state.searchQuery)
         );
@@ -447,26 +551,48 @@
         return counts;
       }
 
+      function computeBirthdaySubCounts() {
+        const bdayBase = state.deals.filter(
+          (d) =>
+            isBirthdayDeal(d) &&
+            matchesMrt(d, state.selectedMrt) &&
+            matchesSearch(d, state.searchQuery)
+        );
+        const counts = {};
+        for (const sub of BIRTHDAY_SUB_TABS) {
+          counts[sub.id] = bdayBase.filter((d) => matchesBirthdaySubTab(d, sub.id)).length;
+        }
+        return counts;
+      }
+
       function renderCategoryPills() {
         const counts = computeTabCounts();
         els.categoryPills.innerHTML = FILTER_TABS.map((tab) => {
           const isActive = state.activeTab === tab.id;
           const count = counts[tab.id] ?? 0;
           const isUrgentTab = tab.id === '即將到期';
+          const isUpcomingTab = tab.id === '搶先預告';
+          const isBdayTab = tab.id === '壽星優惠';
+          const isPatrolTab = tab.id === '省錢海巡';
 
-          const activeClasses = isUrgentTab
-            ? 'bg-rose-600 text-white border-rose-600 shadow-pill'
-            : 'bg-slate-900 text-white border-slate-900 shadow-pill';
+          let activeClasses = 'bg-slate-900 text-white border-slate-900 shadow-pill';
+          if (isUrgentTab) activeClasses = 'bg-rose-600 text-white border-rose-600 shadow-pill';
+          else if (isUpcomingTab) activeClasses = 'bg-indigo-600 text-white border-indigo-600 shadow-pill';
+          else if (isBdayTab) activeClasses = 'bg-pink-600 text-white border-pink-600 shadow-pill';
+          else if (isPatrolTab) activeClasses = 'bg-orange-600 text-white border-orange-600 shadow-pill';
 
-          const inactiveClasses = isUrgentTab && count > 0
-            ? 'bg-rose-50/90 text-rose-700 border-rose-200 hover:bg-rose-100/80'
-            : 'bg-white text-slate-700 border-slate-200/90 hover:bg-slate-50 hover:border-slate-300';
+          let inactiveClasses = 'bg-white text-slate-700 border-slate-200/90 hover:bg-slate-50 hover:border-slate-300';
+          if (isUrgentTab && count > 0) inactiveClasses = 'bg-rose-50/90 text-rose-700 border-rose-200 hover:bg-rose-100/80';
+          else if (isUpcomingTab && count > 0) inactiveClasses = 'bg-indigo-50/90 text-indigo-700 border-indigo-200 hover:bg-indigo-100/80';
+          else if (isBdayTab && count > 0) inactiveClasses = 'bg-pink-50/90 text-pink-700 border-pink-200 hover:bg-pink-100/80';
+          else if (isPatrolTab && count > 0) inactiveClasses = 'bg-orange-50/90 text-orange-800 border-orange-200 hover:bg-orange-100/80';
 
-          const badgeClasses = isActive
-            ? 'bg-white/20 text-white'
-            : isUrgentTab && count > 0
-              ? 'bg-rose-200/75 text-rose-800'
-              : 'bg-slate-100 text-slate-600';
+          let badgeClasses = 'bg-slate-100 text-slate-600';
+          if (isActive) badgeClasses = 'bg-white/20 text-white';
+          else if (isUrgentTab && count > 0) badgeClasses = 'bg-rose-200/75 text-rose-800';
+          else if (isUpcomingTab && count > 0) badgeClasses = 'bg-indigo-200/75 text-indigo-800';
+          else if (isBdayTab && count > 0) badgeClasses = 'bg-pink-200/75 text-pink-800';
+          else if (isPatrolTab && count > 0) badgeClasses = 'bg-orange-200/75 text-orange-900';
 
           return `
             <button
@@ -481,6 +607,37 @@
               <span class="px-1.5 py-0.2 rounded-full text-[11px] font-bold leading-5 ${badgeClasses}">
                 ${count}
               </span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      function renderBirthdaySubBar() {
+        if (state.activeTab !== '壽星優惠') {
+          els.birthdaySubBar.classList.add('hidden');
+          els.birthdaySubBar.classList.remove('flex');
+          return;
+        }
+
+        els.birthdaySubBar.classList.remove('hidden');
+        els.birthdaySubBar.classList.add('flex');
+
+        const subCounts = computeBirthdaySubCounts();
+        els.birthdaySubPills.innerHTML = BIRTHDAY_SUB_TABS.map((sub) => {
+          const active = state.birthdaySubTab === sub.id;
+          const cnt = subCounts[sub.id] ?? 0;
+          return `
+            <button
+              type="button"
+              data-bday-sub="${escapeHtml(sub.id)}"
+              class="shrink-0 inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                active
+                  ? 'bg-pink-600 text-white shadow-2xs'
+                  : 'bg-white/90 text-pink-800 border border-pink-200 hover:bg-pink-100/70'
+              }"
+            >
+              <span>${escapeHtml(sub.label)}</span>
+              <span class="text-[11px] px-1.5 rounded-full ${active ? 'bg-white/25 text-white' : 'bg-pink-100 text-pink-700'}">${cnt}</span>
             </button>
           `;
         }).join('');
@@ -501,7 +658,6 @@
           return;
         }
 
-        // 取出現次數最多的前 10 個捷運站
         const topStations = [...stationCounts.entries()]
           .sort((a, b) => b[1] - a[1])
           .slice(0, 10);
@@ -564,44 +720,110 @@
       }
 
       function renderCard(deal) {
-        const style = CATEGORY_STYLES[deal.category] || CATEGORY_STYLES.default;
+        const bday = isBirthdayDeal(deal);
+        const patrol = isPatrolDeal(deal);
+        const styleKey = bday ? '壽星優惠' : deal.category;
+        const style = CATEGORY_STYLES[styleKey] || CATEGORY_STYLES.default;
+
         const hasValidUrl = Boolean(deal.source_url && /^https?:\/\//i.test(deal.source_url));
         const wrapperTag = hasValidUrl ? 'a' : 'article';
         const linkAttrs = hasValidUrl
           ? `href="${escapeHtml(deal.source_url)}" target="_blank" rel="noopener noreferrer"`
           : '';
 
-        const urgentBadgeHtml = deal.is_expiring_soon
-          ? `
+        const isUpcoming = Boolean(deal.is_upcoming || deal.status === 'upcoming');
+        const upcomingText = deal.upcoming_badge
+          ? deal.upcoming_badge
+          : (typeof deal.days_until_start === 'number'
+              ? `搶先預告（${deal.days_until_start} 天後開跑）`
+              : '搶先預告');
+
+        let statusBadgeHtml = '';
+        if (isUpcoming) {
+          statusBadgeHtml = `
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-xs font-bold shadow-2xs">
+              <span>🚀</span>
+              <span>${escapeHtml(upcomingText)}</span>
+            </span>
+          `;
+        } else if (deal.is_expiring_soon) {
+          statusBadgeHtml = `
             <span class="urgent-pulse inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rose-600 text-white text-xs font-bold shadow-2xs">
               <span>🔥</span>
               <span>${escapeHtml(deal.expiry_badge || '3 天內到期')}</span>
             </span>
+          `;
+        } else if (patrol) {
+          statusBadgeHtml = `
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-orange-50 text-orange-700 ring-1 ring-inset ring-orange-500/25 text-xs font-bold">
+              <span>🔥</span>
+              <span>省錢海巡</span>
+            </span>
+          `;
+        }
+
+        let displayCat = bday ? '🎂 壽星優惠' : (deal.raw_category || deal.category || '精選情報');
+        if (isUpcoming && !bday) {
+          displayCat = displayCat
+            .replace(/[（(][^()（）]*搶先預告[^()（）]*[)）]/g, '')
+            .replace(/[／/|｜]\s*搶先預告/g, '')
+            .trim() || deal.category || '搶先預告';
+        }
+
+        let cardBorderClasses = 'border-slate-200/80';
+        let topBarGradient = style.accentBar;
+        if (isUpcoming) {
+          cardBorderClasses = 'border-indigo-200/90 ring-1 ring-indigo-500/12';
+          topBarGradient = 'from-indigo-600 via-sky-500 to-cyan-400';
+        } else if (deal.is_expiring_soon) {
+          cardBorderClasses = 'border-rose-200/90 ring-1 ring-rose-500/10';
+          topBarGradient = 'from-rose-500 via-orange-500 to-amber-400';
+        } else if (bday) {
+          cardBorderClasses = 'border-pink-200/80';
+          topBarGradient = 'from-pink-500 via-rose-400 to-amber-400';
+        }
+
+        const { mainOffer, prepText, thresholdText } = parseHighlightSections(deal);
+
+        // 醒目的黃色／橘色邊框【事前準備】提醒框（自動將 LINE、APP、前一個月、提前訂位等關鍵字加粗）
+        const prepCalloutHtml = prepText
+          ? `
+            <div class="rounded-2xl bg-gradient-to-br from-amber-50 via-orange-50/85 to-yellow-50/90 border-2 border-amber-400/90 p-3.5 shadow-2xs">
+              <div class="flex items-center gap-1.5 text-xs font-extrabold text-amber-900 mb-1">
+                <span>⚠️</span>
+                <span>事前準備（領券／訂位提醒）</span>
+              </div>
+              <p class="text-xs sm:text-[13px] text-amber-950 font-medium leading-relaxed">
+                ${highlightPrepKeywords(prepText)}
+              </p>
+            </div>
           `
           : '';
 
-        const displayCat = deal.raw_category || deal.category || '精選情報';
+        const thresholdHtml = thresholdText
+          ? `
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 px-3 py-2 text-xs text-slate-600 leading-relaxed">
+              <span class="font-bold text-slate-700">使用門檻：</span>${escapeHtml(thresholdText)}
+            </div>
+          `
+          : '';
 
         return `
           <${wrapperTag}
             ${linkAttrs}
-            class="group relative flex flex-col justify-between rounded-3xl bg-white border ${
-              deal.is_expiring_soon ? 'border-rose-200/90 ring-1 ring-rose-500/10' : 'border-slate-200/80'
-            } p-5 sm:p-6 shadow-card hover:shadow-card-hover hover:-translate-y-0.5 active:scale-[0.995] transition-all duration-200 overflow-hidden focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
+            class="group relative flex flex-col justify-between rounded-3xl bg-white border ${cardBorderClasses} p-5 sm:p-6 shadow-card hover:shadow-card-hover hover:-translate-y-0.5 active:scale-[0.995] transition-all duration-200 overflow-hidden focus:outline-none focus:ring-4 focus:ring-indigo-500/20"
           >
             <!-- 頂部細緻色帶 -->
-            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r ${
-              deal.is_expiring_soon ? 'from-rose-500 via-orange-500 to-amber-400' : style.accentBar
-            }"></div>
+            <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r ${topBarGradient}"></div>
 
-            <div class="space-y-3.5">
-              <!-- 分類標籤 + 即將到期警示 -->
+            <div class="space-y-3">
+              <!-- 分類標籤 + 狀態徽章 -->
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold ${style.badge}">
-                  <span class="w-1.5 h-1.5 rounded-full ${style.dot}"></span>
-                  <span>${escapeHtml(displayCat || '精選情報')}</span>
+                  ${bday ? '' : `<span class="w-1.5 h-1.5 rounded-full ${style.dot}"></span>`}
+                  <span>${escapeHtml(displayCat)}</span>
                 </span>
-                ${urgentBadgeHtml}
+                ${statusBadgeHtml}
               </div>
 
               <!-- 店名或品牌 -->
@@ -611,16 +833,22 @@
 
               <!-- 優惠內容或必看亮點 -->
               ${
-                deal.highlight
+                mainOffer
                   ? `
                 <div class="rounded-2xl p-3.5 border ${style.highlightBg}">
-                  <p class="text-sm text-slate-700 font-medium leading-relaxed">
-                    ${escapeHtml(deal.highlight)}
+                  <p class="text-sm text-slate-700 font-medium leading-relaxed whitespace-pre-line">
+                    ${escapeHtml(mainOffer)}
                   </p>
                 </div>
               `
                   : ''
               }
+
+              <!-- 獨立醒目黃／橘邊框【事前準備】提醒框 -->
+              ${prepCalloutHtml}
+
+              <!-- 使用門檻（若有） -->
+              ${thresholdHtml}
 
               <!-- 雙北地點與鄰近捷運站 -->
               <div class="space-y-2 pt-0.5">
@@ -656,14 +884,14 @@
                 hasValidUrl
                   ? `
                 <span class="shrink-0 inline-flex items-center gap-1 font-bold text-indigo-600 group-hover:text-indigo-700">
-                  <span class="max-w-[110px] truncate">${escapeHtml(deal.source_label || '查看原文')}</span>
+                  <span class="max-w-[125px] truncate">${escapeHtml(deal.source_label || '查看原文')}</span>
                   <svg class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9" />
                   </svg>
                 </span>
               `
                   : `
-                <span class="shrink-0 text-slate-400 font-medium truncate max-w-[120px]">
+                <span class="shrink-0 text-slate-400 font-medium truncate max-w-[130px]">
                   ${escapeHtml(deal.source_label || '官方資訊')}
                 </span>
               `
@@ -675,26 +903,33 @@
 
       function renderAll() {
         renderCategoryPills();
+        renderBirthdaySubBar();
         renderMrtQuickBar();
 
         const filtered = getFilteredDeals();
         const hasActiveFilters =
           state.activeTab !== '全部' ||
+          (state.activeTab === '壽星優惠' && state.birthdaySubTab !== '全部') ||
           Boolean(state.searchQuery.trim()) ||
           Boolean(state.selectedMrt);
 
-        // 更新搜尋結果摘要列
         els.resultSummaryBar.classList.remove('hidden');
         els.resultSummaryBar.classList.add('flex');
 
         const filterParts = [];
-        if (state.activeTab !== '全部') filterParts.push(`分類「${state.activeTab}」`);
+        if (state.activeTab !== '全部') {
+          if (state.activeTab === '壽星優惠' && state.birthdaySubTab !== '全部') {
+            filterParts.push(`分類「壽星優惠 · ${state.birthdaySubTab}」`);
+          } else {
+            filterParts.push(`分類「${state.activeTab}」`);
+          }
+        }
         if (state.selectedMrt) filterParts.push(`鄰近「${state.selectedMrt}」`);
         if (state.searchQuery.trim()) filterParts.push(`關鍵字「${state.searchQuery.trim()}」`);
 
         els.resultSummaryText.textContent = filterParts.length
           ? `${filterParts.join('＋')}：共找到 ${filtered.length} 檔活動`
-          : `目前顯示全部 ${filtered.length} 檔雙北新店與優惠情報`;
+          : `目前顯示全部 ${filtered.length} 檔雙北新店、壽星與省錢情報`;
 
         if (hasActiveFilters) {
           els.resetAllFiltersBtn.classList.remove('hidden');
@@ -709,11 +944,11 @@
 
           if (state.deals.length === 0) {
             els.emptyStateTitle.textContent = '目前尚無進行中的優惠活動';
-            els.emptyStateDesc.textContent = '試算表資料可能皆已過期或尚未同步，系統將於每日 10:15 自動檢查更新。';
+            els.emptyStateDesc.textContent = '資料可能皆已過期或尚未同步，系統將於每日 06:45 自動檢查更新。';
             els.emptyResetBtn.classList.add('hidden');
           } else {
             els.emptyStateTitle.textContent = '找不到符合篩選條件的活動';
-            els.emptyStateDesc.textContent = '試試看搜尋其他捷運站、商圈名稱，或一鍵清除篩選查看全部雙北情報。';
+            els.emptyStateDesc.textContent = '試試看切換其他分類膠囊、壽星次分類，或清除搜尋條件查看全部雙北情報。';
             els.emptyResetBtn.classList.remove('hidden');
           }
           return;
@@ -727,6 +962,7 @@
 
       function resetFilters() {
         state.activeTab = '全部';
+        state.birthdaySubTab = '全部';
         state.searchQuery = '';
         state.selectedMrt = '';
         els.searchInput.value = '';
@@ -735,39 +971,122 @@
         renderAll();
       }
 
-      async function loadDeals() {
+      // 依品牌與標題做跨來源基礎去重（人工試算表項目完整保留，海巡與壽星自動去重）
+      function makeDedupSignature(deal) {
+        const scopePrefix = isBirthdayDeal(deal) ? 'bday:' : 'deal:';
+        const rawTitle = String(deal.title || '')
+          .toLowerCase()
+          .replace(/[（(][^()（）]*(?:當月|當日|當週|壽星)[^()（）]*[)）]/g, '')
+          .replace(/[\s\-_—–·•「」『』【】()（）/／,，.。!！?？:：]+/g, '');
+        const rawBrand = String(deal.brand_key || '')
+          .toLowerCase()
+          .replace(/[\s\W_]+/g, '');
+        const core = isBirthdayDeal(deal)
+          ? (rawBrand || rawTitle.slice(0, 8))
+          : rawTitle.slice(0, 11);
+        return `${scopePrefix}${core || deal.id || Math.random()}`;
+      }
+
+      function formatTimestamp(isoStr, fallbackDisplay) {
+        if (fallbackDisplay && fallbackDisplay !== '尚未同步') return fallbackDisplay;
+        if (!isoStr) return '';
+        const dt = new Date(isoStr);
+        if (Number.isNaN(dt.getTime())) return '';
+        return dt.toLocaleString('zh-TW', {
+          timeZone: 'Asia/Taipei',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false,
+        });
+      }
+
+      async function fetchSingleJson(path, defaultSource) {
+        const resp = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!resp.ok) {
+          throw new Error(`${path} HTTP ${resp.status}`);
+        }
+        const payload = await resp.json();
+        const rawDeals = Array.isArray(payload) ? payload : (payload.deals || []);
+        const normalizedDeals = rawDeals.map((d) => ({
+          ...d,
+          data_source: d.data_source || payload.data_source || defaultSource,
+        }));
+        return {
+          updatedAt: payload.updated_at || null,
+          updatedDisplay: payload.updated_at_display || '',
+          deals: normalizedDeals,
+        };
+      }
+
+      async function loadAllDeals() {
         els.loadingGrid.classList.remove('hidden');
         els.dealsGrid.classList.add('hidden');
         els.emptyState.classList.add('hidden');
         els.errorState.classList.add('hidden');
 
-        try {
-          // 加上時間戳避免瀏覽器與 GitHub Pages CDN 快取
-          const resp = await fetch(`./data/deals.json?t=${Date.now()}`, {
-            cache: 'no-store',
-          });
-          if (!resp.ok) {
-            throw new Error(`HTTP ${resp.status}`);
-          }
-          const payload = await resp.json();
-          const deals = Array.isArray(payload) ? payload : (payload.deals || []);
+        // 改用 Promise.allSettled 同時讀取三份 JSON（任一檔案尚未生成亦不中斷網站運作）
+        const sources = [
+          { path: './data/deals.json', defaultSource: 'google_sheet' },
+          { path: './data/patrol_deals.json', defaultSource: 'ptt_patrol' },
+          { path: './data/birthday_deals.json', defaultSource: 'birthday_patrol' },
+        ];
 
-          state.deals = deals;
-          els.lastUpdatedText.textContent = formatUpdatedTime(payload);
-          els.totalActiveCount.textContent = String(deals.length);
-          els.headerStatsBadge.classList.remove('hidden');
+        const results = await Promise.allSettled(
+          sources.map((s) => fetchSingleJson(s.path, s.defaultSource))
+        );
 
-          els.loadingGrid.classList.add('hidden');
-          renderAll();
-        } catch (err) {
-          console.error('[loadDeals] 讀取 deals.json 失敗：', err);
+        const fulfilled = results
+          .filter((r) => r.status === 'fulfilled')
+          .map((r) => r.value);
+
+        if (fulfilled.length === 0) {
           els.loadingGrid.classList.add('hidden');
           els.lastUpdatedText.textContent = '尚未產出資料';
           els.errorState.classList.remove('hidden');
+          return;
         }
+
+        // 合併並依品牌與標題做基礎去重（優先順序：人工試算表 -> 每日省錢海巡 -> 壽星專區）
+        const mergedDeals = [];
+        const seenSignatures = new Set();
+
+        for (const group of fulfilled) {
+          for (const deal of group.deals) {
+            const sig = makeDedupSignature(deal);
+            if (deal.data_source !== 'google_sheet' && seenSignatures.has(sig)) continue;
+            seenSignatures.add(sig);
+            mergedDeals.push(deal);
+          }
+        }
+
+        // 挑出三份來源中最新的一筆更新時間顯示
+        let latestEpoch = 0;
+        let latestDisplay = '';
+        for (const group of fulfilled) {
+          if (group.updatedAt) {
+            const ep = new Date(group.updatedAt).getTime();
+            if (!Number.isNaN(ep) && ep > latestEpoch) {
+              latestEpoch = ep;
+              latestDisplay = formatTimestamp(group.updatedAt, group.updatedDisplay);
+            }
+          } else if (!latestDisplay && group.updatedDisplay && group.updatedDisplay !== '尚未同步') {
+            latestDisplay = group.updatedDisplay;
+          }
+        }
+
+        state.deals = mergedDeals;
+        els.lastUpdatedText.textContent = latestDisplay || '已同步';
+        els.totalActiveCount.textContent = String(mergedDeals.length);
+        els.headerStatsBadge.classList.remove('hidden');
+
+        els.loadingGrid.classList.add('hidden');
+        renderAll();
       }
 
-      // 事件綁定：關鍵字即時搜尋
+      // 事件綁定：即時搜尋
       els.searchInput.addEventListener('input', (e) => {
         const val = e.target.value || '';
         state.searchQuery = val.trim();
@@ -790,18 +1109,32 @@
         renderAll();
       });
 
-      // 事件綁定：分類膠囊點擊（Event Delegation）
+      // 事件綁定：主分類膠囊點擊
       els.categoryPills.addEventListener('click', (e) => {
         const btn = e.target.closest('button[data-tab-id]');
         if (!btn) return;
         const tabId = btn.getAttribute('data-tab-id');
         if (tabId && state.activeTab !== tabId) {
           state.activeTab = tabId;
+          if (tabId !== '壽星優惠') {
+            state.birthdaySubTab = '全部';
+          }
           renderAll();
         }
       });
 
-      // 事件綁定：熱門捷運站快篩點擊
+      // 事件綁定：壽星次分類膠囊點擊
+      els.birthdaySubPills.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-bday-sub]');
+        if (!btn) return;
+        const subId = btn.getAttribute('data-bday-sub');
+        if (subId && state.birthdaySubTab !== subId) {
+          state.birthdaySubTab = subId;
+          renderAll();
+        }
+      });
+
+      // 事件綁定：熱門捷運站快篩
       els.mrtQuickPills.addEventListener('click', (e) => {
         const btn = e.target.closest('button[data-mrt-name]');
         if (!btn) return;
@@ -822,9 +1155,8 @@
 
       els.resetAllFiltersBtn.addEventListener('click', resetFilters);
       els.emptyResetBtn.addEventListener('click', resetFilters);
-      els.retryFetchBtn.addEventListener('click', loadDeals);
+      els.retryFetchBtn.addEventListener('click', loadAllDeals);
 
-      // 桌面版快捷鍵：按 "/" 快速聚焦搜尋框
       document.addEventListener('keydown', (e) => {
         if (e.key === '/' && document.activeElement !== els.searchInput) {
           e.preventDefault();
@@ -832,7 +1164,7 @@
         }
       });
 
-      loadDeals();
+      loadAllDeals();
     })();
   </script>
 </body>

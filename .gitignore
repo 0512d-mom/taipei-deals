@@ -1,6 +1,20 @@
+# 環境變數與機密金鑰（嚴禁上傳至 GitHub）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+
+# Python 快取與虛擬環境
 __pycache__/
 *.py[cod]
-.DS_Store
-Thumbs.db
+*$py.class
 .venv/
 venv/
+ENV/
+
+# 系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+*.log

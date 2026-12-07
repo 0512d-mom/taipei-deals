@@ -1,22 +1,26 @@
-name: 每日自動更新雙北優惠資料
+name: 每日自動更新雙北優惠與省錢海巡
 
 on:
   schedule:
-    # 每天台灣時間 10:15（UTC 02:15）自動執行
-    - cron: '15 2 * * *'
+    # 每天台灣時間早上 06:45（對應 UTC 22:45）自動執行，避開 07:00 整點排程延遲
+    - cron: '45 22 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: update-deals-data
+  group: update-deals-pipeline
   cancel-in-progress: false
 
 jobs:
   update-deals:
-    name: 抓取 Google 試算表並更新 deals.json
+    name: 同步試算表與每日 PTT／新聞省錢海巡
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit_push.outputs.changed }}
 
     steps:
       - name: Checkout main 分支
@@ -29,22 +33,66 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
 
-      - name: 執行 fetch_deals.py 更新優惠資料
+      - name: 安裝 Python 相依套件
+        run: pip install -r requirements.txt
+
+      - name: 步驟 1 - 執行 fetch_deals.py 同步 Google 試算表
         env:
           TZ: Asia/Taipei
         run: python scripts/fetch_deals.py
 
-      - name: 檢查 data/deals.json 是否有變動並自動 Commit & Push
+      - name: 步驟 2 - 執行 patrol_scraper.py (--mode daily) 全網省錢海巡
+        env:
+          TZ: Asia/Taipei
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          if [[ -n "$(git status --porcelain data/deals.json)" ]]; then
-            echo "偵測到 data/deals.json 有更新，準備提交並推送至 main..."
+          if [[ -z "${GEMINI_API_KEY}" ]]; then
+            echo "::warning::尚未於 GitHub Secrets 設定 GEMINI_API_KEY，略過 patrol_scraper.py --mode daily。"
+          else
+            python scripts/patrol_scraper.py --mode daily
+          fi
+
+      - name: 檢查 data/*.json 是否有變動並自動 Commit & Push
+        id: commit_push
+        run: |
+          if [[ -n "$(git status --porcelain data/)" ]]; then
+            echo "偵測到優惠資料更新，準備提交並推送至 main..."
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/deals.json
-            git commit -m "chore(data): 自動更新雙北新店與優惠資料 ($(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M'))"
+            git add data/*.json
+            git commit -m "chore(data): 每日自動更新試算表與省錢海巡情報 ($(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M'))"
             git pull --rebase origin main
             git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "data/deals.json 無變動，略過提交。"
+            echo "data/*.json 無變動，略過提交。"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
+
+  deploy-pages:
+    name: 部署最新資料至 GitHub Pages
+    needs: update-deals
+    if: needs.update-deals.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main 最新內容
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 設定 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 打包靜態網站檔案
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: 發佈至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

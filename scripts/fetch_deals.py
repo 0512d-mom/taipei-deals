@@ -124,6 +124,11 @@ ALL_KNOWN_STATION_TOKENS = sorted(
     reverse=True,
 )
 
+DISTRICT_OR_AREA_HOMONYM_STATIONS = {
+    "南港", "松山", "內湖", "板橋", "新店", "士林", "北投", "淡水",
+    "木柵", "景美", "新莊", "中和", "土城", "三重", "蘆洲", "泰山", "大安",
+}
+
 NON_MRT_STATION_WORDS = {
     "網站", "官方網站", "全站", "本站", "首站", "第一站", "下一站", "終點站",
     "加油站", "休息站", "服務站", "工作站", "充電站", "回收站", "情報站", "駐站",
@@ -170,7 +175,10 @@ OPENING_OR_NON_EXPIRY_KEYWORDS = (
     "收信", "未載明", "開放", "預約", "訂位",
 )
 EXPLICIT_END_KEYWORDS = (
-    "止", "截止", "到期", "結束", "最後", "限定一日", "一日限定", "當日限定", "快閃一日", "單日", "當日",
+    "止", "截止", "到期", "結束", "最後",
+)
+SINGLE_DAY_KEYWORDS = (
+    "限定一日", "一日限定", "當日限定", "快閃一日", "單日", "當日",
 )
 INDEFINITE_KEYWORDS = (
     "常態", "長期", "常駐", "售完為止", "送完為止", "兌完為止", "無限期", "持續", "未載明起訖",
@@ -504,6 +512,7 @@ def _parse_date_clause(clause: str, today: date) -> tuple[Optional[date], Option
                 return None, end_dt, False
 
     has_end_kw = any(k in s for k in EXPLICIT_END_KEYWORDS)
+    has_single_day_kw = any(k in s for k in SINGLE_DAY_KEYWORDS)
     has_open_kw = any(k in s for k in OPENING_OR_NON_EXPIRY_KEYWORDS)
     has_indef_kw = any(k in s for k in INDEFINITE_KEYWORDS)
 
@@ -525,7 +534,7 @@ def _parse_date_clause(clause: str, today: date) -> tuple[Optional[date], Option
             reference_start=first_dt,
             is_range_end=True,
         )
-        if has_indef_kw or (has_open_kw and not has_end_kw):
+        if has_indef_kw or (has_open_kw and not has_end_kw and not has_single_day_kw):
             return first_dt, None, True
         return first_dt, last_dt, False
 
@@ -535,6 +544,8 @@ def _parse_date_clause(clause: str, today: date) -> tuple[Optional[date], Option
             today,
             is_range_end=has_end_kw,
         )
+        if has_single_day_kw:
+            return single_dt, single_dt, False
         if has_end_kw:
             return None, single_dt, False
         if has_open_kw or has_indef_kw:
@@ -546,21 +557,21 @@ def _parse_date_clause(clause: str, today: date) -> tuple[Optional[date], Option
 
 def parse_activity_date(raw_text: str, today: date) -> dict[str, Any]:
     """
-    解析「活動起訖日期」中文自然語言字串（支援多段分號子句與括號備註）。
-    規則：
-    - 先分離括號外的主敘述與括號內補充（避免如 `2026/10/1～2026/12/31（12/5 收信）` 被括號內日期誤導）。
-    - 主敘述可包含多個以 `；` 分隔的子活動（例如 `門市 2026/12/2 開幕；買一送一 2026/12/4～2026/12/8`
-      或 `LINE 買一送一至 2026/12/6；生鮮特賣至 2026/12/7`）：
-      * 只要任一子句為常駐開幕/無截止日（open_ended），或任一子句截止日 >= 今日，該活動即視為「未過期」。
-      * 若所有具明確截止日的子句皆 < 今日且無常駐子句，才判定為「已過期」並過濾。
-      * 在所有仍有效的明確截止日（end >= today）中，若最近一檔即將在 3 天內截止（0 <= days <= 3），
-        自動標記 `is_expiring_soon = True` 並提示倒數徽章！
+    解析「活動起訖日期」中文自然語言字串，自動區分以下狀態：
+    - expired       : 明確已過期（所有具截止日子句皆 < 今日，且無常駐子句） -> 將被過濾
+    - upcoming      : 尚未開始（搶先預告，所有未過期子句的起始日皆 > 今日） -> 保留並計算距離開跑天數
+    - expiring_soon : 即將到期（已開跑，且最近有效截止日 0 <= 剩餘天數 <= 3）
+    - ongoing       : 進行中（已開跑，且無截止日或剩餘天數 > 3）
     """
     raw = (raw_text or "").strip()
     result: dict[str, Any] = {
+        "status": "ongoing",
         "start_date": None,
         "end_date": None,
         "is_expired": False,
+        "is_upcoming": False,
+        "days_until_start": None,
+        "upcoming_badge": None,
         "is_expiring_soon": False,
         "days_remaining": None,
         "expiry_badge": None,
@@ -569,11 +580,9 @@ def parse_activity_date(raw_text: str, today: date) -> dict[str, Any]:
         return result
 
     norm = raw.translate(FULLWIDTH_TRANSLATION)
-    # 先移除星期幾括號如 (一) (日)，保留其餘補充說明括號以便主從分離
     norm = re.sub(r"\(\s*[一二三四五六日天]\s*\)", " ", norm)
     norm = re.sub(r"(?:週|星期|禮拜)[一二三四五六日天](?:至(?:週|星期|禮拜)[一二三四五六日天])?", " ", norm)
 
-    # 提取括號備註並從主句移除
     paren_notes = re.findall(r"\(([^()]*)\)", norm)
     main_text = re.sub(r"\([^()]*\)", " ", norm).strip()
     if not main_text:
@@ -586,7 +595,6 @@ def parse_activity_date(raw_text: str, today: date) -> dict[str, Any]:
     ends = [ed for _, ed, _ in parsed_clauses if ed is not None]
     has_open_ended = any(oe for _, _, oe in parsed_clauses)
 
-    # 若主句完全是新開幕（如 `2026/12/18 開幕（開幕優惠至 2026/12/20）`），也檢查括號內是否有「優惠至...」供倒數提示參考
     note_active_ends: list[date] = []
     if has_open_ended and not ends and paren_notes:
         for note in paren_notes:
@@ -598,30 +606,57 @@ def parse_activity_date(raw_text: str, today: date) -> dict[str, Any]:
     if starts:
         result["start_date"] = min(starts).isoformat()
 
-    active_ends = [ed for ed in ends if ed >= today]
+    # 篩選出尚未過期的子句（常駐無截止日，或截止日 >= 今日）
+    non_expired_clauses = [
+        (st, ed, oe)
+        for st, ed, oe in parsed_clauses
+        if oe or ed is None or ed >= today
+    ]
 
-    if ends and not active_ends and not has_open_ended:
-        # 所有子句皆有明確截止日，且全部早於今日 -> 明確已過期
+    if ends and not non_expired_clauses and not has_open_ended:
+        # 所有子句皆有明確截止日且皆 < 今日 -> 已過期
         latest_past_end = max(ends)
+        result["status"] = "expired"
         result["end_date"] = latest_past_end.isoformat()
         result["days_remaining"] = (latest_past_end - today).days
         result["is_expired"] = True
         return result
 
-    # 活動仍有效：挑選最能提醒使用者的有效截止日（最近一檔即將到期的子優惠優先）
+    # 檢查是否屬於「尚未開始（搶先預告）」：所有未過期子句皆有明確起始日，且起始日皆 > 今日
+    if non_expired_clauses and all(st is not None and st > today for st, _, _ in non_expired_clauses):
+        future_starts = [st for st, _, _ in non_expired_clauses if st is not None]
+        earliest_start = min(future_starts)
+        days_to_start = (earliest_start - today).days
+
+        result["status"] = "upcoming"
+        result["start_date"] = earliest_start.isoformat()
+        result["is_upcoming"] = True
+        result["days_until_start"] = days_to_start
+        result["upcoming_badge"] = f"搶先預告（{days_to_start} 天後開跑）"
+
+        active_ends = [ed for _, ed, _ in non_expired_clauses if ed is not None and ed >= today]
+        candidate_ends = active_ends if active_ends else note_active_ends
+        if candidate_ends:
+            latest_end = max(candidate_ends)
+            result["end_date"] = latest_end.isoformat()
+            result["days_remaining"] = (latest_end - today).days
+        return result
+
+    # 已開跑活動：區分「即將到期（3天內）」與「進行中」
+    active_ends = [ed for ed in ends if ed >= today]
     candidate_ends = active_ends if active_ends else note_active_ends
     if candidate_ends:
         soonest_active_end = min(candidate_ends)
         latest_active_end = max(candidate_ends)
         soonest_days = (soonest_active_end - today).days
 
-        # 若最近一檔子優惠在 3 天內到期，優先以它顯示倒數提醒；否則顯示整體活動最晚截止日
         chosen_end = soonest_active_end if (0 <= soonest_days <= 3) else latest_active_end
         days_left = (chosen_end - today).days
 
         result["end_date"] = chosen_end.isoformat()
         result["days_remaining"] = days_left
         if 0 <= days_left <= 3:
+            result["status"] = "expiring_soon"
             result["is_expiring_soon"] = True
             if days_left == 0:
                 result["expiry_badge"] = "今天到期"
@@ -673,6 +708,18 @@ def extract_mrt_stations(location_text: str) -> list[dict[str, Any]]:
                 "北路", "南路", "東路", "西路", "大道", "購物", "大樓", "園區",
             ):
                 continue
+
+            # 與行政區同名的兩字車站（如「南港中信金融園區」、「松山文創園區」），須緊鄰「站／捷運／機捷」才視為捷運站
+            if token in DISTRICT_OR_AREA_HOMONYM_STATIONS:
+                prev_two = text[max(0, s - 2) : s]
+                prev_one = text[max(0, s - 1) : s]
+                has_station_ctx = (
+                    next_char == "站"
+                    or prev_two in ("捷運", "機捷")
+                    or (prev_one in ("/", "／", "、") and "捷運" in text[max(0, s - 16) : s])
+                )
+                if not has_station_ctx:
+                    continue
 
             occupied_spans.append((s, e))
             canonical = STATION_ALIAS_MAP.get(token, token)
@@ -816,7 +863,13 @@ def process_csv_to_deals(
             "updated_at_display": now_taipei.strftime("%Y/%m/%d %H:%M"),
             "timezone": "Asia/Taipei",
             "sheet_id": SHEET_ID,
-            "stats": {"total_active": 0, "filtered_expired": 0, "expiring_soon": 0},
+            "stats": {
+                "total_active": 0,
+                "ongoing": 0,
+                "expiring_soon": 0,
+                "upcoming": 0,
+                "filtered_expired": 0,
+            },
             "deals": [],
         }
 
@@ -876,8 +929,12 @@ def process_csv_to_deals(
                 "mrt_details": mrt_stations,
                 "highlight": highlight,
                 "date_raw": date_raw or "詳見官方公告",
+                "status": date_info["status"],
                 "start_date": date_info["start_date"],
                 "end_date": date_info["end_date"],
+                "is_upcoming": date_info["is_upcoming"],
+                "days_until_start": date_info["days_until_start"],
+                "upcoming_badge": date_info["upcoming_badge"],
                 "days_remaining": date_info["days_remaining"],
                 "is_expiring_soon": date_info["is_expiring_soon"],
                 "expiry_badge": date_info["expiry_badge"],
@@ -891,6 +948,8 @@ def process_csv_to_deals(
     active_deals.sort(key=lambda d: d["row_number"], reverse=True)
 
     expiring_soon_count = sum(1 for d in active_deals if d["is_expiring_soon"])
+    upcoming_count = sum(1 for d in active_deals if d["is_upcoming"])
+    ongoing_count = len(active_deals) - expiring_soon_count - upcoming_count
 
     return {
         "updated_at": now_taipei.isoformat(timespec="seconds"),
@@ -899,8 +958,10 @@ def process_csv_to_deals(
         "sheet_id": SHEET_ID,
         "stats": {
             "total_active": len(active_deals),
-            "filtered_expired": expired_count,
+            "ongoing": ongoing_count,
             "expiring_soon": expiring_soon_count,
+            "upcoming": upcoming_count,
+            "filtered_expired": expired_count,
         },
         "deals": active_deals,
     }
@@ -972,8 +1033,10 @@ def main() -> int:
     )
     print(
         f"[fetch_deals] 成功輸出 {output_path}！"
-        f"有效活動：{payload['stats']['total_active']} 筆｜"
-        f"3 天內到期：{payload['stats']['expiring_soon']} 筆｜"
+        f"收錄總數：{payload['stats']['total_active']} 筆"
+        f"（進行中 {payload['stats']['ongoing']}｜"
+        f"即將到期 {payload['stats']['expiring_soon']}｜"
+        f"搶先預告 {payload['stats']['upcoming']}）｜"
         f"已過濾過期：{payload['stats']['filtered_expired']} 筆｜"
         f"超連結擷取：{sum(1 for d in payload['deals'] if d['source_url'])} 筆｜"
         f"更新時間：{payload['updated_at_display']} (Asia/Taipei)"

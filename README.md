@@ -1,39 +1,52 @@
-# 雙北新店與優惠情報站 (Metro Taipei Picks)
+# 雙北新店與優惠情報站 (Metro Taipei Picks · AI Patrol)
 
-純靜態前端（免後端伺服器）搭配 GitHub Actions 每日自動從公開 Google 試算表同步最新台北・新北新開幕、快閃店與限時優惠資訊，並透過 GitHub Pages 免費託管。
+結合「**路線 A：Google 試算表策展同步**」與「**路線 B：全網自動海巡＋Gemini 2.5 Flash 結構化清洗**」的雙管線純靜態情報網站，透過 GitHub Actions 自動更新並部署至 GitHub Pages。
 
 ## 專案結構
 
 ```text
 .
-├── index.html                           # 響應式行動優先卡片前端（Tailwind CSS CDN）
+├── index.html                           # 響應式前端（Promise.allSettled 多源合併去重、壽星次分類與事前準備提醒框）
+├── .env.example                         # Gemini API 金鑰設定範本（複製為 .env 使用，.env 已被 .gitignore 排除）
+├── requirements.txt                     # Python 相依套件 (google-genai, requests, beautifulsoup4, python-dotenv, pydantic)
 ├── data/
-│   └── deals.json                       # 自動產出的優惠資料 JSON
+│   ├── deals.json                       # 路線 A：公開 Google 試算表同步產出
+│   ├── patrol_deals.json                # 路線 B：每日 PTT 省錢板熱門情報＋近 48 小時新聞海巡（保留最新 30 筆）
+│   └── birthday_deals.json              # 路線 B：當月／下月雙北壽星餐廳優惠懶人包（35～60 筆）
 ├── scripts/
-│   └── fetch_deals.py                   # Google 試算表 CSV 抓取、台灣時區日期解析與捷運站提取腳本
-├── .github/
-│   └── workflows/
-│       ├── update-deals.yml             # 每日台灣時間 10:15 自動更新 data/deals.json 並推回 main
-│       └── deploy-pages.yml             # 自動部署最新靜態網站至 GitHub Pages
-└── .nojekyll                            # 停用 Jekyll 以加速 GitHub Pages 原生靜態部署
+│   ├── fetch_deals.py                   # Google 試算表 CSV／超連結抓取、三態日期與捷運站解析
+│   └── patrol_scraper.py                # 全網海巡爬蟲＋Gemini API (gemini-2.5-flash) JSON Structured Output 清洗
+└── .github/
+    └── workflows/
+        ├── update-deals.yml             # 每日台灣時間 06:45 執行 fetch_deals.py 與 patrol_scraper.py --mode daily
+        ├── update-birthday.yml          # 每月 1、25 號台灣時間 06:15 執行 patrol_scraper.py --mode birthday
+        └── deploy-pages.yml             # 推送至 main 時自動部署至 GitHub Pages
 ```
 
-## 本地執行與預覽
+## 本機開發與實測步驟
 
-1. **抓取試算表並更新 JSON**
+1. **安裝相依套件**
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. **設定本機 `.env` 金鑰**（已由 `.gitignore` 嚴格排除，不會推送到 GitHub）
+   將 `.env.example` 複製為 `.env`，並填入您的 Gemini API 金鑰：
+   ```env
+   GEMINI_API_KEY=您的真實金鑰
+   ```
+3. **執行資料更新**
    ```bash
    python scripts/fetch_deals.py
+   python scripts/patrol_scraper.py --mode daily
+   python scripts/patrol_scraper.py --mode birthday
    ```
-2. **啟動本地靜態伺服器預覽**
+4. **本地預覽**
    ```bash
-   python -m http.server 8000
+   python -m http.server 8765
    ```
-   接著開啟瀏覽器造訪 `http://localhost:8000`。
 
-## GitHub Pages 與自動更新啟用步驟
+## GitHub Actions 金鑰設定（Repository Secrets）
 
-1. **確認 Google 試算表權限**：點擊試算表右上角「**共用**」→ 一般存取權設為「**知道連結的任何人（檢視者）**」。
-2. **推送專案至 GitHub `main` 分支**。
-3. 前往 GitHub 儲存庫的 **Settings → Pages**：
-   - 在 **Build and deployment → Source** 選擇 **GitHub Actions**（推薦，可確保每日 10:15 機器人自動 commit 後立即重新發佈網頁；亦支援選擇 `Deploy from a branch` -> `main` / `/ (root)`）。
-4. 如需立即手動同步一次資料，可前往 **Actions → 每日自動更新雙北優惠資料 → Run workflow**。
+前往 GitHub 儲存庫 **Settings → Secrets and variables → Actions → New repository secret**：
+- **Name**：`GEMINI_API_KEY`
+- **Secret**：貼上您的 Gemini API Key
