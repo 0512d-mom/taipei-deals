@@ -1,16 +1,340 @@
 {
-  "updated_at": "2026-12-23T07:15:18+08:00",
-  "updated_at_display": "2026/12/23 07:15",
+  "updated_at": "2026-12-24T07:19:05+08:00",
+  "updated_at_display": "2026/12/24 07:19",
   "timezone": "Asia/Taipei",
   "sheet_id": "1O223rhbgFr0rH59C6eFsoFtpmRNXXmbGH-LCYrtqJ44",
   "stats": {
-    "total_active": 89,
-    "ongoing": 66,
-    "expiring_soon": 8,
-    "upcoming": 15,
-    "filtered_expired": 55
+    "total_active": 94,
+    "ongoing": 67,
+    "expiring_soon": 15,
+    "upcoming": 12,
+    "filtered_expired": 58
   },
   "deals": [
+    {
+      "id": "3dfa4c1616",
+      "row_number": 153,
+      "category": "限時優惠",
+      "categories": [
+        "限時優惠"
+      ],
+      "raw_category": "限時優惠",
+      "title": "萊爾富 Hi-Life（跨年嗨起來）",
+      "location": "雙北各門市（12/31 10:00 起信義市府站店、信義興隆店、大同京站店、大安忠孝東店等跨年重點門市強化備貨）",
+      "mrt_stations": [],
+      "mrt_details": [],
+      "highlight": "跨年搶先預告！大熱卡布奇諾與大杯「恐龍巧克力歐蕾」買 1 送 1、特大杯美式／拿鐵第 2 杯 10 元、大杯特濃美式／拿鐵第 2 杯 5 元，以及指定 45 元日本進口茶飲（伊右衛門、綾鷹等 12 款）買 2 送 1",
+      "date_raw": "2026/12/30–2027/01/01",
+      "status": "upcoming",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-01",
+      "is_upcoming": true,
+      "days_until_start": 6,
+      "upcoming_badge": "搶先預告（6 天後開跑）",
+      "days_remaining": 8,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.walkerland.com.tw/subject/view/426083",
+      "source_label": "WalkerLand 窩客島",
+      "source_raw": "WalkerLand 窩客島"
+    },
+    {
+      "id": "a7f0706b20",
+      "row_number": 152,
+      "category": "限時優惠",
+      "categories": [
+        "限時優惠"
+      ],
+      "raw_category": "限時優惠",
+      "title": "青山 青茶專業製作",
+      "location": "雙北各門市：台北忠孝復興店（台北市大安區大安路一段 21 號，近捷運忠孝復興站）等",
+      "mrt_stations": [
+        "忠孝復興站"
+      ],
+      "mrt_details": [
+        {
+          "name": "忠孝復興站",
+          "lines": [
+            "BL",
+            "BR"
+          ]
+        }
+      ],
+      "highlight": "來店購買冬季新品「芭樂釋迦春青」（中杯 85 元／大杯 95 元）或「芭樂春青」，搭配指定飲品「菜燕奶茶」、「蕎麥那堤」或「夏青那堤」享第 2 杯半價（以價低者計，每人限購 2 組；11:00–22:00）",
+      "date_raw": "2026/12/23–2026/12/31",
+      "status": "ongoing",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-31",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 7,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.setn.com/news/1960059",
+      "source_label": "三立新聞網 SETN",
+      "source_raw": "三立新聞網 SETN"
+    },
+    {
+      "id": "b15db2443c",
+      "row_number": 151,
+      "category": "限時優惠",
+      "categories": [
+        "限時優惠"
+      ],
+      "raw_category": "限時優惠",
+      "title": "大苑子（DaYungs）",
+      "location": "雙北各門市：市府夢想店（捷運市政府站）、台北南昌店（捷運中正紀念堂站）、台北八德店（捷運南京三民站）、南港中坡店（捷運後山埤站）等（部分門市除外）",
+      "mrt_stations": [
+        "市政府站",
+        "中正紀念堂站",
+        "南京三民站",
+        "南港站",
+        "後山埤站"
+      ],
+      "mrt_details": [
+        {
+          "name": "市政府站",
+          "lines": [
+            "BL"
+          ]
+        },
+        {
+          "name": "中正紀念堂站",
+          "lines": [
+            "R",
+            "G"
+          ]
+        },
+        {
+          "name": "南京三民站",
+          "lines": [
+            "G"
+          ]
+        },
+        {
+          "name": "南港站",
+          "lines": [
+            "BL"
+          ]
+        },
+        {
+          "name": "後山埤站",
+          "lines": [
+            "BL"
+          ]
+        }
+      ],
+      "highlight": "聖誕歡聚限定！現場購買大杯「刺波輕檸」2 杯優惠價 119 元（原價 150 元）；每日每店限量 50 組、每人每次限購 1 組（多數門市 10:00–22:00）",
+      "date_raw": "2026/12/23–2026/12/25",
+      "status": "expiring_soon",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-25",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 1,
+      "is_expiring_soon": true,
+      "expiry_badge": "明天到期",
+      "source_url": "https://www.dayungs.com/2026/12/23/%F0%9F%8E%8412-23-12-25-%E8%81%96%E8%AA%95%E6%AD%A1%E8%81%9A%EF%BC%8C%E5%BF%AB%E6%A8%82%E5%85%A9%E6%9D%AF%E5%88%BA%E6%B3%A2%E8%BC%95%E6%AA%B8-119%EF%BC%81%F0%9F%8E%85%F0%9F%8F%BB/",
+      "source_label": "大苑子官網公告",
+      "source_raw": "大苑子官網公告"
+    },
+    {
+      "id": "a92e8a6aba",
+      "row_number": 150,
+      "category": "限時優惠",
+      "categories": [
+        "限時優惠"
+      ],
+      "raw_category": "限時優惠",
+      "title": "客美多咖啡 KOMEDA'S Coffee（忠孝頂好加盟店）",
+      "location": "台北市大安區忠孝東路四段 124 之 1 號 2 樓（捷運忠孝敦化站 6 號出口步行約 3 分鐘／東區地下街 12 號出口）",
+      "mrt_stations": [
+        "忠孝敦化站"
+      ],
+      "mrt_details": [
+        {
+          "name": "忠孝敦化站",
+          "lines": [
+            "BL"
+          ]
+        }
+      ],
+      "highlight": "新開幕限時 3 天購買咖啡券 1,000 元可兌換 9 杯飲品（均價約 111 元）且無使用期限限制；並延續每日上午 11 點前「點飲品送活力朝食」特色（試營運期間 08:00–17:00）",
+      "date_raw": "2026/12/23–2026/12/25",
+      "status": "expiring_soon",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-25",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 1,
+      "is_expiring_soon": true,
+      "expiry_badge": "明天到期",
+      "source_url": "https://www.setn.com/news/1960059",
+      "source_label": "三立新聞網 SETN",
+      "source_raw": "三立新聞網 SETN"
+    },
+    {
+      "id": "0c0f700179",
+      "row_number": 149,
+      "category": "新開幕",
+      "categories": [
+        "新開幕"
+      ],
+      "raw_category": "新開幕",
+      "title": "《排球少年!!》動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+      "location": "台北市信義區光復南路 133 號 2F 多功能展演廳（松山文創園區，近捷運國父紀念館站／市政府站）",
+      "mrt_stations": [
+        "國父紀念館站",
+        "市政府站"
+      ],
+      "mrt_details": [
+        {
+          "name": "國父紀念館站",
+          "lines": [
+            "BL"
+          ]
+        },
+        {
+          "name": "市政府站",
+          "lines": [
+            "BL"
+          ]
+        }
+      ],
+      "highlight": "日韓巡迴沉浸式展覽 12/25 登台！打造巨型螢幕「全方位影音劇場」重現關鍵比賽、角色專區及首度完整公開的 10 年動畫原創繪圖區；12/24 前預售單人票 390 元（展期 450 元），入場隨機贈角色人物貼紙特典 1 張（共 10 款；每日 10:00–18:00）",
+      "date_raw": "2026/12/25–2027/03/28",
+      "status": "upcoming",
+      "start_date": "2026-12-25",
+      "end_date": "2027-03-28",
+      "is_upcoming": true,
+      "days_until_start": 1,
+      "upcoming_badge": "搶先預告（1 天後開跑）",
+      "days_remaining": 94,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GKHOF9",
+      "source_label": "udn 售票網",
+      "source_raw": "udn 售票網"
+    },
+    {
+      "id": "7d7f61c24b",
+      "row_number": 148,
+      "category": "新開幕",
+      "categories": [
+        "新開幕"
+      ],
+      "raw_category": "新開幕",
+      "title": "《與幾米頭碰頭》全境式沉浸互動展",
+      "location": "台北市中正區八德路一段 1 號 東 3A 館（華山 1914 文化創意產業園區 Magic Box 數位故事館，近捷運忠孝新生站）",
+      "mrt_stations": [
+        "忠孝新生站"
+      ],
+      "mrt_details": [
+        {
+          "name": "忠孝新生站",
+          "lines": [
+            "BL",
+            "O"
+          ]
+        }
+      ],
+      "highlight": "幾米品牌 25 週年重返華山！16×16×4 公尺五面投影＋三面互動沉浸空間，串聯《頭碰頭說說話》《向左走．向右走》《月亮忘記了》三部經典；12/23 最後一天預售單人票 420 元（展期 450 元），現場每週限量贈特典海報 1 款（每日 10:00–18:00，最晚入場 17:00）",
+      "date_raw": "2026/12/24–2027/02/14",
+      "status": "ongoing",
+      "start_date": "2026-12-24",
+      "end_date": "2027-02-14",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 52,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.huashan1914.com/exhibition/%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95",
+      "source_label": "華山 1914 文化創意產業園區",
+      "source_raw": "華山 1914 文化創意產業園區"
+    },
+    {
+      "id": "8098649194",
+      "row_number": 147,
+      "category": "新開幕",
+      "categories": [
+        "新開幕"
+      ],
+      "raw_category": "新開幕",
+      "title": "SNOOPY 暖心薑餅小鎮快閃店（信義香堤大道）",
+      "location": "台北市信義區香堤大道（靠松高路，近捷運市政府站 3 號出口）",
+      "mrt_stations": [
+        "市政府站"
+      ],
+      "mrt_details": [
+        {
+          "name": "市政府站",
+          "lines": [
+            "BL"
+          ]
+        }
+      ],
+      "highlight": "免費入場！以聖誕薑餅屋造型打造並設史努比氣偶打卡點，販售冬日毛衣／雪人／羊年小羊吊飾盲盒、狗屋造型娃包與台鐵聯名周邊；消費滿 800 元贈限量明信片，至指定地點蓋章可完成史努比聖誕疊色明信片",
+      "date_raw": "2026/12/22–2027/01/17",
+      "status": "ongoing",
+      "start_date": "2026-12-22",
+      "end_date": "2027-01-17",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 24,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.upmedia.mg/tw/lifestyle/culture/277557",
+      "source_label": "上報 UP Media",
+      "source_raw": "上報 UP Media"
+    },
+    {
+      "id": "f4eca6821b",
+      "row_number": 146,
+      "category": "新開幕",
+      "categories": [
+        "新開幕"
+      ],
+      "raw_category": "新開幕",
+      "title": "たねや（TANEYA）「現做工房」台灣限定快閃店",
+      "location": "台北市信義區松壽路 11 號 1 樓（新光三越台北信義新天地 A11，近捷運市政府站 3 號出口／台北 101／世貿站）",
+      "mrt_stations": [
+        "市政府站",
+        "台北101/世貿站"
+      ],
+      "mrt_details": [
+        {
+          "name": "市政府站",
+          "lines": [
+            "BL"
+          ]
+        },
+        {
+          "name": "台北101/世貿站",
+          "lines": [
+            "R"
+          ]
+        }
+      ],
+      "highlight": "日本滋賀逾 150 年和菓子名店旗下「現做工房」首度海外登場，由日本職人來台接單現做台灣限定蒙布朗風「栗子生銅鑼燒」（九州栗子泥＋北海道紅豆餡），同步販售福字紅白饅頭、本生羊羹、栗月下栗子羊羹與最中餅（週日至週四 11:00–21:30，週五至週六 11:00–22:00）",
+      "date_raw": "2026/12/26–2027/01/15",
+      "status": "upcoming",
+      "start_date": "2026-12-26",
+      "end_date": "2027-01-15",
+      "is_upcoming": true,
+      "days_until_start": 2,
+      "upcoming_badge": "搶先預告（2 天後開跑）",
+      "days_remaining": 22,
+      "is_expiring_soon": false,
+      "expiry_badge": null,
+      "source_url": "https://www.cdns.com.tw/articles/1509250",
+      "source_label": "中華日報",
+      "source_raw": "中華日報"
+    },
     {
       "id": "329ccb954f",
       "row_number": 145,
@@ -41,7 +365,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 11,
+      "days_remaining": 10,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://magazine.feg.com.tw/magazine/tw/magazine_detail.aspx?id=16601",
@@ -107,100 +431,12 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 2,
+      "days_remaining": 1,
       "is_expiring_soon": true,
-      "expiry_badge": "剩 2 天到期",
+      "expiry_badge": "明天到期",
       "source_url": "https://coupondm.com/216096/mr-wish-%E5%B8%8C%E6%9C%9B%E5%A5%BD%E8%8C%B6-%E3%80%8B%E8%81%96%E8%AA%95%E7%B4%85%E7%B6%A0%E9%85%8D%EF%BD%9C%E4%BD%A0%E8%A8%82%E7%B7%9A%E4%B8%8A%E8%A8%82%E9%A4%90%E4%BA%AB%E6%8C%87%E5%AE%9A%E9%A3%B2/",
       "source_label": "台灣優惠券大全",
       "source_raw": "台灣優惠券大全"
-    },
-    {
-      "id": "099cb723b3",
-      "row_number": 143,
-      "category": "限時優惠",
-      "categories": [
-        "限時優惠"
-      ],
-      "raw_category": "限時優惠",
-      "title": "先喝道（TAOTAOTEA）",
-      "location": "雙北各門市：台北 101 店（捷運台北 101／世貿站）、北車京站店（捷運台北車站）、誠品南西店（捷運中山站）、台北古亭店（捷運古亭站）、板橋中山店、新店小碧潭店等",
-      "mrt_stations": [
-        "台北101/世貿站",
-        "台北車站",
-        "台北車站",
-        "中山站",
-        "古亭站",
-        "板橋站",
-        "新店站",
-        "小碧潭站"
-      ],
-      "mrt_details": [
-        {
-          "name": "台北101/世貿站",
-          "lines": [
-            "R"
-          ]
-        },
-        {
-          "name": "台北車站",
-          "lines": [
-            "BL",
-            "R",
-            "A"
-          ]
-        },
-        {
-          "name": "台北車站",
-          "lines": []
-        },
-        {
-          "name": "中山站",
-          "lines": [
-            "R",
-            "G"
-          ]
-        },
-        {
-          "name": "古亭站",
-          "lines": [
-            "G",
-            "O"
-          ]
-        },
-        {
-          "name": "板橋站",
-          "lines": [
-            "BL",
-            "Y"
-          ]
-        },
-        {
-          "name": "新店站",
-          "lines": [
-            "G"
-          ]
-        },
-        {
-          "name": "小碧潭站",
-          "lines": [
-            "G"
-          ]
-        }
-      ],
-      "highlight": "12/23 聖誕前夕一日限定，人氣招牌「英式水果茶（L）」冷熱皆享買一送一（街邊店約 10:00–22:00，百貨店約 11:00–21:30）",
-      "date_raw": "2026/12/23–2026/12/23",
-      "status": "expiring_soon",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 0,
-      "is_expiring_soon": true,
-      "expiry_badge": "今天到期",
-      "source_url": "https://www.dealbureau.tw/deal/deal-approved-cmxts4xlr009qjj08aximbrnx",
-      "source_label": "特物情報局",
-      "source_raw": "特物情報局"
     },
     {
       "id": "643c7a384f",
@@ -226,15 +462,15 @@
       ],
       "highlight": "12/24 平安夜限定「紫薯於你的聖誕禮物」，購買季節限定紫薯特調（暖冬紫薯桂花歐蕾／濃郁紫薯奶蓋拿鐵／紫薯抹茶晶球歐蕾）任兩杯享買一送一（不限同品項）；12/31 前指定盒裝濾掛／咖啡器具第 2 件半價（07:30–21:00）",
       "date_raw": "2026/12/24–2026/12/24",
-      "status": "upcoming",
+      "status": "expiring_soon",
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
-      "is_upcoming": true,
-      "days_until_start": 1,
-      "upcoming_badge": "搶先預告（1 天後開跑）",
-      "days_remaining": 1,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 0,
+      "is_expiring_soon": true,
+      "expiry_badge": "今天到期",
       "source_url": "https://www.mrbrown.com.tw/News/Detail.aspx?ID=1975",
       "source_label": "伯朗咖啡館官網",
       "source_raw": "伯朗咖啡館官網"
@@ -267,9 +503,9 @@
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
       "is_upcoming": true,
-      "days_until_start": 9,
-      "upcoming_badge": "搶先預告（9 天後開跑）",
-      "days_remaining": 11,
+      "days_until_start": 8,
+      "upcoming_badge": "搶先預告（8 天後開跑）",
+      "days_remaining": 10,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/food/277489",
@@ -312,7 +548,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 25,
+      "days_remaining": 24,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/travel/277496",
@@ -342,15 +578,15 @@
       ],
       "highlight": "台灣插畫家 C4 人氣 IP 首間快閃咖啡廳，設 60 公分角色擺飾與聖誕布景；合作飲品贈杯墊、合作甜點套餐贈感謝卡＋紙餐墊＋蛋糕插卡，來店消費贈聖誕卡、滿 499 元贈限量提袋（可累贈）、滿 2,000 元抽無框畫；12/25 加碼 C4 簽繪互動（11:00–19:00，最後點餐 18:00）",
       "date_raw": "2026/12/19–2026/12/27",
-      "status": "ongoing",
+      "status": "expiring_soon",
       "start_date": "2026-12-19",
       "end_date": "2026-12-27",
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 4,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "days_remaining": 3,
+      "is_expiring_soon": true,
+      "expiry_badge": "剩 3 天到期",
       "source_url": "https://www.upmedia.mg/tw/lifestyle/culture/277414",
       "source_label": "上報 UP Media",
       "source_raw": "上報 UP Media"
@@ -378,12 +614,12 @@
       ],
       "highlight": "150 坪、110 席台北 101 旗艦店 12/24 起試營運！全台獨賣美國 Newport 28 天乾式熟成老饕牛排（6oz，4,280 元）與 45oz 以上澳洲和牛戰斧牛排（6,800 元），平日商業午餐 1,480 元、套餐午餐 2,480 元起；12/23 00:00 開放 inline 訂位，12/24 及 12/31 晚餐每桌贈主廚香蕉巧克力心型蛋糕（11:30–15:00、17:30–22:00）",
       "date_raw": "2026/12/24 開幕",
-      "status": "upcoming",
+      "status": "ongoing",
       "start_date": "2026-12-24",
       "end_date": null,
-      "is_upcoming": true,
-      "days_until_start": 1,
-      "upcoming_badge": "搶先預告（1 天後開跑）",
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
       "days_remaining": null,
       "is_expiring_soon": false,
       "expiry_badge": null,
@@ -427,7 +663,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 67,
+      "days_remaining": 66,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.setn.com/news/1958002",
@@ -477,7 +713,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 11,
+      "days_remaining": 10,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://kebuke.com/news/%E5%8F%AF%E4%B8%8D%E5%8F%AF%EF%BD%9C%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E2%9C%A8%E7%AC%AC%E4%BA%8C%E6%9D%AF-%F0%9D%9F%94-%E6%8A%98/",
@@ -522,7 +758,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 39,
+      "days_remaining": 38,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.tokiya.com.tw/news_view.php?blog=chongqing_south",
@@ -565,9 +801,9 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 2,
+      "days_remaining": 1,
       "is_expiring_soon": true,
-      "expiry_badge": "剩 2 天到期",
+      "expiry_badge": "明天到期",
       "source_url": "https://www.setn.com/news/1958002",
       "source_label": "三立新聞網 SETN",
       "source_raw": "三立新聞網 SETN"
@@ -600,9 +836,9 @@
       "start_date": "2026-12-25",
       "end_date": "2027-04-06",
       "is_upcoming": true,
-      "days_until_start": 2,
-      "upcoming_badge": "搶先預告（2 天後開跑）",
-      "days_remaining": 104,
+      "days_until_start": 1,
+      "upcoming_badge": "搶先預告（1 天後開跑）",
+      "days_remaining": 103,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.opentix.life/event/2117081547899428865",
@@ -638,7 +874,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 104,
+      "days_remaining": 103,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.fetnet.net/content/cbu/tw/lifecircle/life/2026/12/GAUDI_BACK.html",
@@ -668,15 +904,15 @@
       ],
       "highlight": "免費入場！日本三人女子樂團 Chilli Beans. 配合新輯《HONESTY》登台打造 8 天限定概念展，展出創作手稿、錄音歌詞卡、幕後錄音影像與底片生活照，並獨家販售台北站限定 T 恤、三色鑰匙圈與品牌馬克杯（12:00–21:00）",
       "date_raw": "2026/12/20–2026/12/27",
-      "status": "ongoing",
+      "status": "expiring_soon",
       "start_date": "2026-12-20",
       "end_date": "2026-12-27",
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 4,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "days_remaining": 3,
+      "is_expiring_soon": true,
+      "expiry_badge": "剩 3 天到期",
       "source_url": "https://memeon-music.com/2026/12/20/chilli-beans-6/",
       "source_label": "MeMeOn 迷迷音",
       "source_raw": "MeMeOn 迷迷音"
@@ -718,7 +954,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 22,
+      "days_remaining": 21,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.walkerland.com.tw/subject/view/426034",
@@ -743,9 +979,9 @@
       "start_date": "2026-12-30",
       "end_date": "2027-01-05",
       "is_upcoming": true,
-      "days_until_start": 7,
-      "upcoming_badge": "搶先預告（7 天後開跑）",
-      "days_remaining": 13,
+      "days_until_start": 6,
+      "upcoming_badge": "搶先預告（6 天後開跑）",
+      "days_remaining": 12,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "",
@@ -772,7 +1008,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 7,
+      "days_remaining": 6,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.nownews.com/news/6901950",
@@ -809,45 +1045,18 @@
       ],
       "highlight": "12/24–12/25 聖誕與 12/31–1/1 跨年購買冬季新品「莓莓冰茶」享買一送一（每人單筆限購 2 組）；2026/12/16–2027/01/31 草莓系列 3 款單杯現折 10 元",
       "date_raw": "2026/12/24–2026/12/25",
-      "status": "upcoming",
+      "status": "expiring_soon",
       "start_date": "2026-12-24",
       "end_date": "2026-12-25",
-      "is_upcoming": true,
-      "days_until_start": 1,
-      "upcoming_badge": "搶先預告（1 天後開跑）",
-      "days_remaining": 2,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
-      "source_url": "https://greatnews.com.tw/news_pagein.php?iType=1004&n_id=317572",
-      "source_label": "大成報 Great News",
-      "source_raw": "大成報 Great News"
-    },
-    {
-      "id": "944be45ccd",
-      "row_number": 125,
-      "category": "限時優惠",
-      "categories": [
-        "限時優惠"
-      ],
-      "raw_category": "限時優惠",
-      "title": "OKmart",
-      "location": "台北市、新北市全區 OKmart 實體門市（雙北各捷運站周邊）",
-      "mrt_stations": [],
-      "mrt_details": [],
-      "highlight": "12/23 限時一日「極淬好咖日」，OKCAFE 大杯極淬莊園美式（原價 55 元）、大杯極淬莊園拿鐵（原價 65 元）享買 2 送 2（等同 5 折，美式均價約 27.5 元、拿鐵約 32.5 元）",
-      "date_raw": "2026/12/23–2026/12/23",
-      "status": "expiring_soon",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 0,
+      "days_remaining": 1,
       "is_expiring_soon": true,
-      "expiry_badge": "今天到期",
-      "source_url": "https://www.ettoday.net/news/20261220/3291187.htm",
-      "source_label": "ETtoday 新聞雲",
-      "source_raw": "ETtoday 新聞雲"
+      "expiry_badge": "明天到期",
+      "source_url": "https://greatnews.com.tw/news_pagein.php?iType=1004&n_id=317572",
+      "source_label": "大成報 Great News",
+      "source_raw": "大成報 Great News"
     },
     {
       "id": "79c531ff0d",
@@ -957,9 +1166,9 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 3,
+      "days_remaining": 2,
       "is_expiring_soon": true,
-      "expiry_badge": "剩 3 天到期",
+      "expiry_badge": "剩 2 天到期",
       "source_url": "https://softopen.tw/features/jiuyou-yakitori-zhongshan/",
       "source_label": "SOFT OPEN 試營運",
       "source_raw": "SOFT OPEN 試營運"
@@ -982,9 +1191,9 @@
       "start_date": "2027-01-01",
       "end_date": "2027-12-31",
       "is_upcoming": true,
-      "days_until_start": 9,
-      "upcoming_badge": "搶先預告（9 天後開跑）",
-      "days_remaining": 373,
+      "days_until_start": 8,
+      "upcoming_badge": "搶先預告（8 天後開跑）",
+      "days_remaining": 372,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "",
@@ -1011,7 +1220,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 13,
+      "days_remaining": 12,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.nownews.com/news/6901802",
@@ -1038,9 +1247,9 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 2,
+      "days_remaining": 1,
       "is_expiring_soon": true,
-      "expiry_badge": "剩 2 天到期",
+      "expiry_badge": "明天到期",
       "source_url": "https://fashion.ettoday.net/news/3290449",
       "source_label": "ETtoday 時尚雲",
       "source_raw": "ETtoday 時尚雲"
@@ -1091,15 +1300,15 @@
       ],
       "highlight": "聖誕截圖優惠，點餐出示官方 FB 活動截圖享 3 款指定雙人定食組合均一特價 360 元（原價 605 元、現省 245 元），含 2 份定食、小菜與 2 杯飲料；內用白飯、高麗菜絲、味噌湯續加免費",
       "date_raw": "2026/12/17–2026/12/27",
-      "status": "ongoing",
+      "status": "expiring_soon",
       "start_date": "2026-12-17",
       "end_date": "2026-12-27",
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 4,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "days_remaining": 3,
+      "is_expiring_soon": true,
+      "expiry_badge": "剩 3 天到期",
       "source_url": "https://travel.udn.com/travel/story/7193/9948583",
       "source_label": "聯合新聞網",
       "source_raw": "聯合新聞網"
@@ -1131,9 +1340,9 @@
       "start_date": "2026-12-25",
       "end_date": "2026-12-27",
       "is_upcoming": true,
-      "days_until_start": 2,
-      "upcoming_badge": "搶先預告（2 天後開跑）",
-      "days_remaining": 4,
+      "days_until_start": 1,
+      "upcoming_badge": "搶先預告（1 天後開跑）",
+      "days_remaining": 3,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://life.tw/article/%E6%9B%BC%E9%99%80%E7%8F%A0%E5%BF%AB%E9%96%83%E5%BA%97%E9%80%B2%E9%A7%90%E4%BF%A1%E7%BE%A9%E5%BE%AE%E9%A2%A8-1225%E8%B5%B7%E9%99%90%E6%99%823%E5%A4%A9-%E9%9B%99%E4%BA%BA%E9%97%96%E9%97%9C%E6%8A%BD%E6%BA%AB%E6%B3%89-3271119",
@@ -1169,7 +1378,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 5,
+      "days_remaining": 4,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://chill.juksy.com/article/158992",
@@ -1247,9 +1456,9 @@
       "start_date": "2026-12-31",
       "end_date": "2027-01-01",
       "is_upcoming": true,
-      "days_until_start": 8,
-      "upcoming_badge": "搶先預告（8 天後開跑）",
-      "days_remaining": 9,
+      "days_until_start": 7,
+      "upcoming_badge": "搶先預告（7 天後開跑）",
+      "days_remaining": 8,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://udn.com/news/story/7270/9944026",
@@ -1320,7 +1529,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 8,
+      "days_remaining": 7,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://travel.udn.com/travel/story/7193/9944084",
@@ -1357,7 +1566,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 32,
+      "days_remaining": 31,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://sounova.com/anime/death-note-pop-up-store-ximen-taipei-2026-2027",
@@ -1394,7 +1603,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 8,
+      "days_remaining": 7,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/food/277138",
@@ -1430,9 +1639,9 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 1,
+      "days_remaining": 0,
       "is_expiring_soon": true,
-      "expiry_badge": "明天到期",
+      "expiry_badge": "今天到期",
       "source_url": "https://travel.ettoday.net/article/3290579.htm",
       "source_label": "ETtoday 旅遊雲",
       "source_raw": "ETtoday 旅遊雲"
@@ -1508,50 +1717,14 @@
       "start_date": "2026-12-30",
       "end_date": "2027-03-01",
       "is_upcoming": true,
-      "days_until_start": 7,
-      "upcoming_badge": "搶先預告（7 天後開跑）",
-      "days_remaining": 68,
+      "days_until_start": 6,
+      "upcoming_badge": "搶先預告（6 天後開跑）",
+      "days_remaining": 67,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://travel.yam.com/article/141949",
       "source_label": "輕旅行",
       "source_raw": "輕旅行"
-    },
-    {
-      "id": "863100529d",
-      "row_number": 104,
-      "category": "新開幕",
-      "categories": [
-        "新開幕"
-      ],
-      "raw_category": "新開幕（搶先預告）",
-      "title": "福屋台北・泡系白湯拉麵專門店",
-      "location": "台北市大安區忠孝東路四段 216 巷 32 弄 3 號 1 樓（捷運忠孝敦化站）",
-      "mrt_stations": [
-        "忠孝敦化站"
-      ],
-      "mrt_details": [
-        {
-          "name": "忠孝敦化站",
-          "lines": [
-            "BL"
-          ]
-        }
-      ],
-      "highlight": "台中人氣蔬食拉麵「福屋」首度北上東區試營運（16:00–21:30，每日 15:00 現場登記候位、僅收現金），全店無肉主打綿密泡沫口感純素「鹽味泡系白湯拉麵」、全素「梅干叉燒飯」與無五辛「赤福拉麵」",
-      "date_raw": "2026/12/21–2026/12/23",
-      "status": "expiring_soon",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-23",
-      "is_upcoming": false,
-      "days_until_start": null,
-      "upcoming_badge": null,
-      "days_remaining": 0,
-      "is_expiring_soon": true,
-      "expiry_badge": "今天到期",
-      "source_url": "https://softopen.tw/features/fukuya-taipei/",
-      "source_label": "SOFT OPEN 試營運",
-      "source_raw": "SOFT OPEN 試營運"
     },
     {
       "id": "60c107b100",
@@ -1620,7 +1793,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 104,
+      "days_remaining": 103,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.huashan1914.com/exhibition/%E5%8F%B2%E5%8A%AA%E6%AF%94%E7%9A%84%E8%8B%B1%E5%80%AB%E6%BC%AB%E6%99%82%E5%85%89%E5%BF%AB%E9%96%83%E5%BA%97",
@@ -1728,7 +1901,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 5,
+      "days_remaining": 4,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://news.nextapple.com/life/20261216/2B7CBD933159111EBC39F8088E495CC5",
@@ -1765,7 +1938,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 18,
+      "days_remaining": 17,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/culture/276994",
@@ -1800,8 +1973,8 @@
       "start_date": "2026-12-29",
       "end_date": null,
       "is_upcoming": true,
-      "days_until_start": 6,
-      "upcoming_badge": "搶先預告（6 天後開跑）",
+      "days_until_start": 5,
+      "upcoming_badge": "搶先預告（5 天後開跑）",
       "days_remaining": null,
       "is_expiring_soon": false,
       "expiry_badge": null,
@@ -1833,15 +2006,15 @@
       ],
       "highlight": "11:00–19:00 免費入場，規劃心願專區（28 個文創手作插畫品牌）與甜蜜專區（9 個甜點咖啡品牌，含貪吃狗甜點、小島甜點工作室等），現場供應熱紅酒、聖誕打卡裝置、街頭藝人表演與聖誕小雪人 DIY 體驗",
       "date_raw": "2026/12/24–2026/12/27",
-      "status": "upcoming",
+      "status": "expiring_soon",
       "start_date": "2026-12-24",
       "end_date": "2026-12-27",
-      "is_upcoming": true,
-      "days_until_start": 1,
-      "upcoming_badge": "搶先預告（1 天後開跑）",
-      "days_remaining": 4,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 3,
+      "is_expiring_soon": true,
+      "expiry_badge": "剩 3 天到期",
       "source_url": "https://www.marieclaire.com.tw/lifestyle/whats-hot/97648",
       "source_label": "Marie Claire 美麗佳人",
       "source_raw": "Marie Claire 美麗佳人"
@@ -1876,7 +2049,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 22,
+      "days_remaining": 21,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.nownews.com/news/6900602",
@@ -1957,7 +2130,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 26,
+      "days_remaining": 25,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/culture/276908",
@@ -1995,7 +2168,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 12,
+      "days_remaining": 11,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://udn.com/news/story/7270/9939326",
@@ -2032,15 +2205,15 @@
       ],
       "highlight": "免費參觀 200 坪室內 77 棵樹耶誕森林（展期至 2027/01/02，每日 10:00–21:00），12/24–12/27 聖誕連假加碼登場限時耶誕市集，集結 50 家以上美食與節慶選品品牌，現場另有三大打卡點、免費星願卡、限時四格拍貼小屋與會員集章活動",
       "date_raw": "2026/12/24–2026/12/27",
-      "status": "upcoming",
+      "status": "expiring_soon",
       "start_date": "2026-12-24",
       "end_date": "2026-12-27",
-      "is_upcoming": true,
-      "days_until_start": 1,
-      "upcoming_badge": "搶先預告（1 天後開跑）",
-      "days_remaining": 4,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 3,
+      "is_expiring_soon": true,
+      "expiry_badge": "剩 3 天到期",
       "source_url": "https://www.cutenews.tw/article/taipei-main-station-christmas-forest-77-trees-star-wish-free-2027",
       "source_label": "Cute News",
       "source_raw": "Cute News"
@@ -2081,7 +2254,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 14,
+      "days_remaining": 13,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://yololab.net/archives/tatras-taipei-pop-up-store-2026-guide",
@@ -2198,7 +2371,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 68,
+      "days_remaining": 67,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.huashan1914.com/exhibition/%E4%B8%89%E9%BA%97%E9%B7%97%E9%96%A8%E8%9C%9C%E5%A5%BD%E6%99%82%E5%85%89%E5%BF%AB%E9%96%83%E5%BA%97",
@@ -2259,7 +2432,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 12,
+      "days_remaining": 11,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.ctee.com.tw/news/20261210701213-431401",
@@ -2330,9 +2503,9 @@
       "start_date": "2026-12-25",
       "end_date": "2027-01-08",
       "is_upcoming": true,
-      "days_until_start": 2,
-      "upcoming_badge": "搶先預告（2 天後開跑）",
-      "days_remaining": 16,
+      "days_until_start": 1,
+      "upcoming_badge": "搶先預告（1 天後開跑）",
+      "days_remaining": 15,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.4gamers.com.tw/news/detail/83912/chainsaw-man-reze-arc-plaza-taipei-christmas-pop-up-store-kei-mochizuki-collab-goods",
@@ -2362,15 +2535,15 @@
       ],
       "highlight": "原公館人氣寵物友善咖啡館移址信義區重新開張（招牌抹茶通寧、味噌巴斯克、Dirty 咖啡），12 月下旬正式開幕延長營業至 23:30；12/24 平安夜 19:00–23:00 與黑膠店「蒙得你安唱片」合辦黑膠與卡帶 DJ 聖誕派對",
       "date_raw": "2026/12/24–2026/12/24",
-      "status": "upcoming",
+      "status": "expiring_soon",
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
-      "is_upcoming": true,
-      "days_until_start": 1,
-      "upcoming_badge": "搶先預告（1 天後開跑）",
-      "days_remaining": 1,
-      "is_expiring_soon": false,
-      "expiry_badge": null,
+      "is_upcoming": false,
+      "days_until_start": null,
+      "upcoming_badge": null,
+      "days_remaining": 0,
+      "is_expiring_soon": true,
+      "expiry_badge": "今天到期",
       "source_url": "https://softopen.tw/features/intermission-cafe/",
       "source_label": "SOFT OPEN 試營運",
       "source_raw": "SOFT OPEN 試營運"
@@ -2443,7 +2616,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 8,
+      "days_remaining": 7,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.nownews.com/news/6898991",
@@ -2494,7 +2667,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 11,
+      "days_remaining": 10,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.taiwanhot.net/news/1156888/%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E6%AD%B2%E6%9C%AB%E8%B1%AA%E9%80%811%E5%84%84%E7%A6%AE%E9%87%91%C2%A0+%E6%9C%83%E5%93%A1%E3%80%8C%E5%9B%9E%E5%A8%98%E5%AE%B6%E3%80%8D%E3%80%81%E5%A5%BD%E5%BA%B7%E6%B3%A2%E6%B3%A2%",
@@ -2538,7 +2711,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 32,
+      "days_remaining": 31,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/culture/276743",
@@ -2612,7 +2785,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 104,
+      "days_remaining": 103,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://playing.ltn.com.tw/article/32776",
@@ -2655,7 +2828,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 32,
+      "days_remaining": 31,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.marieclaire.com.tw/lifestyle/taste/97595",
@@ -2698,7 +2871,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 12,
+      "days_remaining": 11,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.4gamers.com.tw/news/detail/83594/sega-store-taiwan-pop-up-shop-shin-kong-mitsukoshi-a11",
@@ -2736,7 +2909,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 66,
+      "days_remaining": 65,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://news.videoland.com.tw/article/b538859f-a7fd-4b2d-a04b-bdc79d19ece7.html",
@@ -2860,7 +3033,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 18,
+      "days_remaining": 17,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://news.tvbs.com.tw/life/4054853",
@@ -2919,7 +3092,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 7,
+      "days_remaining": 6,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://udn.com/news/story/124378/9918483",
@@ -3000,7 +3173,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 64,
+      "days_remaining": 63,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://travel.udn.com/travel/story/7193/9922935",
@@ -3027,7 +3200,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 8,
+      "days_remaining": 7,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.businesstoday.com.tw/article/category/183030/post/202612060011/",
@@ -3065,7 +3238,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 12,
+      "days_remaining": 11,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://travel.udn.com/travel/story/7160/9921380",
@@ -3139,7 +3312,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 23,
+      "days_remaining": 22,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.upmedia.mg/tw/lifestyle/food/276290",
@@ -3166,7 +3339,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 5,
+      "days_remaining": 4,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://udn.com/news/story/124378/9922220",
@@ -3203,7 +3376,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 9,
+      "days_remaining": 8,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.walkerland.com.tw/subject/view/425890",
@@ -3278,7 +3451,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 37,
+      "days_remaining": 36,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://travel.ettoday.net/article/3283799.htm",
@@ -3367,7 +3540,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 8,
+      "days_remaining": 7,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "",
@@ -3404,7 +3577,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 18,
+      "days_remaining": 17,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://www.marieclaire.com.tw/lifestyle/taste/97483",
@@ -3441,7 +3614,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 18,
+      "days_remaining": 17,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://zeekmagazine.com/archives/269076",
@@ -3478,7 +3651,7 @@
       "is_upcoming": false,
       "days_until_start": null,
       "upcoming_badge": null,
-      "days_remaining": 8,
+      "days_remaining": 7,
       "is_expiring_soon": false,
       "expiry_badge": null,
       "source_url": "https://travel.udn.com/travel/story/7934/9921357",
